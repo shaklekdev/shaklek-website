@@ -27,6 +27,8 @@
   #picker { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: none; z-index: 10; }
   #picker .box { position: absolute; inset: 30px; background: #fff; border-radius: 12px; overflow: auto; padding: 12px; }
   #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
+  #grid h3 { grid-column: 1 / -1; margin: 14px 0 0; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: #7a5c3e; }
+  #grid img.flat { object-fit: contain; background: #fff; border: 1px solid #ddd; }
   #grid div { cursor: pointer; font-size: 11px; word-break: break-all; }
   #grid img { width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: 6px; background: #eee; }
   #toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #222; color: #fff; padding: 10px 16px; border-radius: 8px; display: none; z-index: 20; }
@@ -37,6 +39,7 @@
 <header>
   <b>SHAKLEK · DESSIN</b>
   <button id="bPhoto">Choisir une photo</button>
+  <button id="bFlats">Patrons (vue de face / dos)</button>
   <button id="bBlank">Page blanche</button>
   <label><button id="bImport" type="button">Importer / appareil photo</button><input id="file" type="file" accept="image/*" hidden></label>
   <button id="bUndo">↶ Annuler</button>
@@ -140,6 +143,23 @@ document.getElementById("bPhoto").onclick = async () => {
     const d = document.createElement("div");
     d.innerHTML = `<img loading="lazy" src="/img?p=${encodeURIComponent(it.path)}"><br>${it.name}`;
     d.onclick = () => { document.getElementById("picker").style.display = "none"; loadImage("/img?p=" + encodeURIComponent(it.path), it.path); };
+    grid.appendChild(d);
+  }
+  document.getElementById("picker").style.display = "block";
+};
+const LABEL = g => g.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+document.getElementById("bFlats").onclick = async () => {
+  const list = await (await fetch("/api/flats")).json();
+  const grid = document.getElementById("grid"); grid.innerHTML = ""; let cat = "";
+  for (const it of list) {
+    if (it.category !== cat) { cat = it.category; const h = document.createElement("h3"); h.textContent = cat; grid.appendChild(h); }
+    const d = document.createElement("div");
+    d.innerHTML = `<img class="flat" loading="lazy" src="/img?p=${encodeURIComponent(it.path)}"><br>${LABEL(it.garment)} · ${it.view}`;
+    d.onclick = () => {
+      document.getElementById("picker").style.display = "none";
+      loadImage("/img?p=" + encodeURIComponent(it.path), it.path);
+      const n = document.getElementById("name"); if (!n.value) n.value = LABEL(it.garment) + " " + it.view;
+    };
     grid.appendChild(d);
   }
   document.getElementById("picker").style.display = "block";

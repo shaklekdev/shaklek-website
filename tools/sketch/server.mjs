@@ -20,6 +20,31 @@ const BASE_DIRS = [
   "planning/styling/inspiration-cols-2026-11-21",
   "planning/styling/sketches",
 ];
+// Front/back flats from the tech packs: planning/tailor-specs/<garment>/v-front|v-back
+const FLATS_DIR = "planning/tailor-specs";
+const FLAT = /^v-(front|back)\.(png|jpe?g)$/i;
+const CATEGORY = {
+  "oversized-shirt": "Chemises", "utility-shirt": "Chemises",
+  "structured-blouse": "Hauts", "wrap-top": "Hauts",
+  "buttoned-dress": "Robes", "slip-dress": "Robes",
+  "banded-trousers": "Pantalons", "cargo-trousers": "Pantalons", "pleated-trousers": "Pantalons", "wide-leg-trousers": "Pantalons",
+  "buttoned-abaya": "Abayas", "open-abaya": "Abayas",
+};
+function listFlats() {
+  const out = [];
+  const abs = path.join(ROOT, FLATS_DIR);
+  for (const g of fs.readdirSync(abs)) {
+    const dir = path.join(abs, g);
+    if (!fs.statSync(dir).isDirectory()) continue;
+    for (const f of fs.readdirSync(dir)) {
+      const m = f.match(FLAT); if (!m) continue;
+      out.push({ path: `${FLATS_DIR}/${g}/${f}`, garment: g, view: m[1] === "front" ? "face" : "dos", category: CATEGORY[g] || "Autres" });
+    }
+  }
+  const order = ["Chemises", "Hauts", "Robes", "Pantalons", "Abayas", "Autres"];
+  return out.sort((a, b) => order.indexOf(a.category) - order.indexOf(b.category) || a.garment.localeCompare(b.garment) || (a.view === "face" ? -1 : 1));
+}
+
 const SAVE_DIR = path.join(ROOT, "planning/styling/sketches");
 const PORT = Number(process.env.PORT || 4321);
 const IMG = /\.(jpe?g|png)$/i;
@@ -41,7 +66,10 @@ function listImages() {
 
 function safeImagePath(rel) {
   const abs = path.resolve(ROOT, rel);
-  const ok = BASE_DIRS.some(d => abs.startsWith(path.join(ROOT, d) + path.sep));
+  const inBase = BASE_DIRS.some(d => abs.startsWith(path.join(ROOT, d) + path.sep));
+  const rel2 = path.relative(path.join(ROOT, FLATS_DIR), abs).split(path.sep);
+  const isFlat = rel2.length === 2 && !rel2[0].startsWith("..") && FLAT.test(rel2[1]);
+  const ok = inBase || isFlat;
   return ok && IMG.test(abs) && fs.existsSync(abs) ? abs : null;
 }
 
@@ -59,6 +87,10 @@ const server = http.createServer((req, res) => {
   if (req.method === "GET" && url.pathname === "/api/images") {
     res.writeHead(200, { "Content-Type": "application/json" });
     return res.end(JSON.stringify(listImages().slice(0, 200)));
+  }
+  if (req.method === "GET" && url.pathname === "/api/flats") {
+    res.writeHead(200, { "Content-Type": "application/json" });
+    return res.end(JSON.stringify(listFlats()));
   }
   if (req.method === "GET" && url.pathname === "/img") {
     const abs = safeImagePath(url.searchParams.get("p") || "");

@@ -4,7 +4,7 @@
 `http://<ip>:4321` on an iPad/iPhone on the same Wi-Fi (Apple Pencil works; once a
 pencil is used, finger touches are ignored so the palm doesn't draw).
 
-She picks a mock-up (or a blank page, or imports/photographs a paper sketch),
+She picks a tech-pack flat ("Patrons": planning/tailor-specs/*/v-front or v-back, grouped Chemises / Hauts / Robes / Pantalons / Abayas), a mock-up (or a blank page, or imports/photographs a paper sketch),
 draws with: Sfifa (wide band with outline, colour = trim colour), Aakad (tap, or
 drag for an evenly spaced column), Trait (shape/seam/length), Enlever (red),
 Note (text on the image), plus a one-line explanation. "Enregistrer pour Claude"
