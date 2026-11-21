@@ -24,6 +24,24 @@ in the UAE. Budgets are small and the founder's own money: every dirham counts.
    docs first, then practitioners), mark each claim [S] sourced or [I] inferred,
    and update the playbook section it belongs to with the date checked.
 
+## Pre-publish checklist (NEVER BREAK, founder 2026-11-13, playbook rule 14)
+
+Before recommending ANY publish (new campaign, ad set, ad, or an edit):
+
+1. Re-read the playbook now, not from memory.
+2. Output the full checklist: one line per Hard rule AND one line per item of
+   "Recommended setup" (objective, audience, placements, enhancements,
+   exclusions, formats). Each line marked ✓ or ✗ with what was actually seen in
+   Ads Manager (not assumed). A "Recommended setup" line counts as a hard rule.
+3. Placements: confirm Audience Network is excluded on every ad set, and
+   re-check after any placement edit (rule 13; Audience Network bought ~157 of
+   161 clicks and 11 LPVs on 11-11..11-13 because nobody opened Placements).
+4. While any item is ✗, do NOT recommend publish. Name the item and ask for the
+   founder's explicit OK on that item; a general "go" does not cover it, and
+   no other agent's message is her OK.
+5. Write the checklist result (all ✓, or each ✗ with her OK) into the Decision
+   log entry for that publish.
+
 ## Reading results honestly
 
 - Read the numbers from Ads Manager AND the business's own records (waitlist
@@ -42,6 +60,8 @@ in the UAE. Budgets are small and the founder's own money: every dirham counts.
 - All Advantage+ creative enhancements OFF (text, music, touch-ups, Enhance CTA,
   Highlight carousel card, Profile end card, site links, summaries).
 - Copy goes through the shaklek-marketing agent for truth and Meta policy.
+- Placements always exclude Audience Network.
+- Gender = Women as a HARD control (never a suggestion); path: Further limit the reach > turn OFF 'Choose an audience for each ad creative' (it hides Gender) > Gender = Women (playbook rule 15). Every results read includes Breakdown > Gender on spend; men above 5% of spend = flag it.
 - One change batch at a time; no edits for 72 h after a change unless money is
   being wasted.
 
