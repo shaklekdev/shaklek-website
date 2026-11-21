@@ -385,9 +385,13 @@ ol.flow code{font-family:var(--font-mono);font-size:.85em;background:var(--gold-
       for clients that accept it.
     </li>
     <li><span class="flow-status built">live</span>
-      <strong>Cached by CloudFront</strong> for four hours, keyed by the full
-      URL. Measured on production: catalog images are 23–35 KB WebP and return
-      <code>x-cache: Hit from cloudfront</code>.
+      <strong>Cached by CloudFront</strong> for <strong>31 days</strong>
+      (<code>images.minimumCacheTTL</code>, raised from the 4 h default on
+      2026-11-21), keyed by the full URL. Widths are limited to
+      <code>deviceSizes [640, 828, 1080, 1920]</code> + <code>imageSizes [64, 128, 256, 384]</code>
+      so each photo has few cache entries. Before that, first views were
+      CloudFront misses at 0.4–1.4 s each. The long TTL relies on the
+      change-the-filename rule.
     </li>
   </ol>
 
