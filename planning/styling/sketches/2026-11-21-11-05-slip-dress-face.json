@@ -1,0 +1,10 @@
+{
+  "name": "Slip Dress face",
+  "note": "",
+  "base": "planning/tailor-specs/slip-dress/v-front.png",
+  "legend": {
+    "aakad": "points = aakad (boutons en cordon tressé) avec leurs boucles",
+    "sfifa": "galon sfifa (bande large avec contour) = là où le galon doit être cousu, dans la couleur dessinée"
+  },
+  "saved": "2026-11-21T11:05:01.273Z"
+}
