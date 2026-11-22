@@ -80,6 +80,15 @@ back from the souk and wanted our designs remade with a Moroccan touch.
      dress, rejected). For a generation, pass the matching reference photo:
      prose alone failed four times.
 
+11. **Our linen is FLUID, and every mock-up must show it (2026-11-22).** "On a
+   une seule sorte de lin qu'il faut respecter... le lin ne tombe pas fidèlement
+   à notre lin et les clients seront déçus." We have one linen: soft, fluid,
+   it drapes and folds. No crisp tailoring, no stiff sculpted panels, no
+   blazer-like structure. A shoulder pad is allowed (the linen lies over it);
+   everything else must fall like our real fabric. For any generation, pass a
+   real Shaklek catalogue photo as the fabric reference and say "soft fluid
+   linen that drapes and folds like IMAGE X".
+
 Add to this list whenever she corrects a design, with her words and the date.
 
 ## How you judge a design
