@@ -30,7 +30,7 @@ Femme de 28 à 45 ans, à Dubaï ou Abu Dhabi, qui s'habille de façon élégant
 
 Les 4 personas existantes (Aisha la coupe, Reem le tissu, Noor le choix, Maryam le local) sont **quatre façons de parler à cette même femme**, pas quatre cibles. Il faut garder Aisha et Noor en tête, Maryam seulement en appui.
 
-**Pas maintenant :** les hommes. Lancer une 2e cible avec 1 commande, c'est diviser une audience qui n'existe pas encore. La décision est à toi ; ma recommandation, c'est après Ramadan. Le playbook pub impose déjà femmes uniquement.
+**Les hommes : décidé par toi le 11-21, et c'est cohérent (ton tailleur est spécialiste homme).** Une condition : ce sont deux histoires séparées. Campagne pub à part, posts à part, et jamais le même message que pour la femme. L'énergie et le budget restent d'abord sur la femme jusqu'à l'Aïd.
 
 ## 4. Comment créer le lien
 
@@ -63,7 +63,7 @@ Dans le Golfe, pour une petite marque, la vente passe par une personne, pas par 
 ### Long terme : 2027. Objectif : une clientèle qui revient.
 - **Mesures enregistrées = la cliente revient** sans re-mesurer. C'est notre fidélité naturelle : on la rappelle à chaque nouvelle pièce.
 - Été (juillet-août : beaucoup partent) : une capsule lin voyage, vendue en juin.
-- **Les hommes**, une fois que la marque femme est prouvée. Un Ramadan homme en 2028 si la base est là.
+- **Les hommes** : on fait grandir la ligne de lin du quotidien lancée maintenant, puis une collection Ramadan homme plus tard.
 - Une communauté : essayages privés, marchés réguliers, clientes ambassadrices.
 
 ## 6. Ce qu'on mesure (une fois par semaine, en 5 lignes)
@@ -75,7 +75,6 @@ Commandes, et d'où elles viennent · messages WhatsApp et DM reçus · vues et 
 
 - Langue des vidéos : anglais seul, ou un mélange anglais, arabe et français ?
 - Quel marché ou pop-up en décembre ?
-- Hommes : maintenant (ta décision du 11-21) ou après Ramadan (ma recommandation) ?
 - Un numéro WhatsApp Business dédié à la marque ?
 
 ## Journal des décisions
