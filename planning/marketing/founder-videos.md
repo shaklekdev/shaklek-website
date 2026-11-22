@@ -153,8 +153,7 @@ brand. It's your brand." (`:494-500`)
 
 30 to 60 seconds each. **Talking points, not a script.** Read them once, put
 the phone down, say it your way. The hook is the only line worth learning by
-heart. Language: `[À REMPLIR PAR TOI: English, Arabic, French, or a mix? The
-hooks are written in English; on-screen text follows whatever you speak.]`
+heart. Language: **English** (founder, 2026-11-22). On-screen text and subtitles in English.
 
 Hooks open on a memory or a plain fact, never on what is wrong with the
 viewer (her rule).

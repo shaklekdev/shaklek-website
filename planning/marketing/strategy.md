@@ -73,10 +73,10 @@ Commandes, et d'où elles viennent · messages WhatsApp et DM reçus · vues et 
 
 ## 7. À trancher par toi
 
-- Langue des vidéos : anglais seul, ou un mélange anglais, arabe et français ?
 - Quel marché ou pop-up en décembre ?
 - Un numéro WhatsApp Business dédié à la marque ?
 
 ## Journal des décisions
 
 - 2026-11-22 Stratégie v1 écrite (shaklek-87). En attente de la validation de la fondatrice.
+- 2026-11-22 Vidéos fondatrice en anglais (fondatrice).
