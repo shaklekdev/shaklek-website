@@ -276,12 +276,12 @@ Sheet: `catalog-archive/2026-11-15-sfifa/morocco-collection-numbered.jpg`.
 - 7 White set: "très beau", kept as is.
 - 8 Peplum ivory: pretty, but redo it like 7.
 
-**Review of the full 16-piece sheet (2026-11-22, `catalog-archive/2026-11-22-sfifa/capsule-maroc-tous-les-designs.jpg`), overrides the lines above where they differ:**
-- 1 Buttoned abaya navy, 2 buttoned abaya ivory camel: OK.
+**Review of the full 16-piece sheet (2026-11-22, `catalog-archive/2026-11-22-sfifa/capsule-maroc-tous-les-designs.jpg`), overrides the lines above where they differ. "OK" = OK with the comments already given, NOT "final as is" (founder correction, same day):**
+- 1 Buttoned abaya navy, 2 buttoned abaya ivory camel: OK WITH the 2026-11-20 comment kept: closures and aakad redone from the tailor's loops/knots (photos still to come).
 - 3 Open abaya ivory gold: aakad missing (both sides of the opening).
 - 4 Open abaya burgundy v8: WRONG. Tile 5 (open abaya navy, silver line + frog) is the correct design: redo IT in Burgundy.
-- 5 Open abaya navy: correct as is.
-- 6 Wrap + pleated trousers navy set, 7 White set: OK.
+- 5 Open abaya navy: design correct, comment kept: closure to redo like 1, from the tailor's models.
+- 6 Navy wrap set: OK (locked 21/11). 7 White set: OK, photo to redo in better quality.
 - 8 Jacket + skirt white master: OK, but the skirt must be MORE FITTED, more flattering.
 - 9 Peplum ivory: derive it from 7 (white set), tone on tone.
 - 10 Column dress: OK, but the flared skirt must fall like 11 (officer dress): closer, more fitted, flattering.
