@@ -576,6 +576,45 @@ generations, ~$1.50**. Fixing one cell in the wide column always cascades --
 `wide:cropped` derives from `wide:full`, and the back mirrors the front -- so
 settle `wide:full` front first, get it approved, then generate the rest from it.
 
+## 4c. Changing a SHAPE (wider, oversize, cropped) — proven 2026-11-22, men's drawstring trousers
+
+⚠️ **The §4b one-shot widening no longer works.** Controlled test: the same Flash
+"1.5x wider" prompt on the women's cargo base, widened in one go in August, now
+changes nothing (0.602 → 0.612). Eighteen edit attempts on the men's trouser
+failed the same way, about $1.50. Do not start there.
+
+**An EDIT keeps the garment's shape and construction. A FRESH GENERATION copies
+the reference garment faithfully, defects included.** Everything below follows
+from those two facts.
+
+1. **Construction first, by fresh generation.** Use three references, no photo
+   of our series: IMAGE 1 is the garment cropped from the neck down, from the
+   image that ALREADY HAS the target shape; IMAGE 2 is the swatch; IMAGE 3 is
+   the face crop. Pick the reference for its construction (crotch height,
+   inner seams vertical): a dropped-crotch reference gave a skirt-like split,
+   and edits, even with her drawing, never fixed it.
+2. **Length by a Flash edit** from that cell ("hem at the ankle bone", "keep
+   the width"). It works first time. An in-between length does not: the
+   model only does "on the shoe" or "above the ankle".
+3. **Volume by 2 chained Pro edits** ("about 30% / then 25% more volume, soft
+   fluid folds", plus everything to keep). About +10-20% per pass; a third
+   pass adds nothing. This is the only thing that added width to an existing
+   image.
+4. **Oversize shirt.** One Pro `edit2` with a real oversized shirt as the fit
+   reference worked (+9-13%). "Regular fit" by text alone changed nothing.
+   For "fitted", reference an image where the shoulder seam already sits on
+   the shoulder.
+5. **Check before showing her.** Use a labelled side-by-side grid with a
+   title on every cell, one image open at a time, and close the others. Test
+   the measuring tool on a known case first: white linen is COOL (R−B≈8-12),
+   the beige backdrop WARM (R−B 18-34).
+6. **Flash before Pro**, except for adding volume, where Flash never moved.
+   Check the AI Studio prepaid credit before a batch: a 402 means it is
+   depleted.
+
+Files: `catalog-archive/2026-11-21-homme/` (every attempt, approved cells in
+the `GRILLE-*` sheets) and `planning/styling/generation-checklist.md` #12-22.
+
 ## 5. Hard-won gotchas
 
 **Prompting**
