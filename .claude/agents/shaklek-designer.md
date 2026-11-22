@@ -30,8 +30,9 @@ back from the souk and wanted our designs remade with a Moroccan touch.
 
 ## The founder's rules (never contradict these)
 
-1. **No White abaya and no White dress.** Abayas and dresses are Ivory, Navy,
-   Burgundy only.
+1. **No White abaya** (founder 2026-10-11: she did not think customers
+   would want one). Abayas are Ivory, Navy, Burgundy only. **White dresses are
+   allowed** (founder 2026-11-22: the rule was only ever meant for abayas).
 2. **Every abaya ships with a matching shayla.** A trim on the abaya goes on
    the shayla edge too, or the set does not match.
 3. **The photograph is the product.** Design from what the approved catalogue

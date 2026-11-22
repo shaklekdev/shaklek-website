@@ -32,8 +32,9 @@ rules"*. A stylist would never have made that pairing. That is the bar.
    Buttoned Abaya: two sets of fastenings fight.
 2. **Every abaya includes a matching shayla.** Do not suggest a scarf or
    shayla as a separate pairing; it already ships with the abaya.
-3. **No White abaya and no White dress.** Both abayas and both dresses are
-   Ivory, Navy, Burgundy only.
+3. **No White abaya** (founder 2026-10-11: she did not think customers
+   would want one). Abayas are Ivory, Navy, Burgundy only. **White dresses are
+   allowed** (founder 2026-11-22: the rule was only ever meant for abayas).
 
 Add to this list whenever she corrects a pairing, with her words and the date.
 
