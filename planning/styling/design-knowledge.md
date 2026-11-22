@@ -276,6 +276,21 @@ Sheet: `catalog-archive/2026-11-15-sfifa/morocco-collection-numbered.jpg`.
 - 7 White set: "très beau", kept as is.
 - 8 Peplum ivory: pretty, but redo it like 7.
 
+**Review of the full 16-piece sheet (2026-11-22, `catalog-archive/2026-11-22-sfifa/capsule-maroc-tous-les-designs.jpg`), overrides the lines above where they differ:**
+- 1 Buttoned abaya navy, 2 buttoned abaya ivory camel: OK.
+- 3 Open abaya ivory gold: aakad missing (both sides of the opening).
+- 4 Open abaya burgundy v8: WRONG. Tile 5 (open abaya navy, silver line + frog) is the correct design: redo IT in Burgundy.
+- 5 Open abaya navy: correct as is.
+- 6 Wrap + pleated trousers navy set, 7 White set: OK.
+- 8 Jacket + skirt white master: OK, but the skirt must be MORE FITTED, more flattering.
+- 9 Peplum ivory: derive it from 7 (white set), tone on tone.
+- 10 Column dress: OK, but the flared skirt must fall like 11 (officer dress): closer, more fitted, flattering.
+- 12 Slip round neck: OK, aakad still too big.
+- 13 Slip navy tonal: OK, sfifa down to the hem would be good.
+- Slip customizer option: aakad half-length (like 12) OR down to the hem (like 13).
+- 14 Buttoned dress burgundy, 15 Oversized shirt white black edge: REMOVED from the capsule.
+- 16 Tunic: to redo.
+
 ## 10. Pinterest colour check, sfifa + aakad (2026-11-20)
 
 Sheet: `planning/styling/pinterest-sfifa-couleurs-2026-11-20.jpg` (N/I/B/W rows).
@@ -565,11 +580,16 @@ What repeats in the references:
 - Hero shirt: SLEEVE long/short + FIT relaxed/regular. The two flap pockets are its identity, never optional.
 - Everyday shirt (classic collar): SLEEVE long/short + CHEST POCKET none/one. Fit fixed regular. (Tucked/untucked rejected: "ce n'est pas une customization".)
 - Drawstring trousers: LEG straight/wide + LENGTH full/ankle.
+  Base (founder 2026-11-22): Massimo Dutti style, straight, fine drawstring; KEEP the mock fly (decorative centre-front stitching, makes it read as a real trouser, office-proof); ONE back pocket (recommended, founder 'ok go'). Master: catalog-archive/2026-11-21-homme/drawstring-straight-full-v1 (white T-shirt tucked). Cord came out round, not flat: founder did not object.
+  WIDE cell (founder 2026-11-22): catalog-archive/2026-11-21-homme/drawstring-wide-full-FRESH-flash (fresh 3-reference generation, Flash, garment ref = chained-Pro pass 2 crop). Rejected: the oversize-ref attempt ('fait jogging bizarre'). Framing of this cell is neck-to-feet, so all 4 trouser cells are cropped neck-to-feet.
+  WIDE:ANKLE cell APPROVED (founder 2026-11-22 'réussi'): catalog-archive/2026-11-21-homme/drawstring-wide-ankle-VOL2 = Flash shorten of the wide:full cell (correct construction) + 2 chained Pro 'more volume, fluid folds' passes. Founder wants it FLUID and oversized, not stiff (not 'like Uniqlo'); a cropped wide leg with a too-low crotch / diagonally splitting inner legs is wrong.
+  TODO (founder 2026-11-22): BACK views still missing for the hero shirt (4 cells) and the drawstring trousers (4 cells, back shows the ONE back pocket). Recipe: §4b (backs widen with Pro; 'backs framed above the hem' -> extend canvas first).
 - Tailored trousers: FRONT flat/pleated + LEG straight/wide.
 - Drawstring shorts: LENGTH above/at the knee + BACK POCKETS none/two (welt). Shows on the back photo.
 - Tailored shorts: LENGTH above/at the knee + FRONT flat/pleated.
 - Cargo pockets are never an option (another design). Balloon leg cut. Popover later as a band-collar shirt.
 - Colours: White, Ivory, Navy; white bottoms get a lining option.
+- HERO SHIRT WHITE: 4 cells approved by founder 2026-11-21 ('sympa'): fit AJUSTEE (shoulder set on the shoulder) / OVERSIZE (dropped shoulder) x sleeve long/short. Files catalog-archive/2026-11-21-homme/hero-{long,short}-{straight,oversize}-v1 + GRILLE-chemise-phare-blanc.jpg. Previews at 848x1264: for site photos generate in 2K (Pro, EDIT2_SIZE=2K) — founder found the quality 'pas top' on the small grid.
 
 ## 13. Men's line: base design and the two options per piece (PROPOSED 2026-11-21, not approved, nothing generated)
 
