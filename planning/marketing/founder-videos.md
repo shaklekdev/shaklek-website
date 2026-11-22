@@ -99,8 +99,9 @@ script.
 2. **The gap.** She wanted "timelessly elegant, comfortable, and kind to my
    skin". Whenever she found the piece it was "synthetic, not quite my taste,
    or not my fit" (`:468-470`).
-   `[À REMPLIR PAR TOI: the piece that almost worked. What was it, and what
-   was wrong with it?]`
+   **Her answer (founder, 2026-11-22): trousers that fit the hips and never
+   the waist. "The problem 80% of the time: finding trousers that fit the hips
+   AND the waist."** Same as the customer feedback in `personas.md`.
 3. **Who she is.** "A tech girl who happens to love fashion" (`:473`).
    **Record only, not said on camera (2026-11-12).**
    `[À REMPLIR PAR TOI: where you grew up, how long you have lived in the
@@ -167,7 +168,7 @@ viewer (her rule).
   - Years of caring about everything that touched my skin, and clothes were
     the one thing worn all day (beat 1). No medical detail.
   - Whenever I found the piece, it was synthetic, not my taste, or not my fit
-    (beat 2). `[À REMPLIR: the piece that almost worked]`
+    (beat 2). Her example: trousers that fit the hips, never the waist.
   - The question I kept asking: why couldn't I see every version of a piece
     before choosing it, and have only that one made (beat 4).
   - **Not on camera:** her tech background, or "technology" as the answer.
