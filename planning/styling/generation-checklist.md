@@ -25,3 +25,4 @@ Sources: CLAUDE.md §1, §4b, §5, §7, plus design-knowledge.md §4, §5, §8, 
    - If either fails, do not show it as a success.
 10. **Stop after 2 failures** of the same kind. Change the approach and say so.
 11. **Archive** every output to catalog-archive/ as JPEG q92, and log her verdict in design-knowledge.md.
+- **Small details (aakad size, a tip, a knot): edit a ZOOMED CROP, not the full-length photo.** Crop the zone, upscale, edit it with a reference where the detail is already at the right size ON a garment (never a close-up of the object alone), state size relative to something visible ('half the width of the braid'), then paste back with a feathered patch. Worked first try on the white skirt aakad after 3 full-frame failures (2026-11-22).
