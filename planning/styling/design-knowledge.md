@@ -278,7 +278,7 @@ Sheet: `catalog-archive/2026-11-15-sfifa/morocco-collection-numbered.jpg`.
 
 **Review of the full 16-piece sheet (2026-11-22, `catalog-archive/2026-11-22-sfifa/capsule-maroc-tous-les-designs.jpg`), overrides the lines above where they differ. "OK" = OK with the comments already given, NOT "final as is" (founder correction, same day):**
 - 1 Buttoned abaya navy, 2 buttoned abaya ivory camel: OK, LOCKED 2026-11-20. The tailor's frogs/loops were received 18/11 (`brandebourgs-tailleur-2026-11-18/`) and already used (navy v5 tonal, ivory v3 camel frog). Nothing waiting on photos.
-- 3 Open abaya ivory gold: aakad missing (both sides of the opening).
+- 3 Open abaya ivory gold: DROPPED from the capsule (founder 2026-11-22, after the v2 aakad edit failed: "laisse tomber cette abaya"). Keep only the open abaya models already validated.
 - 4 Open abaya burgundy v8: WRONG. Tile 5 (open abaya navy, silver line + frog) is the correct design: redo IT in Burgundy.
 - 5 Open abaya navy: LOCKED 2026-11-20 (frog = customizer option, with). Correct.
 - 6 Navy wrap set: OK (locked 21/11). 7 White set: OK, photo to redo in better quality.
