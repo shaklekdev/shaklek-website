@@ -17,6 +17,7 @@ import os from "node:os";
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "../..");
 const BASE_DIRS = [
   "catalog-archive/2026-11-15-sfifa",
+  "catalog-archive/2026-11-21-homme",
   "planning/styling/inspiration-cols-2026-11-21",
   "planning/styling/sketches",
 ];

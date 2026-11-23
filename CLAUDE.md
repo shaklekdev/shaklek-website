@@ -611,6 +611,24 @@ from those two facts.
 6. **Flash before Pro**, except for adding volume, where Flash never moved.
    Check the AI Studio prepaid credit before a batch: a 402 means it is
    depleted.
+7. **Back views (proven 2026-11-23, 8 backs, $0.90).**
+   - Turn the figure round with a **Flash edit of each approved FRONT**: "seen
+     from DIRECTLY BEHIND, back of the head", plus the back construction
+     (yoke, plain back; ONE welt pocket on HIS right seat) and everything to
+     keep. All 8 came out right first time.
+   - **The turn-around smooths the linen.** Run a second Flash `edit2` with a
+     crop of the FRONT's fabric as IMAGE 2, labelled "fabric texture only,
+     do not copy its framing". This brings back the slub grain and can fix a
+     detail in the same call (patch pocket → welt).
+   - **Compare the hems of front and back** on a same-frame side-by-side crop
+     of the lower legs with horizontal guide lines. The pixel width
+     instrument gave impossible numbers here, so judge by eye on the crop.
+   - **Too narrow at the back:** a Pro `edit2` with the front's lower legs
+     as the reference. Worked first time.
+   - **Too short at the back:** Flash changed nothing. Pro with end-state
+     wording worked first time on both cells: "hems REST ON THE SHOES / TOUCH
+     THE FLOOR, cover the heel, the legs are longer than in IMAGE 1, no
+     turn-up cuff".
 
 Files: `catalog-archive/2026-11-21-homme/` (every attempt, approved cells in
 the `GRILLE-*` sheets) and `planning/styling/generation-checklist.md` #12-22.
