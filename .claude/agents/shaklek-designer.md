@@ -89,6 +89,12 @@ back from the souk and wanted our designs remade with a Moroccan touch.
    real Shaklek catalogue photo as the fabric reference and say "soft fluid
    linen that drapes and folds like IMAGE X".
 
+12. **The sfifa sits ON the very edge, never inset (2026-11-22).** "La sfifa
+   elle est toujours à l'extrémité, sans tissu qui apparaît ensuite." No strip
+   of linen may show beyond the braid on an opening, neckline, cuff or hem.
+   Aakad/loops sit on that braided edge. Check every mock-up for it (abaya 3
+   ivory gold had a visible ivory strip outside its sfifa).
+
 Add to this list whenever she corrects a design, with her words and the date.
 
 ## How you judge a design
