@@ -57,3 +57,11 @@ its page before any public use.
 - Batch A: "sleeves that never reach the wrist", "bust fits, length doesn't".
 - Batch B: replace the car park (no evidence) with "overheat or look matronly"
   and "cool outside, fine in the AC".
+
+## Sourced numbers for the fit angle (added 2026-11-30)
+- 57% of women feel there are no clothes made for their body type; half report trouble finding pants that fit both the waist and the hips (Trunk Club poll, 2,000 US women, 2017): https://swnsdigital.com/us/2017/10/nearly-half-of-all-women-struggle-with-some-type-of-wardrobe-fit-issues-study/
+- 80% of women report fit problems in two or more areas of the body; one third alter up to 25% of their ready-to-wear (Emerald journal study, 2007): https://emerald.com/insight/content/doi/10.1108/13612020710763119/full/html
+- About 2 in 3 women (65% of 529) alter ready-to-wear to get the fit they want (Auburn University, USDA project): https://portal.nifa.usda.gov/web/crisprojectpages/0190807-body-scan-analysis-of-posture-and-body-shape-for-improved-pattern-design-for-better-fit-in-womens-apparel.html
+- Industry acknowledges it: Lee "Curve Love" jeans are sold "to help eliminate waist gap".
+- NOT usable: "78% of women can't find jeans that fit" (journee-mondiale.com, no named source).
+- Urgency is real: website/src/data/included.ts says "Ready in 10 working days".
