@@ -1,59 +1,48 @@
-## Audit de chaque créatif
+## Scores par créative
 
-Les formats diffèrent peu : les vidéos courtes 1, 2 et 4 partagent presque tout leur récit; la 3 ouvre sur le bénéfice avant de montrer le problème.
-
-| Principe (source) | Appliqué ? | Où / manque |
-|---|---:|---|
-| **Un désir dominant** (Schwartz) | ✅ | Toute la série vise un seul désir : un pantalon qui tombe bien à la taille et aux hanches. |
-| **Niveau de conscience à froid** (Schwartz) | ✅ | Le problème apparaît dès l’ouverture : « They fit my hips, but never my waist. » |
-| **Stade 5 : identification** (Schwartz) | ⚠️ | « Made for you. Only you. » suggère une identité, mais l’essentiel vend encore la correction de coupe. |
-| **Intensification** (Schwartz) | ✅ | « paid … about half the price, and waited again » rend tangible le coût et l’attente répétés. |
-| **Mécanisation** (Schwartz) | ✅ | « We take your waist and hip measurements, then cut the trousers to match. » Mesures, craie et ciseaux à l’image. |
-| **Gradualisation** (Schwartz) | ✅ | Part d’un constat familier — hanches ajustées, taille qui baille — puis montre la solution. |
-| **Concentration** (Schwartz / MASTER) | ⚠️ | Oppose le prêt-à-porter au pantalon Shaklek, mais sans comparaison démonstrative détaillée. |
-| **Camouflage** (Schwartz) | ⚠️ | Le témoignage peut sembler vécu; les cartons « Made for you » et le CTA signalent nettement une pub. |
-| **« Pourquoi du pourquoi »** (MASTER) | ⚠️ | « walk out with confidence » donne un bénéfice émotionnel, mais l’identité profonde reste peu développée. |
-| **Moments de vie de l’avatar** (MASTER) | ⚠️ | Gap de taille, ticket de retouche et attente sont concrets. La coupe est montrée; peu de contexte quotidien à Dubaï. |
-| **Structure gagnante / copy mining** (MASTER, Legend) | ⚠️ | Reprend l’angle validé du tailleur et ses étapes. Pas de preuve visible que la structure entière du gagnant est copiée; la série répète plutôt le même script. |
-| **5 temps DR** (stratégie) | ✅ | Hook → problème → mesures/coupe → avant/après porté → offre/commentaires + « Shop now ». |
-| **8 étapes Legend London** | ⚠️ | Identification : partielle; preuve sociale : absente sauf créatif 4; mauvaise version : présente; mécanisme zone par zone : partiel (taille/hanches); bénéfice facile : présent; preuve de taille : « 1m68 », sans référence de taille portée; urgence réelle : présente, mais le « this week » doit rester exact; commentaires : présents. |
-| **TaleThread : hooks et statique gagnante** | ✅ | Le hook du tailleur (vidéo principale, vidéo 4) et le statique « Make them yours » reprennent leurs formats validés. |
-| **Mots des clientes** (VOC) | ⚠️ | Le constat « fit my hips, but never my waist » correspond au problème documenté; les mots cités dans la recherche — manches trop courtes, buste contre longueur — ne sont pas repris. |
-| **Anglais simple pour Dubaï** | ⚠️ | Globalement simple, mais « Made-to-measure », « Why pay twice? » et la phrase sur la coupe peuvent demander un effort à des non-anglophones. |
-| **Un CTA** | ✅ | Bouton « Shop now »; commentaire sur la taille en plus, conformément à la consigne. |
-| **Garde-fous Meta / vérité** | ⚠️ | Pas d’allégation corporelle ou santé. Créatif 4 ajoute « Every woman I know » et « 2 out of 3 » : le chiffre doit être vérifié et sourcé avant diffusion. |
-
-## Arc narratif
-
-**Oui, mais surtout dans la vidéo principale et les versions 1, 2 et 4. 7/10** — le problème, la dépense répétée, la transition et le pantalon ajusté forment un arc lisible; la version 3 annonce le bénéfice avant de créer la tension.
-
-## Notes par créatif
-
-| Créatif | Hook /10 | Clarté /10 | Histoire /10 | Preuve /10 | Global /10 | Hook rate prévu | Plus gros correctif — ligne exacte |
+| Créative | Hook /10 | Clarté (anglais non natif) /10 | Histoire /10 | Preuve /10 | Global /10 | Hook rate prédit | Correction prioritaire |
 |---|---:|---:|---:|---:|---:|---|---|
-| Vidéo principale | 8 | 7 | 8 | 7 | **7** | Élevé | Remplacer « Made for you. Only you. » par « Your waist and hips, measured before we cut. » |
-| Vidéo 1 — « The waist gap » | 8 | 7 | 7 | 7 | **7** | Élevé | Remplacer « Why is there still a gap at the waist? » par « My hips fit. My waist doesn’t. » |
-| Vidéo 2 — « Why pay twice? » | 7 | 7 | 7 | 7 | **7** | Moyen | Remplacer le hook par « My hips fit. My waist doesn’t. » |
-| Vidéo 3 — « Get dressed and walk out » | 5 | 7 | 6 | 7 | **6** | Faible | Ouvrir sur « They fit my hips, but never my waist. » |
-| Vidéo 4 — « Every woman I know » | 6 | 6 | 7 | 7 | **5** | Moyen | Supprimer « Every woman I know » et le chiffre Auburn tant qu’ils ne sont pas vérifiés. |
-| Statique — « Make them yours » | 6 | 8 | 2 | 5 | **7** | Moyen | Ajouter une preuve visuelle de coupe portée et la ligne « waist + hip measurements ». |
-| Statique — « Not made for me » | 7 | 8 | 4 | 7 | **8** | Élevé | Ajouter « Measured at waist and hips, then cut to match. » |
+| Vidéo principale | 8 | 7 | 8 | 7 | 7 | Élevé | Remplacer « about half the price » par une preuve vérifiable du coût ou du délai du retoucheur. |
+| Vidéo courte | 8 | 7 | 7 | 7 | 7 | Élevé | Raccourcir la répétition « They fit my hips… » pour tenir clairement en 15 secondes. |
+| Statique « Make them yours » | 6 | 8 | 5 | 7 | 6 | Moyen | Agrandir le visuel avant/après et rendre le changement de coupe immédiatement lisible. |
+| Statique « Not made for me » | 7 | 8 | 5 | 7 | 6 | Moyen | Remplacer « Not made for me » par un libellé plus concret : « Ready-to-wear: waist gap ». |
 
-## Classement et sélection
+**Classement :** 1) vidéo principale, 2) vidéo courte, 3) « Not made for me », 4) « Make them yours ».  
+**Prêtes à lancer ?** Les vidéos sont proches; les deux statiques méritent une révision avant lancement.
 
-1. **Statique « Not made for me »**
-2. **Vidéo principale**
-3. **Vidéo 1 — « The waist gap »**
-4. **Statique « Make them yours »**
-5. **Vidéo 2 — « Why pay twice? »**
-6. **Vidéo 4 — « Every woman I know »**
-7. **Vidéo 3 — « Get dressed and walk out »**
+## Audit des principes
 
-**À lancer :** vidéo principale, vidéo 1, statique « Make them yours », statique « Not made for me ».  
-**À couper :** vidéos 2, 3 et 4 — elles ajoutent peu de variété; la 4 comporte en plus une statistique à vérifier.
+| Principe (source) | Application | Où / manque |
+|---|---|---|
+| Un désir dominant — Schwartz | ✅ | « They fit my hips, but never my waist » : ajustement juste partout. |
+| Niveau de conscience à froid — Schwartz | ✅ | Le problème apparaît dès l’ouverture; la marque et le produit viennent après. |
+| Stade 5 : identification — Schwartz | ⚠️ | « Made for you. Only you. » porte l’identité, mais le récit vend surtout la résolution fonctionnelle du problème. |
+| Intensification — Schwartz | ✅ | « paid the tailor again… waited again. Why pay twice? » rend la frustration concrète. |
+| Mécanisation — Schwartz | ✅ | « We take your waist and hip measurements, then cut the trousers to match. » |
+| Gradualisation — Schwartz | ✅ | Enchaînement compréhensible : hanches ajustées → taille béante → retouche → mesures et coupe. |
+| Concentration — Schwartz / MASTER | ⚠️ | « Ready-to-wear: gap » oppose la coupe standard à la coupe sur mesure, sans preuve comparative détaillée. |
+| Camouflage — Schwartz | ⚠️ | La vidéo ressemble à un témoignage fondateur, mais « Shop now », prix et offre restent clairement publicitaires. |
+| « Why of the why » — MASTER | ⚠️ | Le gain pratique est clair (« I get dressed and go »); l’émotion profonde — se sentir à l’aise et prête sans vérifier — reste peu développée. |
+| Moments de vie de l’avatar — MASTER | ✅ | Retouches répétées, contrôle de la taille, boutonner puis partir. |
+| Copy mining d’une structure gagnante — MASTER / concurrents | ⚠️ | Reprend l’angle tailleur de TaleThread et plusieurs étapes Legend London; manque le conseil de taille fondé sur une référence de port. |
+| 5 temps DR — stratégie | ✅ | Hook (tailleur), problème (écart), mécanisme (mesures/coupe), preuve (comparaison visuelle), offre/CTA. La preuve produit dépendra du tournage réel. |
+| 8 étapes Legend London | ⚠️ | Hook d’identité partiel; mécanisme par zones présent; payoff sans effort présent. Pas de preuve sociale crédible ni de preuve de taille portée; urgence saisonnière réelle et commentaire CTA présents. |
+| Hooks et statique TaleThread | ✅ | Hook « paying a tailor », visuel studio et liste de personnalisation dans « Make them yours ». |
+| Mots des clientes | ⚠️ | « sleeves… wrists » et « bust… length » sont documentés; « hips fit, waist gap » est une formulation plausible, mais pas une citation VOC fournie. |
+| Anglais simple pour Dubai | ⚠️ | Les phrases sont courtes, mais « made-to-measure », « tailor » et « leg width » peuvent être moins immédiats pour une anglophone seconde langue. |
+| Un CTA | ✅ | Bouton « Shop now »; le commentaire sur la taille répond aussi à une consigne dédiée. |
+| Garde-fous Meta / vérité | ⚠️ | Pas de promesse corporelle ou médicale. « half the price », « 100% natural linen » et l’arrivée avant New Year doivent correspondre aux faits et au stock/délai réels. |
 
-## Les 3 lacunes prioritaires
+## Verdict storytelling
 
-1. **Différencier les vidéos courtes** — remplacer les scripts quasi identiques par trois hooks distincts : « My hips fit. My waist doesn’t. », « Why pay twice? », « Sleeves and bust fit; the length doesn’t » (à adapter au pantalon seulement si exact).
-2. **Renforcer l’identification et la preuve** — remplacer « Made for you. Only you. » par « Waist and hips measured. Cut to match. » et montrer les mesures, la coupe et le tombé en mouvement.
-3. **Sécuriser la preuve sociale** — retirer « Every woman I know » et le « 2 out of 3 » tant que la source et son applicabilité ne sont pas vérifiées.
+**8/10** — Moment (écart) → tension (retouche et attente répétées) → tournant (test de la nouvelle taille) → payoff (s’habiller et partir).
+
+## Alignement global
+
+**7/10** — Bon angle FIT, mécanisme visible et hook validé par TaleThread; identification, preuve de port et simplicité de certaines expressions restent à renforcer.
+
+## Trois lacunes prioritaires
+
+1. **Preuve de fit :** ajouter une référence réelle de taille/mesures portée à l’écran et montrer la taille et les hanches de près.
+2. **Différenciation :** montrer aussi ce qui ne va pas dans la coupe standard, puis expliquer en une phrase la différence créée par les mesures.
+3. **Preuves des claims :** confirmer « environ la moitié du prix », « 100% natural linen » et la livraison avant New Year avant diffusion.
