@@ -766,3 +766,6 @@ Shaklek is an engaged, customer-focused brand. We make only what you want, to yo
 **Primary text:** Choose your Peplum Blouse details in 100% linen.  
 **Headline:** Customise your Peplum  
 **Button:** Shop now
+## Statics FINAL decisions (2026-12-02)
+- Comparison "SYNTHETIC FABRICS VS SHAKLEK": left = AI-generated navy polyester blouse (same model/pose, Flash, $0.04), right = catalog Peplum navy. Rows: ✕ PLASTIC FEEL | ✓ NATURAL FLAX · ✕ TRAPS SWEAT | ✓ ABSORBS 20× MORE MOISTURE · ✕ SMELL THAT STAYS | ✓ FRESH AFTER A HOT DAY · ✕ POLYESTER, EVEN IN COSTLY BRANDS | ✓ PURE LINEN, NO BLENDS · ✕ ONE DESIGN FOR ALL | ✓ CUSTOMISED TO YOUR TASTE.
+- Retargeting static: NOT the customisation grid (that is Batch D). Fabric-focused: big Peplum photo + linen weave close-up "THE REAL LINEN WEAVE" + "100% LINEN, NOTHING ELSE" + "PEPLUM BLOUSE · AED 549" + logo. A real macro photo of the linen from the shoot will replace the catalog crop.
