@@ -88,6 +88,53 @@ Rules that follow from this:
   believes (food ingredients matter) → extend to what she wears.
 - Every label on an "It's just a dress" visual must be sourceable (marketing agent).
 
+## Storytelling for our ads
+
+Make every ad tell one true, small story that leads to a purchase. Use one desire: clothes that feel made for the woman wearing them. Keep the language simple, the proof visible, and the next step clear.
+
+### Story rules
+
+1. **Start with a short hook.** Use no more than about six words and show instant visual proof. Do not open with “trust me,” a statistic, or a joke. Put any sourced statistic after the hook.
+
+2. **Use a real moment from the founder’s life.** For example: “Trousers fit my hips but never my waist.” A story is not a list of linen or tailoring features. Never invent an event, result, quote, or customer experience.
+
+3. **Use simple English.** Most of our Dubai audience speaks English as a second language. Write at A2–B1 level: short sentences, common words, no idioms, and no jokes that depend on native English. “The meeting could have been an email” failed.
+
+4. **Keep one point of view.** Use “I” for the founder’s story through the problem and turn. Do not switch halfway from “not made for me” to “made for you.” Use “Made for you. Only you.” once, at the end.
+
+5. **Link every beat.** Use a bridge line to explain what changed. Do not jump from the problem to measurements without saying why or how the founder got there.
+
+6. **Make the transition visible.** Keep the same framing and gesture. Show the wrong piece first, then the Shaklek piece. The founder says the problem lines while wearing the wrong piece.
+
+7. **Keep the real cost in the story.** Show the extra tailor payment, about half the price, and the wait all over again. Use the founder’s line: “Why pay twice?”
+
+8. **Show the payoff.** Do not just say the fit is easy. Show her button the trousers once and walk out without checking the mirror.
+
+9. **Use shared experience carefully.** Social proof can start with the founder’s real observation about what women experience. Back any study claim with its source shown on screen. Never make up reviews or borrow quotes.
+
+10. **Use a simple short-form structure.** Hook → problem → turn → proof → payoff → CTA. Or use before → after → bridge. Show what changed; keep each beat short and connected.
+
+11. **Make the CTA clear.** Speak one CTA, such as “Write your height in the comments.” Keep the Meta button as “Shop now.”
+
+12. **Stay within policy.** Do not make claims about the viewer’s body, such as “your skin.” Speak about the founder or the fabric. Make no health claims. Do not use em dashes.
+
+13. **Write, audit, then test.** GPT drafts the copy. Before filming, check every version against our sources in a blind audit. Stop polishing at about 7/10 and let test data decide what works.
+
+### Pre-filming checklist
+
+- [ ] Is the hook six words or fewer?
+- [ ] Does the opening show proof at once?
+- [ ] Is this a real founder moment?
+- [ ] Is the English simple and direct?
+- [ ] Does the story stay in “I” until the turn?
+- [ ] Does every beat have a clear bridge?
+- [ ] Is the wrong piece shown before ours?
+- [ ] Is the extra cost and wait included?
+- [ ] Is the payoff shown, with one spoken CTA?
+- [ ] Are sources checked, claims safe, and the button “Shop now”?
+
+_Added 2026-12-02 (written by GPT from the founder's feedback on Batch A)._
+
 ## Videos: MASTER podcast (French e-com, youtube.com/@MASTER_POD)
 
 No chapter is titled "Schwartz" across the 30 latest episodes. These are the

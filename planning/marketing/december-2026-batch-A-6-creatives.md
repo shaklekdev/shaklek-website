@@ -1,4 +1,4 @@
-# Batch A, trousers: FINAL for the test (2026-11-30, v2: audit fixes + storytelling shown)
+# Batch A, trousers: FINAL for the test (2026-12-02, v3: bridge line at the transition)
 
 # Batch A: Trousers
 
@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 0–3 | Founder in ready-to-wear trousers. She pulls the waist gap with her thumb. | “Stop buying pants and paying a tailor to fix them. I used to do that too.” | |
 | 3–7 | She shows the gap at her waist. | “They fit my hips, but never my waist. I paid the tailor again, about half the price, and waited again. Why pay twice?” | |
-| 7–8 | **TRANSITION:** Same framing. Now she wears Shaklek navy trousers and repeats the thumb test. Nothing to pull. | | |
+| 7–8 | **TRANSITION:** Same framing. Now she wears Shaklek navy trousers and repeats the thumb test. Nothing to pull. | “So I tried Shaklek trousers, made to fit my measurements.” | |
 | 8–12 | Close-ups of the tape at her waist and hips, then chalk and shears. | “We take your waist and hip measurements, then cut the trousers to match.” | 1m68 · cut to my measurements |
 | 12–14 | She buttons the trousers once, without checking the mirror, picks up her bag, and walks out. | “No more tailor visit. I get dressed and go.” | |
 | 14–16 | She walks out through the door. End card. | “Made for you. Only you.” | Made for you. Only you. |
@@ -29,7 +29,7 @@
 | 0–3 | Founder shows the back waist gap, with her thumb in the gap from the first frame. | “My hips fit. My waist has a gap.” | |
 | 3–6 | She shows the gap, then a tailor’s ticket. | “They fit my hips, but never my waist. I paid the tailor again, about half the price, and waited again. Why pay twice?” | |
 | 6–7 | Close-up of the waist gap. | | |
-| 7–8 | **TRANSITION:** Same framing. She now wears Shaklek navy trousers and repeats the thumb test. Nothing to pull. | | |
+| 7–8 | **TRANSITION:** Same framing. She now wears Shaklek navy trousers and repeats the thumb test. Nothing to pull. | “So I tried Shaklek trousers, made to fit my measurements.” | |
 | 8–11 | Close-ups of the tape at her waist and hips, then chalk and shears. | “We take your waist and hip measurements, then cut the trousers to match.” | 1m68 · cut to my measurements |
 | 11–12 | She buttons the trousers once, picks up her bag, and walks out without checking the mirror. | | |
 | 12–13 | She walks out through the door. End card. | “Made for you. Only you.” | Made for you. Only you. |
@@ -87,6 +87,5 @@ Label the photos: **Not made for me** | **Made for you. Only you.**
 
 **CTA:** Shop now
 
-- Made the turning moment visible: one button, then she picks up her bag and leaves without checking the mirror.
-- Added a clear problem-to-fix story to both statics in three short lines.
-- Applied the requested hooks and kept the founder’s locked lines, transition, end line, comment CTA, and measurement text.
+- Added a short bridge at the transition: she tried Shaklek trousers made to fit her measurements.
+- Added the same bridge to the short video; all other lines and timings remain unchanged.
