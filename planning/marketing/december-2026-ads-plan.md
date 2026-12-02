@@ -31,6 +31,8 @@ Framework: `breakthrough-advertising.md` (Schwartz) plus the MASTER podcast meth
 4. time on site
 5. add to cart → purchase
 
+Aligned 2026-12-02 with the [optimisation report](reports/Optimisation%20Meta%20petite%20marque.md): the test ad sets ALSO optimise for Purchase (playbook rule 1). The 7 days only ELIMINATE losers (hook rate, CTR, cost/LPV; cost per ATC/IC and cart → purchase as reads); a winner is declared on cost per purchase after 3-4 weeks cumulative.
+
 **Phase 2: SCALE (rest of December, ~AED 900)**
 - Keep only the 2-3 winning creatives and relaunch them in a Sales campaign
   optimised for **Purchase**.
@@ -70,7 +72,7 @@ publishing (shaklek-ads agent), copy through the marketing agent.
 ## Still open (her decisions)
 
 - Total budget confirmed (~AED 1,500)?
-- OK on Purchase optimisation before 10 orders (playbook rule 1)?
+- OK on Purchase optimisation before 10 orders: RESOLVED 2026-12-02, Purchase from the test on (rule 1 rewritten).
 - 3 test ad sets in parallel: RESOLVED 2026-11-29, founder OK. Rule 3 now
   applies to the selling phase, not to an equal-budget creative test.
 - 3 batches' scripts → she films 6-9 short videos.
