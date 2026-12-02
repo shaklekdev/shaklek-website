@@ -11,7 +11,7 @@ Spoken lines are the founder's, selected by impact; cut: "Imagine how my skin fe
 | 7–11 | Close-up, then medium shot. | I had acne on my face, back and chest. | |
 | 11–16 | She looks at the top and gestures to the fabric. | And the smell stayed on my clothes, sometimes even after washing. | |
 | 16–20 | She checks the label. | Most women never check the label. I didn't either. | |
-| 20–29 | Label and fabric; two picture-in-picture bubbles at the top show water beading on polyester and soaking into linen. | So I started checking labels and understood that most of what I was wearing was plastic, even from expensive brands. | “POLYESTER · ACRYLIC · NYLON = MADE FROM OIL AND GAS”; bubbles: “POLYESTER” / “LINEN” |
+| 20–29 | Label and fabric; two picture-in-picture bubbles at the top show water beading on polyester and soaking into linen. | So I looked closer and found most of what I wore was plastic, even from expensive brands. | “POLYESTER · ACRYLIC · NYLON = MADE FROM OIL AND GAS”; bubbles: “POLYESTER” / “LINEN” |
 | 29–34 | She speaks to camera. | Now everyone talks about clean brands, but there isn't enough choice. | |
 | 34–37 | Same framing and gesture; **TRANSITION** to her Shaklek linen top (ivory or navy Peplum Blouse, founder’s choice). | That's why I decided to launch Shaklek. | |
 | 37–42 | She wears the linen blouse; close-up of the label and linen weave in the light. | You don't have to choose between clean fabrics and something you like. | |
