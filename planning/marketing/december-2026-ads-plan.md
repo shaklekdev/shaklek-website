@@ -75,3 +75,12 @@ publishing (shaklek-ads agent), copy through the marketing agent.
   applies to the selling phase, not to an equal-budget creative test.
 - 3 batches' scripts → she films 6-9 short videos.
 - Check in Events Manager that the 17/11 purchase appears.
+
+## Added 2026-12-02: Batch D = CUSTOMISATION (founder OK, verified by GPT)
+
+Batch A stays on FIT (customisation only as support: her why "my fit, my style, a fair price" + 3 s of configurator). Customisation becomes its OWN batch, tested against the others; not yet the brand's lead message.
+- Desire: create a piece that matches her taste, and see it take shape before ordering.
+- Awareness: solution aware (she wants made-to-measure or customisation, does not know Shaklek).
+- Hook directions (GPT): "Choose the cut. See it before we sew it." / "Your linen, your length, your style. Preview your piece."
+- Evidence: TaleThread's longest-running ad is a customisation-list static ("Make the dress yours 👇 …"). A signal, not proof for us.
+- Configurator at the centre (screen recording).
