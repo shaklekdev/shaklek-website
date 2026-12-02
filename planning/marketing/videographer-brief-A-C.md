@@ -24,7 +24,7 @@ I pull at the gap at my waist with my thumb, then say:
 > Why pay twice?
 > I never found trousers that were my fit, my style, and a fair price.
 
-**A2. Shaklek white linen set (wide-leg trousers + top), SAME framing.** I start with the same thumb gesture, but now there is nothing to pull.
+**A2. Shaklek white linen set (wide-leg trousers + Draped Top), SAME framing.** I start with the same thumb gesture, but now there is nothing to pull.
 > So I made them.
 > That's why Shaklek trousers are cut to your measurements. Choose your fit, length and colour. And you don't have to move: we take your measurements online or at your house.
 > Ready in about 10 working days.
@@ -52,13 +52,13 @@ I pull at the gap at my waist with my thumb, then say:
 > Polyester is plastic, the same plastic as a water bottle. It traps sweat, while linen absorbs over 20 times more moisture.
 > But I couldn't find linen for women like me,
 
-**C3. Shaklek burgundy linen set (wide-leg trousers + top), SAME framing.** It continues the sentence from C2:
+**C3. Shaklek burgundy linen set (wide-leg trousers + Draped Top), SAME framing.** It continues the sentence from C2:
 > so I created Shaklek.
 > So you don't have to choose between clean fabrics and something you like.
 > We make clothes only from 100% linen. It's natural, breathable, and customisable to your taste.
 > After a long, hot day in Dubai, your favourite linen top still feels fresh. No plastic feeling. No smell.
 > Made for you. Only you.
-> Comment LINEN to see the blouse.
+> Comment LINEN to see the top.
 
 **Close-up 1, water drop (about 10 s, macro).** A drop of water on the synthetic top, where it beads up, then a drop on the linen, where it soaks in.
 
