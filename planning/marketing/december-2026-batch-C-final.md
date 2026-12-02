@@ -12,7 +12,7 @@
 | 20 | **TRANSITION:** On “That’s why I decided to launch Shaklek,” she switches from the synthetic top to her Shaklek linen top. | That’s why I decided to launch Shaklek. | — |
 | 20–30 | Now wearing her Shaklek linen top. | Clothes made only from 100% linen. It’s natural and breathable. It feels gentle on my skin. No more sweat trapped against my skin. No more plastic. Just comfort and materials that respect my skin. | 6 in 10 fibres made today are polyester |
 | 30–42 | Founder speaks to camera; show made-to-order process or measurements. | Shaklek is an engaged, customer-focused brand. We make only what you want, to your true measurements, and we customise every piece with your favourite details. | Linen absorbs over 20× more moisture than polyester<br>Ready in about 10 working days. *(near the made-to-order process)*<br>Picture-in-picture: configurator during “we customise every piece with your favourite details” |
-| 42–48 | End of a long day in Dubai. Still wearing her linen top, she lifts the fabric to her face and smiles, relaxed. | At the end of my day, I still feel fresh. | — |
+| 42–48 | End of a long day in Dubai. Still wearing her linen top, she lifts the fabric to her face and smiles, relaxed. | Even after a long, hot day, my linen feels fresh, and so do I. | — |
 | 48–50 | She looks to camera. Brand name appears. | Made for you. Only you. | Made for you. Only you. |
 | 50–53 | She smiles to camera. | Comment LINEN to see the blouse. | Comment LINEN |
 
@@ -30,7 +30,7 @@ Clothes made only from 100% linen. It’s natural and breathable. It feels gentl
 
 Shaklek is an engaged, customer-focused brand. We make only what you want, to your true measurements, and we customise every piece with your favourite details.
 
-At the end of my day, I still feel fresh.
+Even after a long, hot day, my linen feels fresh, and so do I.
 
 Made for you. Only you.
 
