@@ -25,7 +25,7 @@ Tourne les plans 1 à 5 en pantalon prêt-à-porter, puis change une seule fois 
 | 3 | Immobilise le cadre sur le vide, pouce toujours visible. | “Why pay twice?” |
 | 4 | Même cadrage, elle explique face caméra. Sur “So I made them”, coupe au même geste : elle porte le pantalon Shaklek et refait le test du pouce. Taille plate, rien à tirer. | “I never found trousers that were my fit, my style, and a fair price. So I made them.” |
 | 5 | En pantalon Shaklek, visage visible et espace libre en haut pour le widget. Au montage, insérer l’enregistrement d’écran : choix de coupe, longueur, couleur, mesures, commande. | “That’s why Shaklek trousers are cut to your measurements. Choose your fit, length and colour.” |
-| 6 | Son amie mesure son tour de taille puis ses hanches ; garder le ruban et les mesures lisibles. | “And you don't have to move: we take your measurements online or at your house, then cut your trousers to match.” |
+| 6 | Son amie mesure son tour de taille puis ses hanches ; garder le ruban et les mesures lisibles. | “And you don't have to move: we take your measurements online or at your house.” |
 | 7 | Montre la commande terminée, puis reviens sur elle portant le pantalon. | “Ready in about 10 working days.” |
 | 8 | Déjà en pantalon Shaklek : elle ferme le bouton une fois, marche vers la caméra, s’assoit, se relève, prend son sac et sort sans miroir. Les mains ne reviennent pas à la taille. | “You put them on. You already know they fit.” |
 | 9 | Face caméra, cadrage simple. | “Made for you. Only you.” |

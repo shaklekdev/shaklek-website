@@ -12,7 +12,7 @@
 | 6–13 | She shows the gap at her waist. | “They fit my hips, but not my waist. I paid the tailor again and waited again.” | + about half the price |
 | 13–15 | Hold on the gap at her waist. | “Why pay twice?” | + about half the price |
 | 15–25 | She explains her reason in the same framing. On “So I made them,” she appears in Shaklek trousers and repeats the thumb test. Nothing to pull. | “I never found trousers that were my fit, my style, and a fair price. So I made them.” | |
-| 25–38 | Her head stays on screen while a picture-in-picture widget at the top shows the configurator: choose fit, length and colour, add measurements, order online. Then show her friend measuring her at home. | “That’s why Shaklek trousers are cut to your measurements. Choose your fit, length and colour. And you don't have to move: we take your measurements online or at your house, then cut your trousers to match.” | |
+| 25–38 | Her head stays on screen while a picture-in-picture widget at the top shows the configurator: choose fit, length and colour, add measurements, order online. Then show her friend measuring her at home. | “That’s why Shaklek trousers are cut to your measurements. Choose your fit, length and colour. And you don't have to move: we take your measurements online or at your house.” | |
 | 38–41 | Show the completed order, then hold on the founder wearing the trousers. | “Ready in about 10 working days.” | |
 | 41–51 | Already wearing the Shaklek trousers, she walks toward the camera with confidence, sits and stands, picks up her bag, and walks out. Her hands never touch the waistband. | “You put them on. You already know they fit.” | 1m68 · cut to my measurements |
 | 51–54 | End card. | “Made for you. Only you.” | Made for you. Only you. |
@@ -34,7 +34,7 @@
 | 4–9 | She shows the gap in her ready-to-wear trousers. | “I paid the tailor again and waited again.” | + about half the price |
 | 9–11 | Hold on the gap at her waist. | “Why pay twice?” | + about half the price |
 | 11–19 | She explains why she made Shaklek trousers. On “So I made them,” she appears in the Shaklek pair in the same framing and repeats the thumb test. Nothing to pull. | “I never found trousers that were my fit, my style, and a fair price. So I made them.” | |
-| 19–33 | Her head stays on screen while a picture-in-picture widget shows the configurator: choose fit, length and colour, add measurements, order online. Then show her friend measuring her at home. | “That’s why Shaklek trousers are cut to your measurements. Choose your fit, length and colour. And you don't have to move: we take your measurements online or at your house, then cut your trousers to match.” | |
+| 19–33 | Her head stays on screen while a picture-in-picture widget shows the configurator: choose fit, length and colour, add measurements, order online. Then show her friend measuring her at home. | “That’s why Shaklek trousers are cut to your measurements. Choose your fit, length and colour. And you don't have to move: we take your measurements online or at your house.” | |
 | 33–36 | Show the completed order, then hold on her wearing the trousers. | “Ready in about 10 working days.” | |
 | 36–39 | She is already wearing the Shaklek trousers. She moves with confidence, sits and stands, picks up her bag and walks out. Her hands never touch the waistband. | “You put them on. You already know they fit.” | 1m68 · cut to my measurements |
 | 39–41 | End card. | “Made for you. Only you.” | Made for you. Only you. |
@@ -112,7 +112,7 @@ Counts use spoken words divided by each row’s full shot duration.
 | 6–13 | “They fit my hips, but not my waist. I paid the tailor again and waited again.” | 16 | 7 s | 2.29 |
 | 13–15 | “Why pay twice?” | 3 | 2 s | 1.50 |
 | 15–25 | “I never found trousers that were my fit, my style, and a fair price. So I made them.” | 19 | 10 s | 1.90 |
-| 25–38 | “That’s why Shaklek trousers are cut to your measurements. Choose your fit, length and colour. And you don't have to move: we take your measurements online or at your house, then cut your trousers to match.” | 41 | 13 s | 3.15 |
+| 25–38 | “That’s why Shaklek trousers are cut to your measurements. Choose your fit, length and colour. And you don't have to move: we take your measurements online or at your house.” | 41 | 13 s | 3.15 |
 | 38–41 | “Ready in about 10 working days.” | 6 | 3 s | 2.00 |
 | 41–51 | “You put them on. You already know they fit.” | 9 | 10 s | 0.90 |
 | 51–54 | “Made for you. Only you.” | 5 | 3 s | 1.67 |
@@ -126,7 +126,7 @@ Counts use spoken words divided by each row’s full shot duration.
 4. “I never found trousers that were my fit, my style, and a fair price. So I made them.”
 5. “That’s why Shaklek trousers are cut to your measurements.”
 6. “Choose your fit, length and colour.”
-7. “And you don't have to move: we take your measurements online or at your house, then cut your trousers to match.”
+7. “And you don't have to move: we take your measurements online or at your house.”
 8. “Ready in about 10 working days.”
 9. “You put them on. You already know they fit.”
 10. “Made for you. Only you.”
