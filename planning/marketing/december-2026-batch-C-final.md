@@ -1,3 +1,52 @@
+# Batch C, polyester: v12 = FOUNDER'S OWN VERSION, polished (FINAL main video) 2026-12-02
+
+## MAIN VIDEO v12 (current)
+
+## 1. Polished spoken lines
+
+1. My clothes felt like a plastic bag. The smell stayed on my clothes, sometimes even after washing. I had acne on my back and chest.
+2. It made me look closer at what touched my skin day and night.
+3. I looked at the label that most of us never check. Most of my clothes were made of polyester, acrylic, nylon, even in expensive brands.
+6. And I discovered that polyester is plastic, the same plastic as a water bottle.
+8. Now everyone talks about clean brands, but there isn't enough choice.
+9. That's why I launched Shaklek.
+10. So you don't have to choose between clean fabrics and something you like.
+11. We make clothes only from 100% linen. It's natural and breathable, and you can customise it to your taste.
+12. After a long, hot day in Dubai, your favorite linen top still feels fresh. No plastic feeling. No smell.
+13. Made for you. Only you.
+14. Comment LINEN to see the blouse.
+
+## 2. Full video table
+
+| Seconds | What we see | What she says | On-screen text |
+|---|---|---|---|
+| 0–4 | In the Dubai sun, she pulls a clear plastic bag off a hanger. | 1. My clothes felt like a plastic bag. | CLOTHES THAT FEEL LIKE PLASTIC? |
+| 4–8 | She holds up the clothes, then briefly shows the fabric. | The smell stayed on my clothes, sometimes even after washing. | — |
+| 8–12 | She gestures to her back and chest, then looks at the clothes. | I had acne on my back and chest. | — |
+| 12–16 | Close-up of her checking a clothing label. | 2. It made me look closer at what touched my skin day and night. | — |
+| 16–20 | Label close-up. | 3. I looked at the label that most of us never check. | 100% POLYESTER |
+| 20–24 | Show clothes from different brands. | Most of my clothes were made of polyester, acrylic, nylon, even in expensive brands. | — |
+| 24–28 | Water-bottle insert, followed by water-drop bubbles comparing polyester and linen. | 6. And I discovered that polyester is plastic, the same plastic as a water bottle. | POLYESTER = PET |
+| 28–32 | Continue the bubbles comparison. | — | LINEN ABSORBS OVER 20× MORE MOISTURE |
+| 32–36 | She speaks to camera. | 8. Now everyone talks about clean brands, but there isn't enough choice. | — |
+| 36–40 | TRANSITION: same framing and gesture; she is now wearing her Shaklek linen top. | 9. That's why I launched Shaklek. | — |
+| 40–44 | Close-up of a linen label, then configurator picture-in-picture. | 10. So you don't have to choose between clean fabrics and something you like. 11. We make clothes only from 100% linen. It's natural and breathable, and you can customise it to your taste. | 100% LINEN |
+| 44–48 | Show the configurator while she speaks. | 11. It's natural and breathable, and you can customise it to your taste. | — |
+| 48–52 | End-of-day payoff: she lifts the fabric to her face and smiles. | 12. After a long, hot day in Dubai, your favorite linen top still feels fresh. | — |
+| 52–56 | She smiles to camera. | No plastic feeling. No smell. 13. Made for you. Only you. | — |
+| 56–60 | End card. | 14. Comment LINEN to see the blouse. | Comment LINEN |
+
+## 3. Changements de mots et raisons
+
+- **the → The** : majuscule au début de la phrase.
+- **even from → even in** : préposition plus naturelle pour parler de vêtements de marques chères.
+- **discovered: Polyester is → discovered that polyester is** : construction grammaticale plus naturelle dans une phrase parlée.
+- **that's I → That's why I** : correction de la grammaire pour exprimer la raison du lancement.
+- **So that You → So you** : « so that » n'était pas nécessaire ici, et « you » ne prend pas de majuscule au milieu de la phrase.
+- **and customisable to your taste → and you can customise it to your taste** : ajout de « you can » et « it » pour former une phrase complète et naturelle.
+
+---
+
 # Batch C, polyester: v11 (hook + all 14 locked lines in order; 75 s, transition at 43 s) 2026-12-02
 
 ## MAIN VIDEO v11 (current)
