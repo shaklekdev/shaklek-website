@@ -1,4 +1,4 @@
-# Batch A, trousers: FINAL for the test (2026-12-02, v6: verified, configurator + real measuring scene)
+# Batch A, trousers: FINAL for the test (2026-12-02, v7: founder's why)
 
 ## Batch A: Trousers
 
@@ -7,13 +7,13 @@
 | Seconds | What we see | What she says | On-screen text |
 |---|---|---|---|
 | 0–3 | Founder in ready-to-wear trousers. She pulls the waist gap with her thumb. | “Stop buying pants and paying a tailor to fix them. I used to do that too.” | |
-| 3–8 | She shows the gap at her waist. | “They fit my hips, but not my waist. I paid the tailor again and waited again.” | |
-| 8–11 | **TRANSITION:** Same framing. She appears in Shaklek navy trousers and repeats the thumb test. Nothing to pull. | “That’s why Shaklek trousers are cut to your measurements.” | |
-| 11–14 | Screen recording of the Shaklek configurator. Show choices for fit, length and colour, then the measurement step. | “Choose your fit, length and colour. Add your measurements.” | Choose your fit, length and colour. Add your measurements. |
-| 14–17 | At home, a friend naturally measures the founder’s waist and hips with a tape. | | |
-| 17–20 | She buttons her trousers once, picks up her bag and walks out without checking the mirror. | “No more tailor visit. I get dressed and go.” | 1m68 · cut to my measurements |
-| 20–22 | End card. | “Made for you. Only you.” | Made for you. Only you. |
-| 22–25 | End card. | “Comment your height and usual trouser size. We’ll help you choose.” | Order this week to wear them before New Year |
+| 3–8 | She shows the gap at her waist. | “They fit my hips, but not my waist. I paid the tailor again and waited again.” | + about half the price |
+| 8–15 | **TRANSITION:** Same framing. She appears in Shaklek navy trousers and repeats the thumb test. Nothing to pull. | “I never found trousers that were my fit, my style, and a fair price. So I made them. That’s why Shaklek trousers are cut to your measurements.” | |
+| 15–18 | Screen recording of the Shaklek configurator. Show choices for fit, length and colour, then the measurement step. | “Choose your fit, length and colour. Add your measurements.” | Choose your fit, length and colour. Add your measurements. |
+| 18–20 | At home, a friend naturally measures the founder’s waist and hips with a tape. | | |
+| 20–22 | She buttons her trousers once, picks up her bag and walks out without checking the mirror. | “No more tailor visit. I get dressed and go.” | 1m68 · cut to my measurements |
+| 22–24 | End card. | “Made for you. Only you.” | Made for you. Only you. |
+| 24–27 | End card. | “Comment your height and usual trouser size. We’ll help you choose.” | Order this week to wear them before New Year |
 
 **Primary text:** Made-to-measure trousers. Free fitting in Dubai. Order this week to wear them before New Year.
 
@@ -23,17 +23,17 @@
 
 ### UPDATED VARIANTS
 
-#### 1. Short video: “The waist gap” (15 seconds)
+#### 1. Short video: “The waist gap” (20 seconds)
 
 | Seconds | What we see | What she says | On-screen text |
 |---|---|---|---|
 | 0–3 | Founder shows the back waist gap, with her thumb in the gap from the first frame. | “My hips fit. My waist has a gap.” | |
-| 3–6 | She shows the gap in her ready-to-wear trousers. | “I paid the tailor again and waited again.” | |
-| 6–8 | **TRANSITION:** Same framing. She appears in Shaklek navy trousers and repeats the thumb test. Nothing to pull. | “Shaklek cuts them to your measurements.” | |
-| 8–10 | Screen recording of the configurator, showing fit, length, colour and measurements. | “Choose your fit, length and colour. Add your measurements.” | Choose your fit, length and colour. Add your measurements. |
-| 10–12 | At home, a friend naturally measures her waist and hips with a tape. | | 1m68 · cut to my measurements |
-| 12–14 | She buttons her trousers once, picks up her bag and walks out. | “No more tailor visit. I get dressed and go.” | |
-| 14–15 | End card. | “Made for you. Only you.” | Made for you. Only you. |
+| 3–7 | She shows the gap in her ready-to-wear trousers. | “I paid the tailor again and waited again.” | + about half the price |
+| 7–15 | **TRANSITION:** Same framing. She appears in Shaklek navy trousers and repeats the thumb test. Nothing to pull. | “I never found trousers that were my fit, my style, and a fair price. So I made them. That’s why Shaklek trousers are cut to your measurements.” | |
+| 15–17 | Screen recording of the configurator, showing fit, length, colour and measurements. | “Choose your fit, length and colour. Add your measurements.” | Choose your fit, length and colour. Add your measurements. |
+| 17–18 | At home, a friend naturally measures her waist and hips with a tape. | | 1m68 · cut to my measurements |
+| 18–19 | She buttons her trousers once, picks up her bag and walks out. | “No more tailor visit. I get dressed and go.” | |
+| 19–20 | End card. | “Made for you. Only you.” | Made for you. Only you. |
 
 **Primary text:** I paid the tailor again and waited again. Made-to-measure trousers.
 
@@ -88,6 +88,5 @@ Label the photos: **Not made for me** | **Made for you. Only you.**
 
 **CTA:** Shop now
 
-Swapped the close-ups for a configurator screen recording and a natural at-home measuring scene.  
-Shortened the spoken lines and updated the comment prompt; kept the thumb test and walking exit.  
-Moved “100% natural linen” to the statics’ small print and kept the New Year order message on screen.
+Added the founder’s verbatim why before the measurement-cut line in both videos and extended the timing so the spoken copy fits.  
+Added “+ about half the price” during the tailor line and kept “Why pay twice?” removed.
