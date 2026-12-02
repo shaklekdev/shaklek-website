@@ -25,7 +25,7 @@ iPhone stable, pantalon prêt-à-porter, pantalon Shaklek bleu marine, mètre ru
 | 3 | Immobilise-toi avec le pouce dans le vide à la taille. | “Why pay twice?” |
 | 4 | **Transition.** Sans bouger le téléphone, reprends exactement le cadrage et la pose du plan 3, mais en pantalon Shaklek bleu marine. Répète le test du pouce : montre qu’il n’y a rien à tirer. | “I never found trousers that were my fit, my style, and a fair price. So I made them. That’s why Shaklek trousers are cut to your measurements.” |
 | 5 | **Enregistrement d’écran**, fait directement sur le téléphone ou l’ordinateur : montre les choix de coupe, longueur et couleur, puis l’étape des mesures. Ne filme pas l’écran avec l’iPhone. | “Choose your fit, length and colour. Add your measurements.” |
-| 6 | **Ton amie te mesure naturellement** à la maison : un plan net du mètre autour de la taille, puis des hanches. | — |
+| 6 | **Ton amie te mesure naturellement** à la maison : un plan net du mètre autour de la taille, puis des hanches. Plan de ~8 s. | “And you don't have to move: we take your measurements online or at your house, then cut your trousers to match.” |
 | 7 | Enregistrement d’écran : montre l’étape des mesures, puis la commande terminée. | “Ready in about 10 working days.” |
 | 8 | Reçois le colis, enfile le pantalon, ferme le bouton une seule fois, prends ton sac et sors sans regarder le miroir. | “I put them on. I already know they fit.” |
 | 9 | Plan de fin simple, face caméra ou carton de fin. | “Made for you. Only you.” |
