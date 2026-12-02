@@ -17,25 +17,25 @@ Deliverables: 6 video takes, 2 photos, 2 short close-ups.
 
 ## VIDEO A: trousers (3 takes + 2 photos)
 
-**A1. Ready-made trousers, facing camera, framed from the head to the waist.**
+**A1. Ready-made white trousers, facing camera, framed from the head to the waist.**
 I pull at the gap at my waist with my thumb, then say:
 > Stop buying pants and paying a tailor to fix them. I used to do that too.
 > They fit my hips, but not my waist. I paid the tailor again and waited again.
 > Why pay twice?
 > I never found trousers that were my fit, my style, and a fair price.
 
-**A2. Shaklek trousers, SAME framing.** I start with the same thumb gesture, but now there is nothing to pull.
+**A2. Shaklek white linen set (wide-leg trousers + top), SAME framing.** I start with the same thumb gesture, but now there is nothing to pull.
 > So I made them.
 > That's why Shaklek trousers are cut to your measurements. Choose your fit, length and colour. And you don't have to move: we take your measurements online or at your house.
 > Ready in about 10 working days.
 > Made for you. Only you.
 > Comment your height and usual trouser size. We'll help you choose.
 
-**A3. Movement, no talking.** I walk towards the camera, sit down, stand up, pick up my bag and walk out of frame. Full body, wearing the Shaklek trousers.
+**A3. Movement, no talking.** I walk towards the camera, sit down, stand up, pick up my bag and walk out of frame. Full body, wearing the Shaklek white set.
 
 **Photos, same place, same pose.** Three-quarter view from behind (45°), wearing the white bodysuit tucked in, with flat shoes and my hands joined in front.
-- Photo 1: ready-made trousers (the waist gaps at the back).
-- Photo 2: Shaklek trousers.
+- Photo 1: ready-made white trousers (the waist gaps at the back).
+- Photo 2: Shaklek white wide-leg trousers.
 
 ---
 
@@ -52,7 +52,7 @@ I pull at the gap at my waist with my thumb, then say:
 > Polyester is plastic, the same plastic as a water bottle. It traps sweat, while linen absorbs over 20 times more moisture.
 > But I couldn't find linen for women like me,
 
-**C3. Linen Peplum Blouse, SAME framing.** It continues the sentence from C2:
+**C3. Shaklek burgundy linen set (wide-leg trousers + top), SAME framing.** It continues the sentence from C2:
 > so I created Shaklek.
 > So you don't have to choose between clean fabrics and something you like.
 > We make clothes only from 100% linen. It's natural, breathable, and customisable to your taste.
