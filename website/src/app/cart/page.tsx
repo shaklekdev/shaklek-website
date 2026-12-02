@@ -10,6 +10,7 @@ import { cartThumbnail } from "@/lib/cartThumbnail";
 import { MAX_QUANTITY_PER_ITEM } from "@/lib/pricing";
 import { CART_INCLUDED_LINE } from "@/data/included";
 import CheckoutForm from "@/components/CheckoutForm";
+import { SET_OFFER_ON, setPriceFor, setSide, setUnitPrice } from "@/data/sets";
 import IncludedInPrice from "@/components/IncludedInPrice";
 
 /** The slider set a cart line's product uses. The line stores a slug, so the
@@ -23,7 +24,7 @@ function paramKeyForLine(line: { slug: string; category: string }): string {
 }
 
 export default function CartPage() {
-  const { items, removeItem, setQuantity, total } = useCart();
+  const { items, removeItem, setQuantity, total, setUnits } = useCart();
 
   if (items.length === 0) {
     return (
@@ -43,6 +44,15 @@ export default function CartPage() {
   }
 
   const thumbnails = Object.fromEntries(items.map((item) => [item.id, cartThumbnail(item)]));
+  const anyInSet = setUnits.some((u) => u > 0);
+  // Each set is one top + one trousers, so half the set units is the set count.
+  const setsInCart = setUnits.reduce((a, u) => a + u, 0) / 2;
+  const setsTotal = items.reduce((sum, i, n) => sum + setUnitPrice(i.price) * setUnits[n], 0);
+  // The set nudge (mix and match): a top or trousers left over without a
+  // partner. Shows the side that is missing; only while the offer is on.
+  const leftover = items.find((i, n) => setSide(i.slug) && i.quantity > setUnits[n]);
+  const missingSide = SET_OFFER_ON && leftover ? (setSide(leftover.slug) === "top" ? "trousers" : "top") : null;
+  const nudgePrice = leftover ? setPriceFor(leftover.slug) : null;
 
   return (
     <div className="flex flex-1 flex-col bg-bg">
@@ -51,7 +61,7 @@ export default function CartPage() {
         <h1 className="text-[26px] text-text">Your cart</h1>
 
         <div className="mt-8 space-y-4">
-          {items.map((item) => (
+          {items.map((item, n) => (
             <div
               key={item.id}
               className="flex gap-4 rounded-shaklek-sm border border-border bg-surface p-4"
@@ -79,10 +89,21 @@ export default function CartPage() {
                 <div className="flex items-start justify-between gap-2">
                   <p className="text-[15px] font-medium text-text">{item.name}</p>
                   <div className="text-right">
-                    <p className="font-display text-lg text-text whitespace-nowrap">
-                      AED {item.price * item.quantity}
-                    </p>
-                    {item.quantity > 1 && (
+                    {/* Units in a set are NOT priced per piece here: a 549 shirt
+                        shown at 412 reads as an advertised reduction (DET
+                        special-offer permit). They are counted once, in the
+                        set row above the total, at the set's own price. */}
+                    {item.quantity > setUnits[n] && (
+                      <p className="font-display text-lg text-text whitespace-nowrap">
+                        AED {item.price * (item.quantity - setUnits[n])}
+                      </p>
+                    )}
+                    {setUnits[n] > 0 && (
+                      <p className="text-[12px] text-accent whitespace-nowrap">
+                        {item.quantity > setUnits[n] ? `+ ${setUnits[n]} in the set` : "Part of the set"}
+                      </p>
+                    )}
+                    {item.quantity - setUnits[n] > 1 && (
                       <p className="text-[11px] text-text-3 whitespace-nowrap">
                         AED {item.price} each
                       </p>
@@ -175,6 +196,31 @@ export default function CartPage() {
           ))}
         </div>
 
+        {/* SET NUDGE, founder 2026-12-02. Switched off with the set offer
+            (src/data/sets.ts). Wording by shaklek-marketing,
+            2026-12-02. */}
+        {missingSide && nudgePrice && (
+          <Link
+            href="/catalog"
+            className="mt-4 block rounded-shaklek-sm border border-accent bg-surface-2 px-4 py-3 text-sm text-text hover:bg-surface"
+          >
+            Add any {missingSide} to make it a set: AED {nudgePrice.from ? "from " : ""}
+            {nudgePrice.aed} for both pieces.{" "}
+            <span className="underline underline-offset-2">See the collection</span>
+          </Link>
+        )}
+
+        {/* THE SET ROW: every set in the cart, at the set's own price. */}
+        {setsInCart > 0 && (
+          <div className="mt-4 flex items-center justify-between rounded-shaklek-sm border border-border bg-surface p-4">
+            <p className="text-[15px] font-medium text-text">
+              {setsInCart === 1 ? "The set" : `${setsInCart} sets`}{" "}
+              <span className="text-xs font-normal text-text-2">top and trousers</span>
+            </p>
+            <p className="font-display text-lg text-text whitespace-nowrap">AED {setsTotal}</p>
+          </div>
+        )}
+
         {/* Stacked below 640px: at 390px the total and two buttons shared one row
             and both wrapped mid-word -- founder review 2026-11-11. */}
         <div className="mt-8 flex flex-col gap-5 border-t border-border pt-6 sm:flex-row sm:items-center sm:justify-between">
@@ -190,7 +236,7 @@ export default function CartPage() {
             redirects to /cart (next.config.ts). Stripe's cancel_url still says
             /checkout and lands here through that redirect. */}
         <div className="mt-6">
-          <CheckoutForm total={total} />
+          <CheckoutForm total={total} setPriceApplied={anyInSet} />
         </div>
         {/* Founder 2026-11-23: no pre-order link (the @shaklek username route
             does not open a chat, and wa.me/<number> shows her number). WE

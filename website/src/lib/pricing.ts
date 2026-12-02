@@ -1,4 +1,5 @@
 import { catalog, type CatalogItem } from "@/data/catalog";
+import { lineTotal, setUnitPrice, setUnitsFor } from "@/data/sets";
 
 // The server-side pricing authority. NOTHING about money may come from the
 // request body -- /api/orders used to pass items[].price straight into
@@ -52,7 +53,16 @@ export type PricedItem = {
   // or a Navy dress could be ordered and would land on the tailor's sheet in a
   // colour we never photographed, and in White's case never sell.
   color: string;
+  // How many of `quantity` are priced as part of a set (src/data/sets.ts), and
+  // the unit price they carry. 0 whenever the set offer is switched off.
+  setUnits: number;
+  setPrice: number;
 };
+
+/** The unit price of the n-th garment (0-based) of a priced line. */
+export function unitPriceAt(item: PricedItem, n: number): number {
+  return n < item.setUnits ? item.setPrice : item.price;
+}
 
 // Own-property only: "constructor" and friends walk the prototype chain and
 // come back truthy -- see isKnownColor in DesignCustomizer.tsx.
@@ -100,6 +110,8 @@ export function resolveItem(item: IncomingItem): PricedItem | null {
     category: catalogItem.category,
     price: catalogItem.price,
     color,
+    setUnits: 0,
+    setPrice: setUnitPrice(catalogItem.price),
   };
 }
 
@@ -141,6 +153,15 @@ export function resolveOrderPricing(items: IncomingItem[]):
     priced.push(resolved);
   }
 
-  const total = priced.reduce((sum, item) => sum + item.price * item.quantity, 0);
+  // Set pricing is computed over the WHOLE order, from server-resolved slugs and
+  // quantities only. Nothing in the request can claim a set.
+  setUnitsFor(priced).forEach((units, i) => {
+    priced[i].setUnits = units;
+  });
+
+  const total = priced.reduce(
+    (sum, item) => sum + lineTotal(item.price, item.quantity, item.setUnits),
+    0,
+  );
   return { ok: true, priced, total };
 }

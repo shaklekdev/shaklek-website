@@ -6,6 +6,7 @@ import Image from "next/image";
 import { useUser } from "@clerk/nextjs";
 import type { CatalogItem } from "@/data/catalog";
 import { includedWith } from "@/data/catalog";
+import { setPriceFor, setSide } from "@/data/sets";
 import IncludedInPrice from "@/components/IncludedInPrice";
 import { SHEET_INCLUDED, SIZE_LINE_TAILORED, FIT_COVERED_LINE } from "@/data/included";
 
@@ -312,6 +313,26 @@ export default function DesignCustomizer({ item }: { item: CatalogItem }) {
   }, [item.slug, item.name, item.category, item.price]);
 
   const price = item.price;
+  // THE SET PRICE, founder 2026-12-02: "make this obvious for anyone that lands
+  // on the page". A price of its own -- never "% off", never a crossed-out
+  // price (a reduced-price advert needs a DET permit; see src/data/sets.ts).
+  const setPrice = setPriceFor(item.slug);
+  const otherSide = setSide(item.slug) === "top" ? "trousers" : "top";
+  // MIX AND MATCH, founder 2026-12-02: any top with any trousers. A box, so it
+  // reads as a privilege (founder: "more clear that a set has a privilege
+  // pricing"). "Bought separately" states our own list prices added up -- no "instead
+  // of", no crossed-out figure (DET permit; src/data/sets.ts).
+  const setLine = setPrice ? (
+    <div className="border border-text px-3 py-2.5 text-left">
+      <p className="text-[10px] font-semibold tracking-[0.16em] text-text">THE SET PRIVILEGE</p>
+      <p className="mt-0.5 text-[13px] text-text">With any {otherSide} from our collection</p>
+      <p className="mt-0.5 font-display text-xl font-semibold text-text">
+        AED {setPrice.from ? "from " : ""}{setPrice.aed}{" "}
+        <span className="font-sans text-xs font-normal text-text-2">for both pieces</span>
+      </p>
+      {!setPrice.from ? <p className="text-[12px] text-text-2">Bought separately: AED {setPrice.separately.toLocaleString("en-US")}</p> : null}
+    </div>
+  ) : null;
   const colorVariant = item.colorImages?.[spec.color];
   // paramKeyFor, not item.category: an item may declare its own slider set,
   // and the combo key must be built from THAT set or two products in one
@@ -507,6 +528,7 @@ export default function DesignCustomizer({ item }: { item: CatalogItem }) {
                  included"). Do not put it back. ONE line: nowrap, 12px, 259px
                  wide against 328px available at 360. Only "All included" is
                  the link. */
+              <>
               <p className="flex items-center justify-end gap-1.5 whitespace-nowrap text-[12px] leading-4 text-text-2 lg:hidden">
                 <button
                   type="button"
@@ -524,6 +546,8 @@ export default function DesignCustomizer({ item }: { item: CatalogItem }) {
                   </svg>
                 </button>
               </p>
+              {setLine ? <div className="mt-3 lg:hidden">{setLine}</div> : null}
+              </>
             }
             spec={spec}
             onSpecChange={setSpec}
@@ -655,6 +679,7 @@ export default function DesignCustomizer({ item }: { item: CatalogItem }) {
               <div>
                 <p className="text-xs text-text-3">Total</p>
                 <p className="font-display text-2xl text-text">AED {price}</p>
+                {setLine ? <div className="mt-3">{setLine}</div> : null}
                 {/* ⚠️ NO VISIT LINE HERE, AND DO NOT PUT ONE BACK. One lived
                     here from 2026-09-14 -- "We come to you and measure you.
                     Free, in Dubai." -- on the reasoning that the size section

@@ -23,7 +23,14 @@ const PROMO_ENABLED = process.env.NEXT_PUBLIC_PROMO_ENABLED === "true";
 
 const LAST_ORDER_KEY = "shaklek-last-order";
 
-export default function CheckoutForm({ total }: { total: number }) {
+export default function CheckoutForm({
+  total,
+  setPriceApplied = false,
+}: {
+  total: number;
+  /** The set price applies to this cart (src/data/sets.ts): codes do not combine with it. */
+  setPriceApplied?: boolean;
+}) {
   const router = useRouter();
   const { items, clear } = useCart();
 
@@ -82,13 +89,14 @@ export default function CheckoutForm({ total }: { total: number }) {
   // What Stripe said this code is worth. Display only -- the real discount
   // is applied by Stripe against the code itself, and the amount finally
   // charged is read back off the signed webhook. Nothing here moves money.
-  const [promo, setPromo] = useState<{
+  const [enteredPromo, setPromo] = useState<{
     code: string;
     percentOff: number | null;
     amountOffAed: number | null;
   } | null>(null);
-
-
+  // NON-STACKING, founder 2026-12-02: once the set price applies, an entered
+  // code is ignored here and never sent. /api/orders refuses the pair anyway.
+  const promo = setPriceApplied ? null : enteredPromo;
 
   const previewDiscount = promo ? previewDiscountAed(total, promo) : 0;
   const previewTotal = promo ? previewTotalAed(total, promo) : total;
@@ -223,7 +231,10 @@ export default function CheckoutForm({ total }: { total: number }) {
           exist (none is active in Stripe). To bring it back for an influencer or
           White Friday code: set NEXT_PUBLIC_PROMO_ENABLED=true in Amplify, ADD
           it to the build-spec env allowlist, and redeploy. */}
-      {PROMO_ENABLED && (
+      {PROMO_ENABLED && setPriceApplied && (
+        <p className="mb-5 text-xs text-text-3">This order is at the set price. Codes apply to orders without a set.</p>
+      )}
+      {PROMO_ENABLED && !setPriceApplied && (
       <div className="mb-5">
         <label htmlFor="promo-code" className="mb-2 block text-sm text-text">
           Discount code <span className="text-text-3">(optional)</span>

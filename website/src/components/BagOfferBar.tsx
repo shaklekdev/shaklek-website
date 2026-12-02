@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
+import { SET_OFFER_ON, SET_TOPS, setPriceFor } from "@/data/sets";
 
 // THE LAUNCH OFFER BAR, founder 2026-11-07: a thin line at the top of every
 // page so the bag offer survives the opening (the coming-soon page that carried
@@ -62,14 +64,17 @@ export default function BagOfferBar() {
   // second both were drawn on top of each other; founder, 2026-11-13: the
   // bar "mixes the two texts". Now the slot fades to 0, the message swaps
   // while invisible, then fades back in. Only one is ever visible.
-  const [showDelivery, setShowDelivery] = useState(false);
+  // Which message the phone slot shows: 0 bag, 1 delivery, 2 the set price
+  // (only while the set offer is on, src/data/sets.ts).
+  const [slot, setSlot] = useState(0);
+  const slots = SET_OFFER_ON ? 3 : 2;
   const [fading, setFading] = useState(false);
   useEffect(() => {
     let swap: number | undefined;
     const id = window.setInterval(() => {
       setFading(true);
       swap = window.setTimeout(() => {
-        setShowDelivery((v) => !v);
+        setSlot((v) => (v + 1) % slots);
         setFading(false);
       }, 400);
     }, 6000);
@@ -77,7 +82,16 @@ export default function BagOfferBar() {
       window.clearInterval(id);
       window.clearTimeout(swap);
     };
-  }, []);
+  }, [slots]);
+  const showDelivery = slot === 1;
+  const showSet = slot === 2;
+  const setPrice = setPriceFor(SET_TOPS[0]);
+  // Founder 2026-12-02: the set privilege must be seen from the home page too.
+  const setLine = setPrice ? (
+    <Link href="/catalog" className="underline-offset-2 hover:underline">
+      The set privilege: any top + any trousers, AED {setPrice.aed}
+    </Link>
+  ) : null;
 
   const bagLine = (
     <>
@@ -100,9 +114,9 @@ export default function BagOfferBar() {
         <button
           type="button"
           onClick={() => setOpen(true)}
-          aria-hidden={showDelivery}
-          tabIndex={showDelivery ? -1 : 0}
-          className={`col-start-1 row-start-1 block w-full ${showDelivery ? "invisible" : ""}`}
+          aria-hidden={slot !== 0}
+          tabIndex={slot !== 0 ? -1 : 0}
+          className={`col-start-1 row-start-1 block w-full ${slot !== 0 ? "invisible" : ""}`}
         >
           {bagLine}
         </button>
@@ -112,6 +126,14 @@ export default function BagOfferBar() {
         >
           {deliveryLine}
         </span>
+        {setLine ? (
+          <span
+            aria-hidden={!showSet}
+            className={`col-start-1 row-start-1 flex items-center justify-center ${showSet ? "" : "invisible"}`}
+          >
+            {setLine}
+          </span>
+        ) : null}
       </div>
       {/* Tablet and up: both on one line. */}
       <div className="hidden w-full items-center justify-center gap-x-3 bg-surface-2 px-4 py-2 text-center text-xs tracking-wide text-text sm:flex sm:flex-wrap">
@@ -122,6 +144,14 @@ export default function BagOfferBar() {
           ·
         </span>
         <span>{deliveryLine}</span>
+        {setLine ? (
+          <>
+            <span aria-hidden="true" className="text-text-3">
+              ·
+            </span>
+            <span>{setLine}</span>
+          </>
+        ) : null}
       </div>
       {open ? (
         <div

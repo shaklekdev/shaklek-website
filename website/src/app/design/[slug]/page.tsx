@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import DesignCustomizer from "@/components/DesignCustomizer";
 import { catalog, completeTheLook } from "@/data/catalog";
+import { setPriceFor, setSide } from "@/data/sets";
 import CatalogCard from "@/components/CatalogCard";
 import type { Metadata } from "next";
 import { DEFAULT_OG_IMAGE, NOINDEX, pageMetadata } from "@/lib/seo";
@@ -51,6 +52,9 @@ export default async function DesignPage({
 
   if (!item) notFound();
   const looks = completeTheLook(item.slug);
+  // The set price (src/data/sets.ts), shown only while the offer is switched on.
+  const setPrice = setPriceFor(item.slug);
+  const otherSide = setSide(item.slug) === "top" ? "trousers" : "top";
 
   return (
     <div className="flex flex-1 flex-col bg-bg">
@@ -125,6 +129,16 @@ export default async function DesignPage({
       {looks.length ? (
         <section className="mx-auto w-full max-w-xl px-4 pb-16 sm:px-6 lg:max-w-5xl">
           <h2 className="border-t border-border pt-8 text-lg text-text">Complete your look</h2>
+          {/* Wording checked by shaklek-marketing, 2026-12-02.
+              A price of its own, never "% off" or a crossed-out price. */}
+          {setPrice ? (
+            <p className="mt-2 text-sm text-text-2">
+              Wear it as a set with any {otherSide}:{" "}
+              <span className="text-text">
+                AED {setPrice.from ? "from " : ""}{setPrice.aed} for both pieces
+              </span>
+            </p>
+          ) : null}
           <div className="mt-5 grid grid-cols-2 gap-x-5 gap-y-8 sm:gap-x-6 lg:grid-cols-3">
             {looks.map((l) => (
               <CatalogCard key={l.slug} item={l} cta={false} />

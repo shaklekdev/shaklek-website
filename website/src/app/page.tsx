@@ -5,6 +5,7 @@ import Concept from "@/components/home/Concept";
 import EditorialBanner from "@/components/home/EditorialBanner";
 import WhyChooseUsPhotos from "@/components/home/WhyChooseUsPhotos";
 import ProductRail from "@/components/home/ProductRail";
+import SetPrivilege from "@/components/home/SetPrivilege";
 import BackToTop from "@/components/BackToTop";
 import HomeFaq from "@/components/home/HomeFaq";
 import {
@@ -56,6 +57,8 @@ export default function Home() {
       <Header />
       {/* Full-bleed photo hero since 2026-11-21 (founder, Zavi structure). */}
       <HomeHero />
+      {/* The set privilege, founder 2026-12-02. Nothing while the offer is off. */}
+      <SetPrivilege />
       {/* Founder + marketing agent, 2026-11-12: a cold visitor from an ad must
           see the clothes first (COS / Arket pattern), then the one unusual
           mechanism (private home fitting), then the reasons. */}

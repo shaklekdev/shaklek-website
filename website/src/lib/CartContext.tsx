@@ -3,6 +3,7 @@
 import { createContext, useContext, useEffect, useState, useCallback } from "react";
 import { MAX_QUANTITY_PER_ITEM } from "@/lib/pricing";
 import { catalog } from "@/data/catalog";
+import { lineTotal, setUnitsFor } from "@/data/sets";
 
 export type CartItem = {
   id: string;
@@ -38,6 +39,8 @@ type CartContextValue = {
   removeItem: (id: string) => void;
   clear: () => void;
   total: number;
+  /** Units of each line priced as part of a set, aligned with `items`. */
+  setUnits: number[];
 };
 
 const CartContext = createContext<CartContextValue | null>(null);
@@ -163,11 +166,14 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
 
   const clear = useCallback(() => setItems([]), []);
 
-  const total = items.reduce((sum, i) => sum + i.price * i.quantity, 0);
+  // Same set-pricing code the server charges with (src/data/sets.ts), so the
+  // total shown is the total sent to Stripe. All zeros while the offer is off.
+  const setUnits = setUnitsFor(items);
+  const total = items.reduce((sum, i, n) => sum + lineTotal(i.price, i.quantity, setUnits[n]), 0);
 
   return (
     <CartContext.Provider
-      value={{ items, addItem, updateItem, setQuantity, removeItem, clear, total }}
+      value={{ items, addItem, updateItem, setQuantity, removeItem, clear, total, setUnits }}
     >
       {children}
     </CartContext.Provider>

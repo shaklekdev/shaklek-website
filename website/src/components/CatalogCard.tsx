@@ -1,4 +1,5 @@
 import { includedWith } from "@/data/catalog";
+import { setPriceFor } from "@/data/sets";
 import Link from "next/link";
 import type { CatalogItem } from "@/data/catalog";
 import { colors } from "@/data/colors";
@@ -84,7 +85,16 @@ export default function CatalogCard({
             the product page's meta description, the image alt text, and the
             Meta product feed -- so do not delete it from the type. It is only
             the visible line under the name that is gone. */}
-        <p className="mt-1.5 text-xs text-text-2">AED {item.price}</p>
+        <p className="mt-1.5 text-xs text-text-2">
+          AED {item.price}
+          {/* The set price, founder 2026-12-02 (src/data/sets.ts). Its own
+              price, never "% off". Wording checked by shaklek-marketing. */}
+          {setPriceFor(item.slug) ? (
+            <span className="text-text">
+              {" "}· Set {setPriceFor(item.slug)!.from ? "from " : ""}AED {setPriceFor(item.slug)!.aed}
+            </span>
+          ) : null}
+        </p>
       </Link>
 
       {/* Says the piece is not fixed.

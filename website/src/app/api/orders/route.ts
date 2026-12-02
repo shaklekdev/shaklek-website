@@ -2,7 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 import { eq } from "drizzle-orm";
 import { getDb, schema } from "@/db/client";
 import { getStripe } from "@/lib/stripe";
-import { resolveOrderPricing, type PricedItem } from "@/lib/pricing";
+import { resolveOrderPricing, unitPriceAt, type PricedItem } from "@/lib/pricing";
+import { lineTotal, setPairsIn } from "@/data/sets";
 import { resolveFabric } from "@/data/fabrics";
 import { catalog, includedWith, type CatalogItem } from "@/data/catalog";
 import { customerChosenLabels, paramKeyFor } from "@/data/parameterSliders";
@@ -142,7 +143,7 @@ async function persistOrder(
 
   await tx.insert(schema.orderItems).values(
     items.flatMap((item, index) =>
-      Array.from({ length: priced[index].quantity }, () => ({
+      Array.from({ length: priced[index].quantity }, (_, n) => ({
         orderId: orderRow.id,
         name: priced[index].name,
         category: priced[index].category,
@@ -171,7 +172,9 @@ async function persistOrder(
             )
           : [],
         freeformNotes: text(item.freeformNotes),
-        priceAed: String(priced[index].price),
+        // The price this garment was actually sold at: the set price for the
+        // units that form a set (src/data/sets.ts), the catalogue price else.
+        priceAed: String(unitPriceAt(priced[index], n)),
         hasReferenceImage: Boolean(item.previewImage),
       })),
     ),
@@ -329,6 +332,18 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: false, error: pricing.error }, { status: 400 });
   }
   const { priced, total: serverTotal } = pricing;
+
+  // NON-STACKING, founder 2026-12-02: the set price and a promotion code never
+  // combine. Refused outright rather than silently dropped, so the customer is
+  // never charged a different number from the one she was shown. Checked on
+  // the SERVER-resolved set units, before any Stripe lookup and before the
+  // order row is written.
+  if (requestedCode && priced.some((p) => p.setUnits > 0)) {
+    return NextResponse.json(
+      { ok: false, error: "A discount code can't be added to the set price. Remove the code to continue." },
+      { status: 400 },
+    );
+  }
 
   // Checked against the server-resolved quantities, never the request's.
   const units = priced.reduce((sum, item) => sum + item.quantity, 0);
@@ -549,21 +564,37 @@ export async function POST(req: NextRequest) {
       // because no discount exists yet at this point; the webhook corrects it
       // to what Stripe charged.
       ...(promotionCodeId ? { discounts: [{ promotion_code: promotionCodeId }] } : {}),
-      line_items: priced.map((item) => ({
-        quantity: item.quantity,
-        price_data: {
-          currency: "aed",
-          unit_amount: Math.round(item.price * 100),
-          // The 949 buys a shayla too, so the paid record says so (site
-          // review 2026-11-01). Derived from the server-priced category.
-          product_data: {
-            name: item.name,
-            ...(includedWith(item.category).length
-              ? { description: `Includes a matching ${includedWith(item.category).map((p) => p.name.toLowerCase()).join(" and ")}` }
-              : {}),
+      // Garments outside a set at their catalogue price, then ONE line per set
+      // at the set's own price ("The set: Oversized Shirt + Relaxed Trousers").
+      // Never the set's pieces at 412 / 464: a piece shown below its list
+      // price reads as an advertised reduction (DET permit; src/data/sets.ts).
+      line_items: [
+        ...priced
+          .filter((item) => item.quantity > item.setUnits)
+          .map((item) => ({
+            quantity: item.quantity - item.setUnits,
+            price_data: {
+              currency: "aed",
+              unit_amount: Math.round(item.price * 100),
+              // The 949 buys a shayla too, so the paid record says so (site
+              // review 2026-11-01). Derived from the server-priced category.
+              product_data: {
+                name: item.name,
+                ...(includedWith(item.category).length
+                  ? { description: `Includes a matching ${includedWith(item.category).map((p) => p.name.toLowerCase()).join(" and ")}` }
+                  : {}),
+              },
+            },
+          })),
+        ...setPairsIn(priced).map(({ top, bottom, count }) => ({
+          quantity: count,
+          price_data: {
+            currency: "aed",
+            unit_amount: Math.round((top.setPrice + bottom.setPrice) * 100),
+            product_data: { name: `The set: ${top.name} + ${bottom.name}` },
           },
-        },
-      })),
+        })),
+      ],
       success_url: `${origin}/order-confirmed?order_id=${orderId}&t=${accessToken}`,
       cancel_url: `${origin}/checkout`,
     });
@@ -626,7 +657,12 @@ export async function POST(req: NextRequest) {
   const emailItems = items.map((item, index) => ({
     ...item,
     name: priced[index].name,
-    price: priced[index].price,
+    // Average unit price of the line, so price x quantity in the email equals
+    // what the line costs once set pricing applies (whole dirhams unless a
+    // line is only partly in a set).
+    price:
+      lineTotal(priced[index].price, priced[index].quantity, priced[index].setUnits) /
+      priced[index].quantity,
     quantity: priced[index].quantity,
     // Resolved, not the request's strings, so this path and the DB path agree.
     color: priced[index].color,
