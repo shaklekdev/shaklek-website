@@ -94,3 +94,14 @@ Label the photos: **Not made for me** | **Made for you. Only you.**
 7. “You put them on. You already know they fit.”
 8. “Made for you. Only you.”
 9. “Comment your height and usual trouser size. We'll help you choose.”
+---
+## Statics, FINAL (founder decisions 2026-12-02; mockups in brand-assets/ads-2026-12/batch-A-statics/)
+
+**Static "Ready-made brands vs Shaklek"** (not-made-for-me.html): title READY-MADE BRANDS VS SHAKLEK; two photos same pose (LEFT = founder's real photo, ready-made trousers, thumb in the waist gap, TO SHOOT; RIGHT = Shaklek); labels NOT MADE FOR YOU | MADE FOR YOU;
+✕ EXTRA TAILOR COST | ✓ FIT GUARANTEE · ✕ EXTRA TAILOR TRIPS | ✓ PRIVATE HOME FITTING OR ONLINE · ✕ ONE DESIGN FOR ALL | ✓ CHOOSE YOUR DESIGN DETAILS · ✕ WAIST GAP, WRONG LENGTH | ✓ MADE TO YOUR TRUE MEASUREMENTS · ✕ OFTEN SYNTHETIC | ✓ 100% NATURAL LINEN; logo + AED 619 at the bottom. Founder pushed back on the GPT audit: the "other brands vs us" format is common and effective; keep.
+
+**Static "Made only for you"** (make-them-yours.html): logo; MADE ONLY FOR YOU.; 4 real catalog photos of the navy CUFFED TROUSERS (banded-trousers) STRAIGHT·FULL / WIDE·FULL / STRAIGHT·CROPPED / WIDE·CROPPED; 4 colour swatches; MADE TO YOUR TRUE MEASUREMENTS / CUSTOMISED WITH YOUR FAVOURITE DETAILS; CUFFED TROUSERS · 100% LINEN · AED 619. GPT audit 6/10; founder rejected "blouse sold separately" (TROUSERS is in the price line) and bigger/fewer photos (would lose the customisation). No generation needed.
+
+**Native static** (native.html): founder quote "They fit my hips, not my waist. So I made trousers to measure." + 100% LINEN / MADE TO MEASURE / AED 619 + photo. Optional third static.
+
+Consistency: the founder should wear the CUFFED TROUSERS (banded) in the videos and the ads should link to /design/banded-trousers.
