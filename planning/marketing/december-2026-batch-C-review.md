@@ -1,38 +1,38 @@
-| Principe (source) | Application | Où / manque |
+## 1. Checklist
+
+| Principe (source) | Appliqué ? | Où / manque |
 |---|---|---|
-| Un désir dominant (Schwartz) | ⚠️ | Le script mêle éviter le polyester, le confort et les vêtements personnalisés. Choisir un seul désir. |
-| Niveau de conscience à froid (Schwartz) | ⚠️ | L’acné et les étiquettes ouvrent sur un problème, mais le produit arrive à 20 s et la marque est nommée dès le pivot. |
-| Sophistication 5 : identification (Schwartz) | ❌ | Le texte vend surtout le lin et ses propriétés; il ne montre pas clairement qui la fondatrice devient ni le rôle qu’elle veut incarner. |
-| Intensification (Schwartz) | ⚠️ | « the smell stayed… even after washing » intensifie le problème, puis les preuves s’enchaînent sans développer un même désir. |
-| Mécanisation (Schwartz) | ⚠️ | « made… to your true measurements » et le configurateur concernent la personnalisation, pas le mécanisme central polyester/lin. |
-| Gradualisation (Schwartz) | ✅ | « I started checking labels » mène à « most of what I was wearing was plastic ». |
-| Concentration (Schwartz / MASTER) | ⚠️ | Polyester est nommé et comparé au lin, mais aucune comparaison visible par le toucher ou sous une lampe n’est prévue. |
-| Camouflage (Schwartz) | ❌ | Format fondateur face caméra, marque et arguments explicites dès le premier tiers; pas de post de vie quotidienne. |
-| « Why of the why » (MASTER) | ⚠️ | L’acné et l’odeur sont des motifs personnels; le désir émotionnel plus profond n’est pas formulé. « Just comfort » reste générique. |
-| Moments de vie de l’avatar (MASTER) | ⚠️ | « after a long, hot day » est évoqué à 42 s, sans scène précise montrant le moment où la gêne culmine. |
-| Copie d’une structure gagnante (MASTER) | ❌ | Pas d’emprunt visible à une structure gagnante de TaleThread, Legend London ou DND Active; le script suit surtout une liste de bénéfices. |
-| Structure DR en 5 temps (hook/problème/mécanisme/preuve/offre+CTA) | ⚠️ | Problème 0–16 s; mécanisme, preuves et CTA existent, mais pas de hook bref, d’offre concrète ni de parcours d’achat. |
-| Hook gagnant TaleThread / statique (TaleThread) | ❌ | Pas de hook court tel que « like wearing a plastic bag » ou « 0% polyester »; aucune statique n’est incluse dans cette vidéo. |
-| 8 étapes Legend London (source) |  |  |
-| Hook d’identité | ❌ | Ouverture sur « I had no idea… », sans identité/avatar ciblé. |
-| Preuve sociale | ❌ | Aucune observation partagée ou preuve sociale; la marque est nouvelle et n’a pas d’avis. |
-| Mauvaise version | ⚠️ | Le haut synthétique est montré, mais sans comparaison visuelle claire avec le lin. |
-| Mécanisme zone par zone | ❌ | Aucun test comparatif tissu contre tissu. |
-| Bénéfice sans effort | ⚠️ | « No more trapped sweat » est affirmé; aucun résultat concret n’est montré. |
-| Preuve de taille | ❌ | Aucune preuve de taille; ce n’est pas central pour cet angle, mais la personnalisation détourne l’attention. |
-| Urgence réelle | ⚠️ | « Ready in about 10 working days » est affiché, sans expliquer le parcours ni donner de raison d’agir maintenant. |
-| CTA commentaire | ✅ | « Comment LINEN to see the blouse. » |
-| Mots des clientes (VOC) | ⚠️ | Le script reprend odeur et sueur, mais pas les formulations fortes validées : « like wearing a trash bag », « 0% polyester », « hard to find 100% natural ». |
-| Anglais simple pour Dubaï | ⚠️ | Plusieurs formulations sont abstraites ou marketing : « engaged, customer-focused », « materials that respect you », « to your true measurements ». |
-| Un seul CTA | ✅ | Un seul CTA parlé : « Comment LINEN… » |
-| Meta / vérité | ⚠️ | « Imagine how my skin felt » interpelle le corps de la spectatrice; « No more plastic » et « your linen feels fresh, and so do you » sont des affirmations trop absolues. |
+| Un désir dominant (Schwartz) | ⚠️ partiel | « clean fabrics » et « something you like » pointent vers le choix de matières, mais l’acné, l’odeur et la chaleur ajoutent plusieurs désirs. |
+| Niveau de conscience à froid (Schwartz) | ⚠️ partiel | L’ouverture « My clothes felt like a plastic bag » est concrète. Mais l’acné et « clean brands » amènent vite le produit et le vocabulaire de catégorie. |
+| Sophistication 5 : identification | ⚠️ partiel | « I was done wearing what I didn’t understand » pose une identité. Ensuite, l’argument devient surtout fonctionnel : « 100% linen », mesures, personnalisation. |
+| Intensification | ⚠️ partiel | L’inconfort monte avec « plastic bag », « acne », puis « the smell stayed… even after washing », mais ces détails dispersent l’angle. |
+| Mécanisation | ✅ | Les bulles montrent l’eau sur polyester et lin ; le configurateur illustre la personnalisation. |
+| Gradualisation | ⚠️ partiel | « I had no idea what they were made of » → « I looked closer » → composition : enchaînement plausible, mais le passage à l’acné n’est pas démontré. |
+| Concentration | ⚠️ partiel | « Most of what I wore was plastic, even from expensive brands » oppose les matières, mais reste une affirmation large ; la comparaison visuelle est limitée aux bulles d’eau. |
+| Camouflage éditorial | ⚠️ partiel | Début en récit à la première personne, puis formulation publicitaire : « We make only what you want… » et carton de marque. |
+| « Why of the why » (MASTER) | ⚠️ partiel | « You don’t have to choose between clean fabrics and something you like » exprime le bénéfice émotionnel ; le motif personnel plus profond n’est pas explicité. |
+| Moments de vie de l’avatar (MASTER) | ⚠️ partiel | « day and night » et « After a long, hot day in Dubai » situent le vécu, mais aucun moment précis n’est montré en détail. |
+| Copy mining d’une structure gagnante (MASTER) | ❌ | Pas de structure gagnante de TaleThread ou Legend London reprise de façon identifiable. |
+| 5 temps DR : hook / problème / mécanisme / preuve / offre + CTA | ⚠️ partiel | Hook et problème : présents. Mécanisme : lin/configurateur. Preuve : bulles et étiquette, mais peu de démonstration. Offre : pas d’offre explicite ; CTA : « Comment LINEN… ». |
+| Legend London : 8 étapes | ⚠️ partiel | **Identité** : « I was done wearing… » ; **preuve sociale** : « Most women… » non sourcé ; **mauvaise version** : polyester montré ; **mécanisme zone par zone** : absent ; **payoff facile** : « still feels fresh », seulement dit ; **preuve de taille** : absente ; **urgence réelle** : 10 jours est un délai, pas une urgence ; **CTA commentaire** : présent. |
+| TaleThread : hooks gagnants et statique | ⚠️ partiel | Hook VOC « like a plastic bag » repris ; aucune structure TaleThread identifiable. La statique est hors périmètre de cette vidéo. |
+| Mots des clientes (VOC) | ✅ | Reprend « like wearing a trash bag » en variante (« like a plastic bag ») et l’odeur qui persiste après lavage. |
+| Anglais simple pour Dubaï (A2–B1) | ⚠️ partiel | Globalement clair ; « clean brands », « true measurements » et « customise every piece » sont plus abstraits/marketing. |
+| Un seul CTA | ✅ | « Comment LINEN to see the blouse. » |
+| Garde-fous Meta / vérité | ⚠️ partiel | L’acné est racontée à la première personne, sans causalité explicite. Mais « It made me more aware » peut suggérer un lien, et « Most women never check the label » n’est pas étayé. |
 
-**Storytelling : 3/10.** Il y a un problème personnel puis un changement de vêtement, mais pas de vrai tournant ni de payoff démontré.
+## 2. Verdict storytelling
 
-**Alignement global : 4/10.**
+**Arc réel, mais incomplet — 5/10.** Moment et tension sont présents ; le tournant « So I launched Shaklek » arrive sans pont assez clair, et le payoff est surtout affirmé.
 
-**Trois écarts prioritaires — corrections exactes**
+## 3. Alignement global
 
-1. Remplacer l’ouverture par un hook court fondé sur le VOC, puis montrer immédiatement le tissu synthétique : « I felt like I was wearing a plastic bag. »
-2. Retirer acné, personnalisation et promesses générales; construire une seule comparaison visuelle polyester/lin, avec une preuve filmée et sourcée.
-3. Remplacer « your linen feels fresh, and so do you » par un bénéfice observable et mesuré, puis garder un seul CTA : « Comment LINEN to see the blouse. »
+**6/10.**
+
+## 4. Trois écarts prioritaires
+
+- **Resserrer l’angle et le risque de causalité :** retirer l’acné de cette vidéo et garder l’histoire « polyester → odeur après lavage → choix du lin ».
+- **Relier le tournant à la solution :** remplacer « So I launched Shaklek » par une phrase vraie expliquant pourquoi elle a lancé la marque pour proposer du lin qu’elle aime porter.
+- **Montrer plutôt que promettre le payoff et la preuve :** filmer le test de goutte et le port du top après la journée ; supprimer « Most women never check the label » faute de source.
+
+**Prête à filmer ? Non, pas encore : clarifier l’angle et sécuriser le lien acné/matière avant tournage.**

@@ -11,8 +11,8 @@
 | 7–11 | Close-up, then medium shot. | I had acne on my face, back and chest. | |
 | 11–14 | She looks at the top and gestures to the fabric. | It made me more aware of what I put against my skin, day and night. | |
 | 14–19 | She looks at the top and gestures to the fabric. | And the smell stayed on my clothes, sometimes even after washing. | |
-| 19–23 | She checks the label. | Most women never check the label. I didn't either. | |
-| 23–32 | Label and fabric; two picture-in-picture bubbles at the top show water beading on polyester and soaking into linen. | So I looked closer and found most of what I wore was plastic, even from expensive brands. | “POLYESTER · ACRYLIC · NYLON = MADE FROM OIL AND GAS”; bubbles: “POLYESTER” / “LINEN” |
+| 19–23 | She checks the label. | Most of us never check the label. I didn't either. | |
+| 23–32 | Label and fabric; two picture-in-picture bubbles at the top show water beading on polyester and soaking into linen. | So I looked closer and found most of what I wore was plastic, even from expensive brands. | “POLYESTER · ACRYLIC · NYLON = MADE FROM OIL AND GAS”, then “POLYESTER = PET, THE SAME PLASTIC AS WATER BOTTLES”; bubbles: “POLYESTER” / “LINEN” with caption “LINEN ABSORBS OVER 20× MORE MOISTURE”. Sources: Britannica (PET), ASTM D1909 (0.4% vs 8.75%) |
 | 32–37 | She speaks to camera. | Now everyone talks about clean brands, but there isn't enough choice. | |
 | 37–40 | Same framing and gesture; **TRANSITION** to her Shaklek linen top (ivory or navy Peplum Blouse, founder’s choice). | I was done wearing what I didn't understand. So I launched Shaklek. | |
 | 40–45 | She wears the linen blouse; close-up of the label and linen weave in the light. | You don't have to choose between clean fabrics and something you like. | |
@@ -33,7 +33,7 @@ It made me more aware of what I put against my skin, day and night.
 
 And the smell stayed on my clothes, sometimes even after washing.
 
-Most women never check the label. I didn't either.
+Most of us never check the label. I didn't either.
 
 So I looked closer and found most of what I wore was plastic, even from expensive brands.
 
