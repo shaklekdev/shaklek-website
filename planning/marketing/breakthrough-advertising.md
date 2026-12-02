@@ -189,3 +189,18 @@ They cite Breakthrough Advertising as a base reading (iuHAeqx4JP8 15:09) and use
 - Segwise, headlines and images per level (2026): https://segwise.ai/blog/advertising-awareness-levels-2026
 - AdLibrary, awareness stages in Facebook ads: https://adlibrary.com/posts/awareness-stages-facebook-ads
 - Copyskool, copy demo per level: https://copyskool.substack.com/p/demo-how-to-write-copy-for-each-level
+
+## Trust with a stranger + what makes a good ad (MASTER transcripts, Legend London; extracted 2026-12-02)
+
+- Prove with the image, not with words ("le visuel est 100 fois plus puissant pour prouver", zWKE6cAyZ7k 27:19).
+- Reassure the rational brain: "will it work for me? is it simple? is it fast?" (zWKE6cAyZ7k 24:16).
+- Objections live in the comments: a founder video that reads an objection and answers it ("why is it so expensive?") (zWKE6cAyZ7k 13:08); post-purchase survey "what almost stopped you?" (16:11). The comment section is a landing page: answer objections there (WXX0D05R1HQ 46:22).
+- Show the site and the buying path in the ad, so it is not "an unknown place" (zWKE6cAyZ7k 29:19). For us: 5 s of the customizer.
+- The founder's TRUE why, said once, simply; authentic beats "too marketing" (qAtvstPWA5k 8:04-22:12). "It's not your fault" + the enemy (iuHAeqx4JP8 12:08).
+- Script in blocks: hook → lead (why it is for her) → framework → visual direction; re-read as the customer, re-read the next day (DEhsG02pBy8 33:16).
+- Hook breaks the pattern and targets the avatar; with Andromeda "the hook does the targeting" (zWKE6cAyZ7k 18:12). Open loop + visual rehooks.
+- Ad → page congruence: trust is decided in the first second (same product, same codes) (zWKE6cAyZ7k 32:20).
+- Volume: per batch ~10 concepts × 3 variations, iterate on winning angles (iuHAeqx4JP8 22:13).
+- Their data (to TEST, not a rule): a face in the hook lowered ROAS on their brands; premium product shots raised it (6EI1J_caDTw 31:18).
+- Real customer content later: QR card in the parcel for an honest video (qAtvstPWA5k 2:01).
+- Rejected: fake "native" testimonials, AI founders, invented review counts, fake urgency, actors as passers-by.
