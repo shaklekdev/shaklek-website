@@ -6,7 +6,7 @@
 
 1. My clothes felt like a plastic bag. Because they were. The smell stayed on my clothes, sometimes even after washing. I had acne on my back and chest.
 2. All this made me look more closely at what touched my skin day and night.
-3. I looked at the labels most of us never check. I saw that most of my clothes were made of polyester, acrylic, or nylon, even from expensive brands.
+3. I looked at the labels most of us never check. I saw that most of my clothes were made of polyester, even from expensive brands.
 4. And I discovered that polyester is plastic, the same plastic as a water bottle.
 5. I couldn’t find linen clothes I liked, so I made my own.
 6. That’s why I launched Shaklek.
@@ -26,7 +26,7 @@ Timings are approximate, based on about 2.5 spoken words per second. Visual reho
 | 5–8 | Rehook: quick cut to her back and chest, framed modestly; keep it matter-of-fact. | I had acne on my back and chest. | — |
 | 8–12 | She checks a clothing label. | All this made me look more closely at what touched my skin day and night. | WHAT TOUCHES YOUR SKIN? |
 | 12–16 | Rehook: close-up of the label, readable in frame. | I looked at the labels most of us never check. | 100% POLYESTER |
-| 16–21 | She turns over a few labels, then looks at the camera. | I saw that most of my clothes were made of polyester, acrylic, or nylon, even from expensive brands. | POLYESTER • ACRYLIC • NYLON |
+| 16–21 | She turns over a few labels, then looks at the camera. | I saw that most of my clothes were made of polyester, even from expensive brands. | POLYESTER • ACRYLIC • NYLON |
 | 21–25 | Rehook: water bottle insert beside a polyester label. | And I discovered that polyester is plastic, the same plastic as a water bottle. | POLYESTER = PET |
 | 25–30 | Simple water-drop bubbles compare polyester and linen. | — | LINEN ABSORBS OVER 20× MORE MOISTURE |
 | 30–34 | She speaks to camera; cut to a simple rack or a few clothing options. | | MORE CHOICE, PLEASE |
