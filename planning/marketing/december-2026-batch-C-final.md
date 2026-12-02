@@ -1,0 +1,185 @@
+# Batch C, polyester: v5 = founder's script + ending (2026-12-02)
+
+## MAIN VIDEO v5 (current)
+
+## 1. Full script table
+
+| seconds | what we see | what she says | on-screen text |
+|---|---|---|---|
+| 0–7 | Founder in a synthetic top. | I had no idea what my clothes were made of. I had acne on my face, back and chest. And the smell stayed on my clothes, sometimes even after washing. | — |
+| 7–16 | She checks clothing labels. | So I started checking labels and understood that most of what I was wearing was plastic, even from expensive brands. Polyester, acrylic and nylon are made from oil and gas. | Polyester = PET, the same plastic as water bottles |
+| 16–20 | Close-up of the fabric against her skin. | Imagine how my skin felt under those clothes. | About 500,000 microfibres released in a 6 kg wash |
+| 20 | **TRANSITION:** On “That’s why I decided to launch Shaklek,” she switches from the synthetic top to her Shaklek linen top. | That’s why I decided to launch Shaklek. | — |
+| 20–30 | Now wearing her Shaklek linen top. | Clothes made only from 100% linen. It’s natural and breathable. It feels gentle on my skin. No more sweat trapped against my skin. No more plastic. Just comfort and materials that respect my skin. | 6 in 10 fibres made today are polyester |
+| 30–42 | Founder speaks to camera; show made-to-order process or measurements. | Shaklek is an engaged, customer-focused brand. We make only what you want, to your true measurements, and we customise every piece with your favourite details. | Linen absorbs over 20× more moisture than polyester<br>Ready in about 10 working days. *(near the made-to-order process)*<br>Picture-in-picture: configurator during “we customise every piece with your favourite details” |
+| 42–48 | End of a long day in Dubai. Still wearing her linen top, she lifts the fabric to her face and smiles, relaxed. | At the end of my day, I still feel fresh. | — |
+| 48–50 | She looks to camera. Brand name appears. | Made for you. Only you. | Made for you. Only you. |
+| 50–53 | She smiles to camera. | Comment LINEN to see the blouse. | Comment LINEN |
+
+## 2. Spoken lines alone
+
+I had no idea what my clothes were made of. I had acne on my face, back and chest. And the smell stayed on my clothes, sometimes even after washing.
+
+So I started checking labels and understood that most of what I was wearing was plastic, even from expensive brands. Polyester, acrylic and nylon are made from oil and gas.
+
+Imagine how my skin felt under those clothes.
+
+That’s why I decided to launch Shaklek.
+
+Clothes made only from 100% linen. It’s natural and breathable. It feels gentle on my skin. No more sweat trapped against my skin. No more plastic. Just comfort and materials that respect my skin.
+
+Shaklek is an engaged, customer-focused brand. We make only what you want, to your true measurements, and we customise every piece with your favourite details.
+
+At the end of my day, I still feel fresh.
+
+Made for you. Only you.
+
+Comment LINEN to see the blouse.
+
+## 3. Alternative endings
+
+At the end of my day, my linen still feels fresh. Made for you. Only you. Comment LINEN to see the blouse.
+
+Even after a long day, my linen feels fresh. Made for you. Only you. Comment LINEN to see the blouse.
+
+---
+
+# (older versions below)
+# Batch C, polyester: v4 = FOUNDER'S OWN SCRIPT polished by GPT (2026-12-02)
+
+## MAIN VIDEO v4
+
+### 1. Polished script
+
+| seconds | what we see | what she says | on-screen text |
+|---|---|---|---|
+| 0–7 | Founder in a synthetic top. | I had no idea what my clothes were made of. I had acne on my face, back and chest. And the smell stayed on my clothes, sometimes even after washing. | — |
+| 7–16 | She checks clothing labels. | So I started checking labels and understood that most of what I was wearing was plastic, even from expensive brands. Polyester, acrylic and nylon are made from oil and gas. | Polyester = PET, the same plastic as water bottles |
+| 16–20 | Close-up of the fabric against her skin. | Imagine how my skin felt under those clothes. | About 500,000 microfibres released in a 6 kg wash |
+| 20 | **TRANSITION:** On “That’s why I decided to launch Shaklek,” she switches from the synthetic top to her Shaklek linen top. | That’s why I decided to launch Shaklek. | — |
+| 20–30 | Now wearing her Shaklek linen top. | Clothes made only from 100% linen. It’s natural and breathable. It feels gentle on my skin. No more sweat trapped against my skin. No more plastic. Just comfort and materials that respect my skin. | 6 in 10 fibres made today are polyester |
+| 30–42 | Founder speaks to camera; show made-to-order process or measurements. | Shaklek is an engaged, customer-focused brand. We make only what you want, to your true measurements, and we customise every piece with your favourite details. | Linen absorbs over 20× more moisture than polyester |
+
+### 2. Spoken lines alone
+
+I had no idea what my clothes were made of. I had acne on my face, back and chest. And the smell stayed on my clothes, sometimes even after washing.
+
+So I started checking labels and understood that most of what I was wearing was plastic, even from expensive brands. Polyester, acrylic and nylon are made from oil and gas.
+
+Imagine how my skin felt under those clothes.
+
+That’s why I decided to launch Shaklek. Clothes made only from 100% linen. It’s natural and breathable. It feels gentle on my skin. No more sweat trapped against my skin. No more plastic. Just comfort and materials that respect my skin.
+
+Shaklek is an engaged, customer-focused brand. We make only what you want, to your true measurements, and we customise every piece with your favourite details.
+
+### 3. Notes
+
+- J’ai gardé l’acné comme expérience personnelle, sans lien de cause à effet.
+- J’ai remplacé les micro-produits chimiques par « oil and gas ».
+- J’ai simplifié certaines phrases pour qu’elles soient plus naturelles à l’oral.
+- J’ai placé les chiffres à l’écran pour alléger le discours.
+- J’ai marqué le changement de haut sur la phrase demandée.
+
+---
+
+# Batch C, polyester: v3 (main video shortened, natural; statics unchanged from v2)
+
+## MAIN VIDEO v3 (current)
+
+| Seconds | What we see | What she says | On-screen text |
+|---|---|---|---|
+| 0–4 | Founder speaks to camera in a polyester top. | “I had acne on my back and chest. I started reading labels.” | |
+| 4–8 | She turns slightly to show the top. Close-up of the label: **100% polyester**. | “Then I noticed the smell stayed after washing.” | **100% POLYESTER** |
+| 8–13 | She holds the label beside the fabric. | “I learned polyester is plastic. It holds sweat. Linen absorbs over 20 times more.” | **POLYESTER IS PLASTIC** · Made from oil and gas<br>**1 polyester wash: about 500,000 microfibres**<br>Moisture absorption: **0.4% polyester / 8.75% linen** |
+| 13–16 | She looks at the camera, then reaches toward the lens. | “So I made a linen top.” | |
+| 16 | **TRANSITION:** Same framing and gesture. She is now wearing the Shaklek Peplum Blouse in navy. Light shows its linen texture. | | **100% LINEN · FROM FLAX** |
+| 16–23 | Configurator appears picture-in-picture as she selects details. Show measurement options. | “You choose the details. Measure online or at your house in Dubai.” | **MEASURE ONLINE OR AT HOME IN DUBAI** |
+| 23–26 | She walks toward camera in the blouse. Show the fit and movement. | “Ready in about 10 working days.” | **READY IN ABOUT 10 WORKING DAYS** |
+| 26–31 | She turns to show the back, then faces camera with an easy smile. | “At the end of my day, it still feels fresh.” | **MADE FOR YOU. ONLY YOU.** |
+| 31–34 | Product close-up and comment prompt. | “Comment LINEN to see the blouse.” | **COMMENT LINEN** |
+
+**Spoken lines, in order**
+
+1. I had acne on my back and chest. I started reading labels.
+2. Then I noticed the smell stayed after washing.
+3. I learned polyester is plastic. It holds sweat. Linen absorbs over 20 times more.
+4. So I made a linen top.
+5. You choose the details. Measure online or at your house in Dubai.
+6. Ready in about 10 working days.
+7. At the end of my day, it still feels fresh.
+8. Comment LINEN to see the blouse.
+
+---
+
+# (v2 below: short video + statics still valid; its main video is superseded)
+
+# Batch C, polyester: v2 (GPT, 2026-12-02: story logic, fabric static, payoff shown)
+
+## Piece choice
+
+**Ivory Peplum Blouse, AED 549.** It covers the back and chest, where my story began. In ivory, the light can show the linen weave at the reveal.
+
+## 1. Main founder video, about 58 seconds
+
+| Seconds | What we see | What she says | On-screen text |
+|---|---|---|---|
+| 0–5 | Founder faces camera in a plain polyester top. | “Acne on my back and chest made me read clothing labels.” | I STARTED READING LABELS |
+| 5–10 | She looks at the top’s label. Close-up: “100% polyester.” | “I wanted to know what touched my skin, day and night.” | WHAT TOUCHES MY SKIN? |
+| 10–16 | She holds the top and looks at it. | “I noticed the smell stayed after washing. So I checked the label.” | THE SMELL STAYED AFTER WASHING |
+| 16–22 | Close-up of the label, then a simple bottle-to-fibre graphic. | “It said 100% polyester. I learned polyester is plastic.” | POLYESTER IS PET PLASTIC |
+| 22–28 | Simple oil and gas icons appear beside the fibre. | “It is made from oil and gas. That made me ask how it holds sweat.” | MADE FROM OIL AND GAS |
+| 28–35 | Simple graphic compares moisture figures. | “Polyester absorbs about 0.4% moisture. Linen absorbs about 8.75%.” | POLYESTER 0.4% · LINEN 8.75% |
+| 35–40 | Wash-water graphic shows fibres; founder looks to camera. | “One six-kilo wash releases about 500,000 microfibres.” | ABOUT 500,000 MICROFIBRES PER 6 KG WASH |
+| 40–44 | **TRANSITION:** Same framing and gesture. As she lowers the polyester top, cut to her wearing the ivory Shaklek blouse. Light shows the linen weave. | “So I made a linen top.” | 100% LINEN · FROM FLAX |
+| 44–50 | Configurator appears picture-in-picture as she chooses details. Show online measuring guidance, then a home fitting in Dubai. | “You choose your details. Measure online or at your house in Dubai.” | YOUR DETAILS · YOUR MEASUREMENTS / ONLINE OR AT YOUR HOUSE IN DUBAI |
+| 50–53 | She shows the blouse’s fit and texture. | “Ready in about 10 working days.” | READY IN ABOUT 10 WORKING DAYS |
+| 53–57 | End-of-day light. She lifts the blouse fabric near her face and smiles. | “At the end of my day, it still feels fresh.” | MADE FOR YOU. ONLY YOU. |
+| 57–59 | She faces camera. | “Comment LINEN to see the blouse.” | COMMENT LINEN |
+
+## 2. Short video, 18 seconds
+
+| Seconds | What we see | What she says | On-screen text |
+|---|---|---|---|
+| 0–4 | Wash-water graphic, then close-up of a polyester label. | “One six-kilo wash releases about 500,000 microfibres.” | ABOUT 500,000 MICROFIBRES PER 6 KG WASH |
+| 4–8 | Simple graphic compares moisture figures. | “Polyester absorbs about 0.4%. Linen absorbs about 8.75%.” | POLYESTER 0.4% · LINEN 8.75% |
+| 8–11 | **TRANSITION:** Same framing; she is now wearing the ivory Peplum Blouse. Light shows the linen weave. | “So I made a linen top.” | 100% LINEN · FROM FLAX |
+| 11–15 | Configurator choices appear beside her. | “Choose your details. Measure online or at your house in Dubai.” | MADE TO YOUR MEASUREMENTS |
+| 15–18 | She turns to show the blouse from the back. | “Ready in about 10 working days.” | SHOP THE PEPLUM BLOUSE · AED 549 |
+
+## 3. Comparison static
+
+**Title split across columns:** SYNTHETIC FABRICS | VS | SHAKLEK LINEN
+
+**Column labels:** NOT MADE FOR YOU | MADE FOR YOU
+
+| NOT MADE FOR YOU ✕ | MADE FOR YOU ✓ |
+|---|---|
+| Made from plastic | Made from flax |
+| Holds sweat on skin | Absorbs over 20× more |
+| Smell can stay | Fresh after washing |
+| Microfibres in each wash | Natural linen fibre |
+| Often hidden in expensive brands | 100% linen on the label |
+
+## 4. Product static for retargeting
+
+**MADE ONLY FOR YOU.**
+
+**MADE TO YOUR TRUE MEASUREMENTS**  
+**CUSTOMISED WITH YOUR FAVOURITE DETAILS**
+
+**PEPLUM BLOUSE · 100% LINEN · AED 549**
+
+## 5. Main video spoken lines, in order
+
+1. “Acne on my back and chest made me read clothing labels.”
+2. “I wanted to know what touched my skin, day and night.”
+3. “I noticed the smell stayed after washing. So I checked the label.”
+4. “It said 100% polyester. I learned polyester is plastic.”
+5. “It is made from oil and gas. That made me ask how it holds sweat.”
+6. “Polyester absorbs about 0.4% moisture. Linen absorbs about 8.75%.”
+7. “One six-kilo wash releases about 500,000 microfibres.”
+8. “So I made a linen top.”
+9. “You choose your details. Measure online or at your house in Dubai.”
+10. “Ready in about 10 working days.”
+11. “At the end of my day, it still feels fresh.”
+12. “Comment LINEN to see the blouse.”
