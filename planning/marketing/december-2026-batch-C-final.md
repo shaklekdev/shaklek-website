@@ -1,3 +1,59 @@
+# Batch C, polyester: v11 (hook + all 14 locked lines in order; 75 s, transition at 43 s) 2026-12-02
+
+## MAIN VIDEO v11 (current)
+
+The requested **25–28 second transition can’t fit the required dialogue at a maximum of 2.5 words per second**. Lines 1–9 contain about 117 words, which need at least 47 seconds. The table keeps your exact spoken order and rate limit, so the Shaklek transition lands at about 49 seconds.
+
+| Seconds | What we see | What she says | On-screen text |
+|---|---|---|---|
+| 0–5 | In the Dubai sun, she pulls a clear plastic bag off a hanger. Quick close-up of the bag catching the light. | My clothes felt like a plastic bag. Then I checked the label. | CLOTHES THAT FEEL LIKE PLASTIC? |
+| 5–9 | She touches her face, then gestures toward her back and chest. | I had acne on my face, back and chest. | ACNE |
+| 9–13 | She looks down at her outfit, then shows a day-to-night change in lighting. | It made me look closer at what I wore, day and night. | WHAT WE WEAR, DAY AND NIGHT |
+| 13–18 | She holds up a freshly washed garment, then reacts to the lingering smell. | And the smell stayed on my clothes, sometimes even after washing. | EVEN AFTER WASHING |
+| 18–22 | She turns a clothing tag toward camera. | Most of us never check the label. I didn't either. | HAVE YOU CHECKED THE LABEL? |
+| 22–28 | A rack of garments. She studies different tags, including a polished, expensive-looking one. | I had no idea what polyester or acrylic meant, even from expensive brands. | POLYESTER? ACRYLIC? |
+| 28–33 | Water-bottle insert. Cut to water-drop bubbles comparing polyester and linen. | Polyester is plastic, the same plastic as a water bottle. | POLYESTER = PET<br>LINEN ABSORBS OVER 20× MORE MOISTURE |
+| 33–38 | She holds the clear bag beside herself in the Dubai heat, then pushes it away. | You'd never wrap yourself in a plastic bag in Dubai heat. | WOULD YOU WEAR THIS IN THE HEAT? |
+| 38–43 | She scrolls through clean clothing options, then looks up at camera. | Now everyone talks about clean brands, but there isn't enough choice. | NOT ENOUGH CHOICE |
+| 43–49 | Same framing and gesture as the hook. At the transition, she is now wearing her Shaklek linen top. | I was done wearing what I didn't understand. So I launched Shaklek. | **TRANSITION**<br>SHAKLEK |
+| 49–55 | She moves confidently through a rack of clothes, selecting a blouse she likes. | You don't have to choose between clean fabrics and something you like. | CLEAN FABRICS. YOUR STYLE. |
+| 55–60 | Close-up of the 100% LINEN label, then light passing through the weave. | We make clothes only from 100% linen. It's natural and breathable. | 100% LINEN<br>NATURAL AND BREATHABLE |
+| 60–70 | End of a long, hot Dubai day. She lifts the fabric to her face and smiles. | After a long, hot day in Dubai, my linen top still feels fresh. No plastic feeling. No smell. | STILL FEELS FRESH |
+| 70–72 | She looks directly into camera. | Made for you. Only you. | MADE FOR YOU. ONLY YOU. |
+| 72–75 | Product close-up with a simple comment prompt. | Comment LINEN to see the blouse. | COMMENT LINEN |
+
+### Spoken lines
+
+My clothes felt like a plastic bag. Then I checked the label.
+
+I had acne on my face, back and chest. It made me look closer at what I wore, day and night.
+
+And the smell stayed on my clothes, sometimes even after washing.
+
+Most of us never check the label. I didn't either.
+
+I had no idea what polyester or acrylic meant, even from expensive brands.
+
+Polyester is plastic, the same plastic as a water bottle.
+
+You'd never wrap yourself in a plastic bag in Dubai heat.
+
+Now everyone talks about clean brands, but there isn't enough choice.
+
+I was done wearing what I didn't understand. So I launched Shaklek.
+
+You don't have to choose between clean fabrics and something you like.
+
+We make clothes only from 100% linen. It's natural and breathable.
+
+After a long, hot day in Dubai, my linen top still feels fresh. No plastic feeling. No smell.
+
+Made for you. Only you.
+
+Comment LINEN to see the blouse.
+
+---
+
 # Batch C, polyester: v10 DRAFT (winning polyester-ad structure; founder to review; DROPPED by GPT: "Most of us never check the label. I didn't either." and "Now everyone talks about clean brands, but there isn't enough choice.")
 
 ## MAIN VIDEO v10 (draft)
