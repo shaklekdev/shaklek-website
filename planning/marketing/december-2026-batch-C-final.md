@@ -709,3 +709,60 @@ Shaklek is an engaged, customer-focused brand. We make only what you want, to yo
 10. “Ready in about 10 working days.”
 11. “At the end of my day, it still feels fresh.”
 12. “Comment LINEN to see the blouse.”
+---
+
+# Batch C: short video + statics (GPT, 2026-12-02; mockups in brand-assets/ads-2026-12/batch-C-statics/)
+
+## 1. Short video, 18 seconds
+
+| Seconds | Take/clip | What she says | On-screen text |
+|---|---|---|---|
+| 0–3 | C1, plastic-bag hook | My clothes felt like a plastic bag. Because they were. | A plastic bag? |
+| 3–6 | C2, synthetic top | The smell stayed on my clothes, sometimes even after washing. | The smell stayed. |
+| 6–9 | Label close-up | I checked the labels. Most of my clothes were polyester, even the expensive ones. | Even the expensive ones. |
+| 9–12 | Water-drop clip | Polyester is plastic, the same plastic as a water bottle. | Polyester is plastic. |
+| 12–15 | C3, linen Peplum | But I couldn't find linen for women like me, so I created Shaklek. | So I created Shaklek. |
+| 15–18 | Configurator screen recording | Comment LINEN to see the blouse. | Comment LINEN |
+
+## 2. Comparison static, cold
+
+**Best left title: SYNTHETIC FABRICS.** It names the fabric directly and fits all five comparisons.
+
+| SYNTHETIC FABRICS | VS | SHAKLEK |
+|---|---|---|
+| NOT MADE FOR YOU |  | MADE FOR YOU |
+| ✕ Plastic fabric | ✓ Flax linen |
+| ✕ Traps sweat | ✓ Absorbs 20× more moisture |
+| ✕ Smell that stays | ✓ Fresh after a hot day |
+| ✕ Polyester, even in costly brands | ✓ 100% linen on the label |
+| ✕ One design for all | ✓ Customised to your taste |
+
+**Photos:** Left, synthetic top with “100% POLYESTER” label. Right, Shaklek linen Peplum with “100% LINEN” label.
+
+**Primary text:** 100% linen, with details customised to your taste.  
+**Headline:** Choose your linen  
+**Button:** Shop now
+
+## 3. Product static, retargeting
+
+**Title:** MADE ONLY FOR YOU.
+
+**Four Peplum Blouse photos and labels:**
+
+- Short sleeves
+- Long sleeves
+- Regular length
+- Longer length
+
+**Colour swatches:** Show available colours.
+
+**Promise lines:**
+
+- 100% LINEN, NOTHING ELSE
+- CUSTOMISED WITH YOUR FAVOURITE DETAILS
+
+**Product line:** PEPLUM BLOUSE · 100% LINEN · AED 549
+
+**Primary text:** Choose your Peplum Blouse details in 100% linen.  
+**Headline:** Customise your Peplum  
+**Button:** Shop now
