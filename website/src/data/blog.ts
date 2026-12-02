@@ -321,7 +321,7 @@ export const articles: Article[] = [
       { type: "h2", text: "And the abaya has to breathe too" },
       {
         type: "p",
-        text: "Sweat leaves your skin, crosses the inner layer, and then has to get out through the abaya. There is a number for this. Textile moisture regain, the share of its own weight a fibre will hold as water, is about 12% for linen and 8.5% for cotton, against about 0.4% for polyester. Nida and most abaya crepes are polyester. So a breathable shirt underneath a polyester abaya is sealed inside something that is not, and the outer layer is the one in direct sun.",
+        text: "Sweat leaves your skin, crosses the inner layer, and then has to get out through the abaya. There is a number for this. Textile moisture regain, the share of its own weight a fibre will hold as water, is about 8.75% for linen and 8.5% for cotton, against about 0.4% for polyester (ASTM D1909 commercial moisture regain). Nida and most abaya crepes are polyester. So a breathable shirt underneath a polyester abaya is sealed inside something that is not, and the outer layer is the one in direct sun.",
       },
       {
         type: "p",
@@ -613,7 +613,7 @@ export const articles: Article[] = [
       { type: "h3", text: "Linen" },
       {
         type: "p",
-        text: "The best answer for Gulf heat, and it is not close. Linen will hold about 12% of its own weight in water at ordinary room humidity, against 8.5% for cotton, and it gives that water up to the air faster. The weave is open. The fibre is stiff enough that the cloth stands slightly away from skin instead of clinging, so air moves underneath it. It creases immediately and it will not stop, and that is the trade for the other three.",
+        text: "The best answer for Gulf heat, and it is not close. Linen will hold about 8.75% of its own weight in water at ordinary room humidity, slightly more than cotton's 8.5%, and it gives that water up to the air faster. The weave is open. The fibre is stiff enough that the cloth stands slightly away from skin instead of clinging, so air moves underneath it. It creases immediately and it will not stop, and that is the trade for the other three.",
       },
       { type: "h3", text: "Cotton" },
       {
@@ -629,12 +629,12 @@ export const articles: Article[] = [
         // is the right one. Rule 3b: notice what a draft argues for. The fix is
         // not to rubbish the blend, it is to say what the trade actually is and
         // what we chose.
-        text: "A long established cloth that trades some of linen's breathability for less creasing and a softer hand. How much of each depends entirely on the ratio, so read the composition on the label rather than the word blend. We cut 100% linen instead, because the reason to wear this cloth in August is that 12% figure, and cotton sits at 8.5% and polyester at under half a percent. Every point of either in a blend moves the number the wrong way.",
+        text: "A long established cloth that trades some of linen's breathability for less creasing and a softer hand. How much of each depends entirely on the ratio, so read the composition on the label rather than the word blend. We cut 100% linen instead, because the reason to wear this cloth in August is that 8.75% figure, and cotton sits at 8.5% and polyester at under half a percent. Every point of either in a blend moves the number the wrong way.",
       },
       { type: "h3", text: "Polyester, nylon, acrylic" },
       {
         type: "p",
-        text: "Avoid in summer unless the garment was specifically engineered for sport. Polyester holds about 0.4% of its weight in water, roughly thirty times less than linen, so sweat sits on your skin instead of moving into the cloth. A polyester dress in August humidity is uncomfortable in a way that has nothing to do with how it looks. This is also the fibre most abayas are cut from, since nida and most abaya crepes are polyester.",
+        text: "Avoid in summer unless the garment was specifically engineered for sport. Polyester holds about 0.4% of its weight in water, more than twenty times less than linen, so sweat sits on your skin instead of moving into the cloth. A polyester dress in August humidity is uncomfortable in a way that has nothing to do with how it looks. This is also the fibre most abayas are cut from, since nida and most abaya crepes are polyester.",
       },
       { type: "h3", text: "Rayon and viscose" },
       {
