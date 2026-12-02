@@ -1,8 +1,73 @@
+# Batch C, polyester: v9 = FINAL main video, flow fixed (hook, bridge, emotional turn, echo payoff) 2026-12-02
+
+## MAIN VIDEO v9 (current)
+
+## 1. Full table
+
+| seconds | what we see | what she says | on-screen text |
+|---|---|---|---|
+| 0–4 | She touches the synthetic fabric, then looks at its label. | My clothes felt like a plastic bag. | Label: “100% POLYESTER” |
+| 4–7 | Close-up of the label, then medium shot. | I had no idea what they were made of. | |
+| 7–11 | Close-up, then medium shot. | I had acne on my face, back and chest. | |
+| 11–14 | She looks at the top and gestures to the fabric. | It made me more aware of what I put against my skin, day and night. | |
+| 14–19 | She looks at the top and gestures to the fabric. | And the smell stayed on my clothes, sometimes even after washing. | |
+| 19–23 | She checks the label. | Most women never check the label. I didn't either. | |
+| 23–32 | Label and fabric; two picture-in-picture bubbles at the top show water beading on polyester and soaking into linen. | So I looked closer and found most of what I wore was plastic, even from expensive brands. | “POLYESTER · ACRYLIC · NYLON = MADE FROM OIL AND GAS”; bubbles: “POLYESTER” / “LINEN” |
+| 32–37 | She speaks to camera. | Now everyone talks about clean brands, but there isn't enough choice. | |
+| 37–40 | Same framing and gesture; **TRANSITION** to her Shaklek linen top (ivory or navy Peplum Blouse, founder’s choice). | I was done wearing what I didn't understand. So I launched Shaklek. | |
+| 40–45 | She wears the linen blouse; close-up of the label and linen weave in the light. | You don't have to choose between clean fabrics and something you like. | |
+| 45–49 | Fabric and label close-ups. | Clothes made only from 100% linen. It's natural and breathable. | Label: “100% LINEN” |
+| 49–56 | Configurator picture-in-picture as she shows the blouse details. | We make only what you want, to your true measurements, and customise every piece with your favourite details. | “READY IN ABOUT 10 WORKING DAYS”; “TIMELESS PIECES, MADE TO KEEP FOR YEARS” |
+| 56–61 | End of a hot day in Dubai; she lifts the linen to her face and smiles. | After a long, hot day in Dubai, my linen top still feels fresh. No plastic feeling. No smell. | |
+| 61–63 | End card. | Made for you. Only you. Comment LINEN to see the blouse. | “Made for you. Only you.” / “Comment LINEN” |
+
+## 2. Spoken lines alone, in order
+
+My clothes felt like a plastic bag.
+
+I had no idea what they were made of.
+
+I had acne on my face, back and chest.
+
+It made me more aware of what I put against my skin, day and night.
+
+And the smell stayed on my clothes, sometimes even after washing.
+
+Most women never check the label. I didn't either.
+
+So I looked closer and found most of what I wore was plastic, even from expensive brands.
+
+Now everyone talks about clean brands, but there isn't enough choice.
+
+I was done wearing what I didn't understand. So I launched Shaklek.
+
+You don't have to choose between clean fabrics and something you like.
+
+Clothes made only from 100% linen. It's natural and breathable.
+
+We make only what you want, to your true measurements, and customise every piece with your favourite details.
+
+After a long, hot day in Dubai, my linen top still feels fresh. No plastic feeling. No smell.
+
+Made for you. Only you. Comment LINEN to see the blouse.
+
+## 3. The four fixes
+
+1. **Hook:** “My clothes felt like a plastic bag.” It answers the audience need for a strong, relatable reason to keep watching.
+
+2. **Bridge:** “It made me more aware of what I put against my skin, day and night.” It answers the need to understand why she started paying attention to her clothes, without saying they caused her acne.
+
+3. **Turn at the TRANSITION:** “I was done wearing what I didn't understand. So I launched Shaklek.” It answers the need to feel the personal reason behind her decision.
+
+4. **Payoff:** “After a long, hot day in Dubai, my linen top still feels fresh. No plastic feeling. No smell.” It answers the need to hear how the linen experience resolves the opening discomfort.
+
+---
+
 # Batch C, polyester: v8 = FINAL main video (founder-selected lines, 2026-12-02)
 
 Spoken lines are the founder's, selected by impact; cut: "Imagine how my skin felt", "No more trapped sweat", "No more plastic", "Just comfort and materials that respect you", "I wanted clothes that were stylish...", "It feels gentle". Facts moved on screen.
 
-## MAIN VIDEO v8 (current, reordered: "not enough choice" before the turn)
+## MAIN VIDEO v8 (, reordered: "not enough choice" before the turn)
 
 | seconds | what we see | what she says | on-screen text |
 |---|---|---|---|
