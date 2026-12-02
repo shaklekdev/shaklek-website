@@ -23,8 +23,8 @@
 | 4–9 | Close shot of the fabric; she touches it, then turns toward camera. | The smell stayed on my clothes, sometimes even after washing. | |
 | 9–12 | She gestures to her back and chest. | I had acne on my back and chest. | |
 | 12–16 | She studies the fabric at her sleeve. | All this made me look more closely at what touched my skin day and night. | |
-| 16–21 | She checks a garment label; close-up fills the frame. | I looked at the labels most of us never check. | 100% POLYESTER |
-| 21–26 | She holds up a second garment and turns it to show its label. | I saw that most of my clothes were made of polyester, even from expensive brands. | |
+| 16–21 | She checks a garment label; close-up fills the frame. | I checked the labels. | 100% POLYESTER |
+| 21–26 | She holds up a second garment and turns it to show its label. | Most of my clothes were polyester, even the expensive ones. | |
 | 26–31 | She holds a plastic water bottle beside the garment. | Polyester is plastic, the same plastic as a water bottle. It traps sweat. | POLYESTER · ACRYLIC · NYLON<br>POLYESTER = PET |
 | 31–34 | Two water-drop bubbles: polyester beads repel water; linen soaks it in. | Linen absorbs over 20 times more moisture. | LINEN ABSORBS OVER 20× MORE MOISTURE<br>Source: ASTM D1909 |
 | 34–39 | Same framing and gesture; on “created Shaklek,” transition to her in a Shaklek linen top. | I couldn't find linen for women like me, so I created Shaklek. | |
