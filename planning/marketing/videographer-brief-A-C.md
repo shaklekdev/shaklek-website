@@ -13,12 +13,6 @@ Deliverables: 6 video takes, 2 photos, 2 short close-ups.
 - **Delivery**: all raw files plus your best take of each shot, labelled with the shot name (A1, A2…).
 - Edited videos are optional. Please quote them separately.
 
-## Props (I bring them)
-- Ready-made navy trousers, and Shaklek Cuffed Trousers in navy.
-- A synthetic top, and the Shaklek linen Peplum Blouse.
-- A clear plastic bag, a white bodysuit, flat shoes, a handbag.
-- A glass of water and a spoon.
-
 ---
 
 ## VIDEO A: trousers (3 takes + 2 photos)
