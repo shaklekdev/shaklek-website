@@ -39,3 +39,9 @@ iPhone sur support, fenêtre, pantalon prêt-à-porter, pantalon Shaklek, sac et
 - Vérifie que la transition garde le même cadrage et que le test du pouce Shaklek est clair.
 - Vérifie que chaque phrase est audible et complète.
 - Vérifie la commande, l’enregistrement d’écran et les deux photos statiques.
+## Photos pour l'image « Ready-made brands vs Shaklek » (2 photos, à faire le même jour)
+- Même endroit, même lumière, iPhone posé et JAMAIS déplacé entre les deux.
+- Vue de **trois quarts dos, à 45°**, de la taille aux pieds.
+- Body blanc ajusté **rentré**, chaussures **plates**, mains **jointes devant** (elles ne touchent pas le pantalon).
+- **AVANT** : pantalon du commerce **navy** (couleur proche) : il va aux hanches, la ceinture **baille dans le dos**, l'ourlet **traîne** sur les chaussures plates.
+- **APRÈS** : Cuffed Trousers Shaklek navy : taille à plat dans le creux du dos, ourlet net.
