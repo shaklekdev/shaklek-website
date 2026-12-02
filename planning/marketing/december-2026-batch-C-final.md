@@ -1,3 +1,55 @@
+# Batch C, polyester: v16 DRAFT (gradualization + social proof; NOT approved, v15 remains the final until the founder decides)
+
+## Spoken lines
+
+1. I check food. My skincare. **(5 words)**
+2. But my clothes? I never checked. **(6 words)**
+3. Most of us never check the label. **(7 words)**
+4. My clothes felt like a plastic bag. Because they were. **(11 words)**
+5. The smell stayed after washing. **(5 words)**
+6. I had acne on my back and chest. **(8 words)**
+7. Polyester is plastic, the same plastic as a water bottle. It traps sweat. **(13 words)**
+8. Linen absorbs over 20 times more moisture. **(7 words)**
+9. I couldn't find linen for women like me, so I created Shaklek. **(12 words, TRANSITION)**
+
+**Estimated transition:** 74 words ÷ 2.5 words/second = **about 29.6 seconds**.
+
+10. So you don't have to choose between clean fabrics and something you like. **(13 words)**
+11. We make clothes only from 100% linen. It's natural, breathable, and customisable to your taste. **(13 words, counting “100%” as one)**
+12. After a long, hot day in Dubai, your favourite linen top still feels fresh. No plastic feeling. No smell. **(20 words)**
+13. Made for you. Only you. **(5 words)**
+14. Comment LINEN to see the blouse. **(6 words)**
+
+## Video table
+
+| Seconds | What we see | What she says | On-screen text |
+|---|---|---|---|
+| 0–2 | Founder in her home, speaking to camera. | I check food. My skincare. | Food. Skincare. |
+| 2–4.4 | She glances at the clothes she is wearing. | But my clothes? I never checked. | But my clothes? |
+| 4.4–7.2 | Close-up of a clothing label, briefly out of focus. | Most of us never check the label. | Most of us never check the label. |
+| 7.2–11.6 | She holds up a plastic bag beside a garment, matching the two in frame. | My clothes felt like a plastic bag. Because they were. | A plastic bag. |
+| 11.6–13.6 | Freshly washed clothes hang to dry. | The smell stayed after washing. | Even after washing. |
+| 13.6–16.8 | Founder gestures to her back and chest over her clothing, without showing skin. | I had acne on my back and chest. | Back and chest. |
+| 16.8–22 | Close-up of a polyester label; cut to a water bottle, then fabric held against light. | Polyester is plastic, the same plastic as a water bottle. It traps sweat. | Polyester = plastic. It traps sweat. |
+| 22–24.8 | Linen fabric moves in a light breeze; close-up of its texture. | Linen absorbs over 20 times more moisture. | Linen absorbs over 20× more moisture. |
+| 24.8–29.6 | Founder looks into camera; cut to her sketching or selecting linen. | I couldn't find linen for women like me, so I created Shaklek. | So I created Shaklek. |
+| 29.6–34.8 | Women wearing different linen styles, shown in everyday settings. | So you don't have to choose between clean fabrics and something you like. | Clean fabrics. Your style. |
+| 34.8–40 | Close-ups of linen pieces, texture, and customisation options. | We make clothes only from 100% linen. It's natural, breathable, and customisable to your taste. | 100% linen. Natural. Breathable. Customisable. |
+| 40–48 | A woman out in Dubai on a warm day, then relaxing comfortably in her linen top. | After a long, hot day in Dubai, your favourite linen top still feels fresh. No plastic feeling. No smell. | Fresh after a long, hot day. |
+| 48–50 | Founder presents a finished piece to camera. | Made for you. Only you. | Made for you. Only you. |
+| 50–52.4 | The blouse on a model, followed by a clear comment prompt. | Comment LINEN to see the blouse. | Comment LINEN |
+
+*Timing is an estimate at a steady 2.5 spoken words per second; pauses or emphasis may shift the final cut.*
+
+## Ce qui a été coupé ou fusionné
+
+- J’ai supprimé la phrase sur le fait de regarder de plus près ce qui touchait sa peau jour et nuit. Les nouvelles premières lignes enchaînent directement ses habitudes avec la vérification de ses vêtements.
+- J’ai remplacé « I checked the labels. Most of my clothes were polyester, even the expensive ones » par l’observation courte « Most of us never check the label », puis j’ai gardé l’explication sur le polyester.
+- J’ai raccourci la phrase sur l’odeur en « The smell stayed after washing ».
+- J’ai gardé l’acné comme constat personnel, sans lui attribuer de cause.
+
+---
+
 # Batch C, polyester: v15 = FINAL main video (2026-12-02)
 
 ## Spoken lines (FINAL, founder-approved)
