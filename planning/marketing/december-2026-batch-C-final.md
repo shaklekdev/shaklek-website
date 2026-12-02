@@ -1,6 +1,64 @@
+# Batch C, polyester: v7 (founder's WHY at the turn) 2026-12-02
+
+## MAIN VIDEO v7 (current)
+
+## 1. Full script table
+
+| seconds | what we see | what she says | on-screen text |
+|---|---|---|---|
+| 0–9 | Founder in a synthetic top. | I had no idea what my clothes were made of. It felt like wearing a plastic bag. I had acne on my face, back and chest. And the smell stayed on my clothes, sometimes even after washing. | — |
+| 9–19 | She checks clothing labels. | Most women never check the label. I didn't either. So I started checking labels and understood that most of what I was wearing was plastic, even from expensive brands. Polyester, acrylic and nylon are made from oil and gas. | Polyester = PET, the same plastic as water bottles |
+| 19–23 | Close-up of the fabric against her skin. | Imagine how my skin felt under those clothes. | About 500,000 microfibres released in a 6 kg wash |
+| 23 | **TRANSITION:** On “That’s why I decided to launch Shaklek,” she switches from the synthetic top to her Shaklek linen top. | That’s why I decided to launch Shaklek. | — |
+| 23–38 | Now wearing her Shaklek linen top. | I wanted clothes that were stylish, to my taste, and made from clean fabrics. Now everyone uses the term “clean brand,” but there isn’t enough choice. I created a clean fashion brand that offers customisation. Timeless, elegant pieces made to keep for years. You don’t have to choose between clean fabrics and something you like. | — |
+| 38–46 | Show the linen fabric, then the made-to-order process or measurements. | Clothes made only from 100% linen. It’s natural and breathable. It feels gentle. No more trapped sweat. No more plastic. Just comfort and materials that respect you. | 6 in 10 fibres made today are polyester |
+| 46–54 | Show made-to-order process or measurements, then the configurator as she describes personalisation. | We make only what you want, to your true measurements, and customise every piece with your favourite details. | Ready in about 10 working days. *(near the made-to-order process)*<br>Picture-in-picture: configurator during “customise every piece with your favourite details” |
+| 54–62 | End-of-day shot in Dubai. She lifts the fabric, smiles, and looks relaxed. | After a long, hot day in Dubai, my linen top still feels fresh. | — |
+| 62–64 | She looks to camera. Brand name appears. | Made for you. Only you. | Made for you. Only you. |
+| 64–65 | She smiles to camera. | Comment LINEN to see the blouse. | Comment LINEN |
+
+## 2. Spoken lines alone
+
+I had no idea what my clothes were made of.  
+It felt like wearing a plastic bag.  
+I had acne on my face, back and chest.  
+And the smell stayed on my clothes, sometimes even after washing.  
+Most women never check the label. I didn't either.  
+So I started checking labels and understood that most of what I was wearing was plastic, even from expensive brands.  
+Polyester, acrylic and nylon are made from oil and gas.  
+Imagine how my skin felt under those clothes.  
+That’s why I decided to launch Shaklek.  
+I wanted clothes that were stylish, to my taste, and made from clean fabrics.  
+Now everyone uses the term “clean brand,” but there isn’t enough choice.  
+I created a clean fashion brand that offers customisation.  
+Timeless, elegant pieces made to keep for years.  
+You don’t have to choose between clean fabrics and something you like.  
+Clothes made only from 100% linen.  
+It’s natural and breathable.  
+It feels gentle.  
+No more trapped sweat.  
+No more plastic.  
+Just comfort and materials that respect you.  
+We make only what you want, to your true measurements, and customise every piece with your favourite details.  
+After a long, hot day in Dubai, my linen top still feels fresh.  
+Made for you. Only you.  
+Comment LINEN to see the blouse.
+
+## 3. Two alternative versions of the why passage
+
+**Option 1**
+
+I wanted stylish clothes that felt like my taste and used clean fabrics. Everyone talks about “clean brands,” but there isn’t enough choice. So I created a clean fashion brand with personalisable, timeless pieces made to keep for years. You don’t have to choose between clean fabrics and something you like.
+
+**Option 2**
+
+I wanted clothes that were stylish, elegant, and made from clean fabrics. There are more “clean brands” now, but still not enough choice. I created a clean fashion brand with high-quality materials and pieces you can personalise and keep for years. You don’t have to choose between clean fabrics and something you like.
+
+---
+
 # Batch C, polyester: v6 (hook, social proof, water-drop bubbles, payoff options) 2026-12-02
 
-## MAIN VIDEO v6 (current)
+## MAIN VIDEO v6
 
 ## 1. Full script table
 
