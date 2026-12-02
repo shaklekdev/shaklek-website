@@ -1,6 +1,33 @@
+# Batch C, polyester: v8 = FINAL main video (founder-selected lines, 2026-12-02)
+
+Spoken lines are the founder's, selected by impact; cut: "Imagine how my skin felt", "No more trapped sweat", "No more plastic", "Just comfort and materials that respect you", "I wanted clothes that were stylish...", "It feels gentle". Facts moved on screen.
+
+## MAIN VIDEO v8 (current)
+
+| seconds | what we see | what she says | on-screen text |
+|---|---|---|---|
+| 0–3 | She wears a synthetic top; close shot of the fabric. | I had no idea what my clothes were made of. | |
+| 3–6 | She touches the top, uncomfortable. | It felt like wearing a plastic bag. | |
+| 6–10 | She gestures to her face, back and chest. | I had acne on my face, back and chest. | |
+| 10–15 | She looks down at the top; close-up of its label. | And the smell stayed on my clothes, sometimes even after washing. | 100% POLYESTER |
+| 15–19 | She holds up the label to camera. | Most women never check the label. I didn't either. | |
+| 19–27 | She checks the label. Two picture-in-picture bubbles above: water beads on polyester at left, water soaking into linen at right. | So I started checking labels and understood that most of what I was wearing was plastic, even from expensive brands. | POLYESTER · ACRYLIC · NYLON = MADE FROM OIL AND GAS<br>POLYESTER (left) · LINEN (right) |
+| 27–30 | **TRANSITION:** Same framing and gesture; now she wears her Shaklek linen top. | That's why I decided to launch Shaklek. | |
+| 30–35 | She speaks to camera in the linen top. | Now everyone talks about clean brands, but there isn't enough choice. | |
+| 35–40 | She shows the blouse’s shape and details. | You don't have to choose between clean fabrics and something you like. | |
+| 40–44 | Close-up of the “100% LINEN” label; linen weave catches the light. | Clothes made only from 100% linen. It's natural and breathable. | 100% LINEN |
+| 44–52 | Configurator picture-in-picture as she shows the blouse. | We make only what you want, to your true measurements, and customise every piece with your favourite details. | READY IN ABOUT 10 WORKING DAYS<br>TIMELESS PIECES, MADE TO KEEP FOR YEARS |
+| 52–57 | End of a hot day in Dubai: she lifts the linen to her face and smiles. | After a long, hot day in Dubai, my linen top still feels fresh. | |
+| 57–59 | She faces camera in the linen top. | Made for you. Only you. | Made for you. Only you. |
+| 59–62 | End card. | Comment LINEN to see the blouse. | Comment LINEN |
+
+
+
+---
+
 # Batch C, polyester: v7 (founder's WHY at the turn) 2026-12-02
 
-## MAIN VIDEO v7 (current)
+## MAIN VIDEO v7
 
 ## 1. Full script table
 
