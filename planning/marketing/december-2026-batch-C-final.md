@@ -1,3 +1,71 @@
+# Batch C, polyester: v10 DRAFT (winning polyester-ad structure; founder to review; DROPPED by GPT: "Most of us never check the label. I didn't either." and "Now everyone talks about clean brands, but there isn't enough choice.")
+
+## MAIN VIDEO v10 (draft)
+
+## 1. Acne: alternatives in French
+
+1. « J’ai eu de l’acné au visage, au dos et sur la poitrine. Ça m’a poussée à regarder de plus près ce que je portais, jour et nuit. »
+2. « Quand j’ai eu de l’acné au visage, au dos et sur la poitrine, j’ai commencé à faire attention à ce que je portais, jour et nuit. »
+3. « Mon acné au visage, au dos et sur la poitrine m’a fait prendre conscience des matières que je portais, jour et nuit. »
+
+La première garde le plus clairement son histoire tout en évitant d’affirmer que les vêtements ont causé l’acné. À la fondatrice de choisir.
+
+## 2. Full table
+
+| seconds | what we see | what she says | on-screen text |
+|---|---|---|---|
+| 0–5 | She touches the synthetic fabric, then turns the label toward camera. | My clothes felt like a plastic bag. | Label: “100% POLYESTER” |
+| 5–10 | She checks the label, then looks to camera. | I had no idea what polyester or acrylic meant, even from expensive brands. | |
+| 10–15 | Close-up, then medium shot. | I had acne on my face, back and chest. It made me look closer at what I wore, day and night. | |
+| 15–20 | She holds the garment away and reacts to it. | And the smell stayed on my clothes, sometimes even after washing. | |
+| 20–24 | She checks the label again. | I started checking the tags. | “CHECK THE TAG” |
+| 24–30 | Label and fabric; water-bottle insert, then linen fabric close-up. | Polyester is plastic, the same plastic as a water bottle. | “POLYESTER = PET” / “THE SAME PLASTIC AS A WATER BOTTLE” |
+| 30–34 | She holds up the synthetic garment in the Dubai sun. | You’d never wrap yourself in a plastic bag in Dubai heat. | |
+| 34–38 | She looks into camera. | I was done wearing what I didn’t understand. So I launched Shaklek. | |
+| 38–43 | **TRANSITION:** Same framing and gesture; the synthetic garment gives way to her Shaklek linen top. | You don’t have to choose between clean fabrics and something you like. | |
+| 43–48 | She wears the linen blouse; close-up of the label and weave in the light. | We make clothes only from 100% linen. It’s natural and breathable. | “100% LINEN” |
+| 48–53 | She shows the linen blouse and its details. | I wanted to know what I was wearing: natural linen that feels breathable and fresh all day. | “NATURAL LINEN” / “BREATHABLE” |
+| 53–59 | End of a hot day in Dubai; she lifts the linen to her face and smiles. | After a long, hot day in Dubai, my linen top still feels fresh. No plastic feeling. No smell. | |
+| 59–63 | End card. | Made for you. Only you. Comment LINEN to see the blouse. | “Made for you. Only you.” / “Comment LINEN” |
+
+## 3. Spoken lines alone
+
+My clothes felt like a plastic bag.
+
+I had no idea what polyester or acrylic meant, even from expensive brands.
+
+I had acne on my face, back and chest. It made me look closer at what I wore, day and night.
+
+And the smell stayed on my clothes, sometimes even after washing.
+
+I started checking the tags.
+
+Polyester is plastic, the same plastic as a water bottle.
+
+You’d never wrap yourself in a plastic bag in Dubai heat.
+
+I was done wearing what I didn’t understand. So I launched Shaklek.
+
+You don’t have to choose between clean fabrics and something you like.
+
+We make clothes only from 100% linen. It’s natural and breathable.
+
+I wanted to know what I was wearing: natural linen that feels breathable and fresh all day.
+
+After a long, hot day in Dubai, my linen top still feels fresh. No plastic feeling. No smell.
+
+Made for you. Only you. Comment LINEN to see the blouse.
+
+## 4. What changed
+
+- J’ai remplacé l’ouverture par une progression vers l’étiquette, inspirée de **The Microplastic Daily**.
+- J’ai ajouté « polyester = plastique, comme une bouteille d’eau », puis l’image du sac plastique sous la chaleur de Dubaï, selon la structure de **DND Active**.
+- J’ai avancé « check the tag » avant la révélation, en reprenant **Organic Jaguar**.
+- J’ai supprimé la phrase sur les mesures et la personnalisation pour garder un seul désir après la transition.
+- J’ai conservé l’histoire de l’acné sans affirmer de lien de cause à effet ; les trois formulations proposées gardent la fondatrice aux commandes.
+
+---
+
 # Batch C, polyester: v9 = FINAL main video, flow fixed (hook, bridge, emotional turn, echo payoff) 2026-12-02
 
 ## MAIN VIDEO v9 (current)

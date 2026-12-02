@@ -88,3 +88,22 @@ better than anything polished. Matches our batch A (fit) and the men's line.
 - Post statics organically first; the ones that get many native comments become ads. (zWKE6cAyZ7k)
 - Comments on our own ads: that is where the objections are. (zWKE6cAyZ7k 15:11)
 - Paid, for later: TrendTrack, Brainsearch, Foreplay, Kalodata (TikTok Shop).
+
+## "Polyester is plastic" ads (Meta Ad Library, exact phrase, ~640 active, 2026-12-02)
+
+- **The Microplastic Daily (static, running since 3 Apr 2026 = 8 months, the winner):** gradualization opener
+  "You filter your water. You read ingredient labels. You avoid seed oils. But every sauna session, you're
+  wrapping yourself in plastic." → "Polyester is plastic. Literally the same plastic as a water bottle." →
+  analogy "You'd never microwave food in plastic. This is the same thing." (They then make BPA/PFAS health
+  claims: we do NOT copy those.)
+- **Organic Jaguar, 100% linen pants (video, Oct 2026):** "Check the tag on your favorite pants. Polyester.
+  Polyester is plastic, and plastic doesn't breathe. Our new 100% linen pants do. No plastic rubbing on your
+  skin all summer." Headline: "100% Linen, Zero Plastic".
+- **Thermaland Oaks (static, Oct):** "Polyester is plastic, and it's in almost everything. I spent months finding
+  real cotton, wool, linen and cashmere pieces…" (founder-style curation).
+- **Downtown Betty (video ×2, since Jul):** "Your skin can't breathe in plastic…" (body/absorption claims: avoid).
+- **UndrDog Hemp (video ×4, Nov):** "Could polyester be the next smoking epidemic?" + testosterone stats (health
+  claims: avoid).
+- With DND Active ("Ladies, are you tired of sweating in plastic?" + trash bag): the winning structure is
+  **gradualization (things she already does) → the reveal "polyester is plastic, same as a water bottle" →
+  a vivid analogy → "check the tag" → 100% linen as the simple answer.**
