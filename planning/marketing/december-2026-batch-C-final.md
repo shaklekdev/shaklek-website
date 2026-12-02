@@ -10,9 +10,9 @@
 | 7–16 | She checks clothing labels. | So I started checking labels and understood that most of what I was wearing was plastic, even from expensive brands. Polyester, acrylic and nylon are made from oil and gas. | Polyester = PET, the same plastic as water bottles |
 | 16–20 | Close-up of the fabric against her skin. | Imagine how my skin felt under those clothes. | About 500,000 microfibres released in a 6 kg wash |
 | 20 | **TRANSITION:** On “That’s why I decided to launch Shaklek,” she switches from the synthetic top to her Shaklek linen top. | That’s why I decided to launch Shaklek. | — |
-| 20–30 | Now wearing her Shaklek linen top. | Clothes made only from 100% linen. It’s natural and breathable. It feels gentle on my skin. No more sweat trapped against my skin. No more plastic. Just comfort and materials that respect my skin. | 6 in 10 fibres made today are polyester |
+| 20–30 | Now wearing her Shaklek linen top. | Clothes made only from 100% linen. It’s natural and breathable. It feels gentle. No more trapped sweat. No more plastic. Just comfort and materials that respect you. | 6 in 10 fibres made today are polyester |
 | 30–42 | Founder speaks to camera; show made-to-order process or measurements. | Shaklek is an engaged, customer-focused brand. We make only what you want, to your true measurements, and we customise every piece with your favourite details. | Linen absorbs over 20× more moisture than polyester<br>Ready in about 10 working days. *(near the made-to-order process)*<br>Picture-in-picture: configurator during “we customise every piece with your favourite details” |
-| 42–48 | End of a long day in Dubai. Still wearing her linen top, she lifts the fabric to her face and smiles, relaxed. | Even after a long, hot day, my linen feels fresh, and so do I. | — |
+| 42–48 | End of a long day in Dubai. Still wearing her linen top, she lifts the fabric to her face and smiles, relaxed. | Even after a long, hot day, your linen feels fresh, and so do you. | — |
 | 48–50 | She looks to camera. Brand name appears. | Made for you. Only you. | Made for you. Only you. |
 | 50–53 | She smiles to camera. | Comment LINEN to see the blouse. | Comment LINEN |
 
@@ -26,11 +26,11 @@ Imagine how my skin felt under those clothes.
 
 That’s why I decided to launch Shaklek.
 
-Clothes made only from 100% linen. It’s natural and breathable. It feels gentle on my skin. No more sweat trapped against my skin. No more plastic. Just comfort and materials that respect my skin.
+Clothes made only from 100% linen. It’s natural and breathable. It feels gentle. No more trapped sweat. No more plastic. Just comfort and materials that respect you.
 
 Shaklek is an engaged, customer-focused brand. We make only what you want, to your true measurements, and we customise every piece with your favourite details.
 
-Even after a long, hot day, my linen feels fresh, and so do I.
+Even after a long, hot day, your linen feels fresh, and so do you.
 
 Made for you. Only you.
 
