@@ -1,3 +1,41 @@
+# Batch C, polyester: v15 = FINAL main video (2026-12-02)
+
+## Spoken lines (FINAL, founder-approved)
+1. My clothes felt like a plastic bag. Because they were.
+2. The smell stayed on my clothes, sometimes even after washing.
+3. I had acne on my back and chest.
+4. All this made me look more closely at what touched my skin day and night.
+5. I looked at the labels most of us never check. I saw that most of my clothes were made of polyester, even from expensive brands.
+6. Polyester is plastic, the same plastic as a water bottle. It traps sweat.
+7. Linen absorbs over 20 times more moisture.
+8. I couldn't find linen for women like me, so I created Shaklek. (TRANSITION)
+9. So you don't have to choose between clean fabrics and something you like.
+10. We make clothes only from 100% linen. It's natural, breathable, and customisable to your taste.
+11. After a long, hot day in Dubai, your favourite linen top still feels fresh. No plastic feeling. No smell.
+12. Made for you. Only you.
+13. Comment LINEN to see the blouse.
+
+## Table
+
+| seconds | what we see | what she says | on-screen text |
+|---|---|---|---|
+| 0–4 | Dubai daylight. She wears a clear plastic bag over her clothes, then looks down at it. | My clothes felt like a plastic bag. Because they were. | CLOTHES THAT FEEL LIKE PLASTIC? |
+| 4–9 | Close shot of the fabric; she touches it, then turns toward camera. | The smell stayed on my clothes, sometimes even after washing. | |
+| 9–12 | She gestures to her back and chest. | I had acne on my back and chest. | |
+| 12–16 | She studies the fabric at her sleeve. | All this made me look more closely at what touched my skin day and night. | |
+| 16–21 | She checks a garment label; close-up fills the frame. | I looked at the labels most of us never check. | 100% POLYESTER |
+| 21–26 | She holds up a second garment and turns it to show its label. | I saw that most of my clothes were made of polyester, even from expensive brands. | |
+| 26–31 | She holds a plastic water bottle beside the garment. | Polyester is plastic, the same plastic as a water bottle. It traps sweat. | POLYESTER · ACRYLIC · NYLON<br>POLYESTER = PET |
+| 31–34 | Two water-drop bubbles: polyester beads repel water; linen soaks it in. | Linen absorbs over 20 times more moisture. | LINEN ABSORBS OVER 20× MORE MOISTURE<br>Source: ASTM D1909 |
+| 34–39 | Same framing and gesture; on “created Shaklek,” transition to her in a Shaklek linen top. | I couldn't find linen for women like me, so I created Shaklek. | |
+| 39–44 | She turns to reveal the linen top; close-up of its label. | So you don't have to choose between clean fabrics and something you like. | 100% LINEN |
+| 44–50 | She gestures to her outfit; configurator appears picture-in-picture as she speaks. | We make clothes only from 100% linen. It's natural, breathable, and customisable to your taste. | READY IN ABOUT 10 WORKING DAYS |
+| 50–57 | Same framing: morning light, then evening Dubai light. She comes home and smiles. | After a long, hot day in Dubai, your favourite linen top still feels fresh. No plastic feeling. No smell. | |
+| 57–59 | She faces camera in the linen top. | Made for you. Only you. | |
+| 59–62 | End card with the blouse. | Comment LINEN to see the blouse. | COMMENT LINEN |
+
+---
+
 # Batch C, polyester: v14 = FOUNDER'S VERSION + bridge, "clean brands" line cut (FINAL main video, ~4 s shorter, transition ~30 s) 2026-12-02
 
 ## MAIN VIDEO v13 (current)
