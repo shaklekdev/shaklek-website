@@ -84,3 +84,7 @@ Batch A stays on FIT (customisation only as support: her why "my fit, my style, 
 - Hook directions (GPT): "Choose the cut. See it before we sew it." / "Your linen, your length, your style. Preview your piece."
 - Evidence: TaleThread's longest-running ad is a customisation-list static ("Make the dress yours 👇 …"). A signal, not proof for us.
 - Configurator at the centre (screen recording).
+
+## Decision 2026-12-02
+
+- Founder chose the "recommended" test: 2 batches only, A (FIT, Cuffed Trousers navy AED 619: ~60 s founder video + short cut + static "Ready-made brands vs Shaklek") and C (POLYESTER), 3 creatives each in the cold ad set; static "Made only for you" to retargeting (phase 2); ~AED 770 total, ABO ~AED 55/day per batch (~110/day), ~7 days, both launched the same day; B (heat) and D (customisation) moved to a second wave. Open items before launch: playbook Decision log, 2026-12-02.
