@@ -1,5 +1,8 @@
 # Guide de tournage, Batch A (2026-12-02, sans amie)
 
+> ⚠️ SUPERSEDED 2026-12-02 by `december-2026-filming-guide-A-C.md` (one session, 3 takes for A). Kept for history.
+
+
 # Guide de tournage — Batch A
 
 ## 1. 5 règles qui font la différence
