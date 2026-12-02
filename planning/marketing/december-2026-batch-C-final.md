@@ -5,7 +5,7 @@
 2. The smell stayed on my clothes, sometimes even after washing.
 3. I had acne on my back and chest.
 4. All this made me look more closely at what touched my skin day and night.
-5. I looked at the labels most of us never check. I saw that most of my clothes were made of polyester, even from expensive brands.
+5. I checked the labels. Most of my clothes were polyester, even the expensive ones.
 6. Polyester is plastic, the same plastic as a water bottle. It traps sweat.
 7. Linen absorbs over 20 times more moisture.
 8. I couldn't find linen for women like me, so I created Shaklek. (TRANSITION)
