@@ -1,4 +1,4 @@
-# Batch C, polyester: v13 = FOUNDER'S VERSION + bridge (FINAL main video) 2026-12-02
+# Batch C, polyester: v14 = FOUNDER'S VERSION + bridge, "clean brands" line cut (FINAL main video, ~4 s shorter, transition ~30 s) 2026-12-02
 
 ## MAIN VIDEO v13 (current)
 
@@ -8,7 +8,7 @@
 2. All this made me look more closely at what touched my skin day and night.
 3. I looked at the labels most of us never check. I saw that most of my clothes were made of polyester, acrylic, or nylon, even from expensive brands.
 4. And I discovered that polyester is plastic, the same plastic as a water bottle.
-5. Now everyone talks about clean brands, but there isn’t enough choice. I couldn’t find linen clothes I liked, so I made my own.
+5. I couldn’t find linen clothes I liked, so I made my own.
 6. That’s why I launched Shaklek.
 7. So you don’t have to choose between clean fabrics and something you like.
 8. We make clothes only from 100% linen. It’s natural, breathable, and customisable to your taste.
@@ -29,7 +29,7 @@ Timings are approximate, based on about 2.5 spoken words per second. Visual reho
 | 16–21 | She turns over a few labels, then looks at the camera. | I saw that most of my clothes were made of polyester, acrylic, or nylon, even from expensive brands. | POLYESTER • ACRYLIC • NYLON |
 | 21–25 | Rehook: water bottle insert beside a polyester label. | And I discovered that polyester is plastic, the same plastic as a water bottle. | POLYESTER = PET |
 | 25–30 | Simple water-drop bubbles compare polyester and linen. | — | LINEN ABSORBS OVER 20× MORE MOISTURE |
-| 30–34 | She speaks to camera; cut to a simple rack or a few clothing options. | Now everyone talks about clean brands, but there isn’t enough choice. | MORE CHOICE, PLEASE |
+| 30–34 | She speaks to camera; cut to a simple rack or a few clothing options. | | MORE CHOICE, PLEASE |
 | 34–38 | Rehook and **TRANSITION**: same framing and gesture; she is now wearing her Shaklek linen top. | I couldn’t find linen clothes I liked, so I made my own. **That’s why I launched Shaklek.** | SHAKLEK |
 | 38–42 | She shows the linen top and its label. | So you don’t have to choose between clean fabrics and something you like. | 100% LINEN |
 | 42–47 | Rehook: linen label close-up; configurator picture-in-picture appears as she speaks. | We make clothes only from 100% linen. It’s natural, breathable, and customisable to your taste. | NATURAL • BREATHABLE • CUSTOMIZABLE |
