@@ -44,9 +44,8 @@ Tout le reste (configurateur, chiffres, bouteille d'eau, textes) est ajouté au 
 > I had acne on my back and chest.
 > All this made me look more closely at what touched my skin day and night.
 > I checked the labels. Most of us never do. Most of my clothes were polyester, even the expensive ones.
-> Polyester is plastic, the same plastic as a water bottle. It traps sweat.
-> Linen absorbs over 20 times more moisture.
-> I couldn't find linen for women like me,
+> Polyester is plastic, the same plastic as a water bottle. It traps sweat, while linen absorbs over 20 times more moisture.
+> But I couldn't find linen for women like me,
 
 **C3. Change de haut (Peplum en lin), MÊME cadrage.** Tu enchaînes :
 > so I created Shaklek.

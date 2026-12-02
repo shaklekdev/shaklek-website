@@ -58,9 +58,9 @@
 3. I had acne on my back and chest.
 4. All this made me look more closely at what touched my skin day and night.
 5. I checked the labels. Most of us never do. Most of my clothes were polyester, even the expensive ones.
-6. Polyester is plastic, the same plastic as a water bottle. It traps sweat.
-7. Linen absorbs over 20 times more moisture.
-8. I couldn't find linen for women like me, so I created Shaklek. (TRANSITION)
+6. Polyester is plastic, the same plastic as a water bottle. It traps sweat, while linen absorbs over 20 times more moisture.
+7. (merged into 6)
+8. But I couldn't find linen for women like me, so I created Shaklek. (TRANSITION)
 9. So you don't have to choose between clean fabrics and something you like.
 10. We make clothes only from 100% linen. It's natural, breathable, and customisable to your taste.
 11. After a long, hot day in Dubai, your favourite linen top still feels fresh. No plastic feeling. No smell.
@@ -78,8 +78,8 @@
 | 16–21 | She checks a garment label; close-up fills the frame. | I checked the labels. Most of us never do. | 100% POLYESTER |
 | 21–26 | She holds up a second garment and turns it to show its label. | Most of my clothes were polyester, even the expensive ones. | |
 | 26–31 | She holds a plastic water bottle beside the garment. | Polyester is plastic, the same plastic as a water bottle. It traps sweat. | POLYESTER · ACRYLIC · NYLON<br>POLYESTER = PET |
-| 31–34 | Two water-drop bubbles: polyester beads repel water; linen soaks it in. | Linen absorbs over 20 times more moisture. | LINEN ABSORBS OVER 20× MORE MOISTURE<br>Source: ASTM D1909 |
-| 34–39 | Same framing and gesture; on “created Shaklek,” transition to her in a Shaklek linen top. | I couldn't find linen for women like me, so I created Shaklek. | |
+| 31–34 | Two water-drop bubbles: polyester beads repel water; linen soaks it in. | (…) while linen absorbs over 20 times more moisture. | LINEN ABSORBS OVER 20× MORE MOISTURE<br>Source: ASTM D1909 |
+| 34–39 | Same framing and gesture; on “created Shaklek,” transition to her in a Shaklek linen top. | But I couldn't find linen for women like me, so I created Shaklek. | |
 | 39–44 | She turns to reveal the linen top; close-up of its label. | So you don't have to choose between clean fabrics and something you like. | 100% LINEN |
 | 44–50 | She gestures to her outfit; configurator appears picture-in-picture as she speaks. | We make clothes only from 100% linen. It's natural, breathable, and customisable to your taste. | READY IN ABOUT 10 WORKING DAYS |
 | 50–57 | Same framing: morning light, then evening Dubai light. She comes home and smiles. | After a long, hot day in Dubai, your favourite linen top still feels fresh. No plastic feeling. No smell. | |
