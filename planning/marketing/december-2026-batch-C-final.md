@@ -1,3 +1,69 @@
+# Batch C, polyester: v13 = FOUNDER'S VERSION + bridge (FINAL main video) 2026-12-02
+
+## MAIN VIDEO v13 (current)
+
+## 1. Polished spoken lines
+
+1. My clothes felt like a plastic bag. Because they were. The smell stayed on my clothes, sometimes even after washing. I had acne on my back and chest.
+2. All this made me look more closely at what touched my skin day and night.
+3. I looked at the labels most of us never check. I saw that most of my clothes were made of polyester, acrylic, or nylon, even from expensive brands.
+4. And I discovered that polyester is plastic, the same plastic as a water bottle.
+5. Now everyone talks about clean brands, but there isn’t enough choice. I couldn’t find linen clothes I liked, so I made my own.
+6. That’s why I launched Shaklek.
+7. So you don’t have to choose between clean fabrics and something you like.
+8. We make clothes only from 100% linen. It’s natural, breathable, and customisable to your taste.
+9. After a long, hot day in Dubai, your favorite linen top still feels fresh. No plastic feeling. No smell.
+10. Made for you. Only you.
+11. Comment LINEN to see the blouse.
+
+## 2. Full table
+
+Timings are approximate, based on about 2.5 spoken words per second. Visual rehooks are placed roughly every 4–6 seconds. The “what she says” column uses the polished lines above.
+
+| Seconds | What we see | What she says | On-screen text |
+|---|---|---|---|
+| 0–5 | Open in Dubai light: she wears a clear plastic bag over her clothes, deadpan. | My clothes felt like a plastic bag. Because they were. The smell stayed on my clothes, sometimes even after washing. | CLOTHES THAT FEEL LIKE PLASTIC? |
+| 5–8 | Rehook: quick cut to her back and chest, framed modestly; keep it matter-of-fact. | I had acne on my back and chest. | — |
+| 8–12 | She checks a clothing label. | All this made me look more closely at what touched my skin day and night. | WHAT TOUCHES YOUR SKIN? |
+| 12–16 | Rehook: close-up of the label, readable in frame. | I looked at the labels most of us never check. | 100% POLYESTER |
+| 16–21 | She turns over a few labels, then looks at the camera. | I saw that most of my clothes were made of polyester, acrylic, or nylon, even from expensive brands. | POLYESTER • ACRYLIC • NYLON |
+| 21–25 | Rehook: water bottle insert beside a polyester label. | And I discovered that polyester is plastic, the same plastic as a water bottle. | POLYESTER = PET |
+| 25–30 | Simple water-drop bubbles compare polyester and linen. | — | LINEN ABSORBS OVER 20× MORE MOISTURE |
+| 30–34 | She speaks to camera; cut to a simple rack or a few clothing options. | Now everyone talks about clean brands, but there isn’t enough choice. | MORE CHOICE, PLEASE |
+| 34–38 | Rehook and **TRANSITION**: same framing and gesture; she is now wearing her Shaklek linen top. | I couldn’t find linen clothes I liked, so I made my own. **That’s why I launched Shaklek.** | SHAKLEK |
+| 38–42 | She shows the linen top and its label. | So you don’t have to choose between clean fabrics and something you like. | 100% LINEN |
+| 42–47 | Rehook: linen label close-up; configurator picture-in-picture appears as she speaks. | We make clothes only from 100% linen. It’s natural, breathable, and customisable to your taste. | NATURAL • BREATHABLE • CUSTOMIZABLE |
+| 47–52 | Payoff: show one of the freshness ideas below. | After a long, hot day in Dubai, your favorite linen top still feels fresh. No plastic feeling. No smell. | FRESH FEELING, AFTER A HOT DAY |
+| 52–55 | Rehook: she gives a calm, confident look to camera. | Made for you. Only you. | MADE FOR YOU. ONLY YOU. |
+| 55–58 | End card with blouse image and comment prompt. | Comment LINEN to see the blouse. | COMMENT LINEN |
+
+## 3. Three filmable ways to show freshness
+
+1. **The day-to-evening reveal — my pick.** Film her leaving in the linen top in bright Dubai light, then cut to the same framing later in the day. She returns, hangs the top neatly, and smiles at how it still looks and feels comfortable. It suggests freshness through the day’s passage without claiming a test result.
+
+2. **The close-up fabric movement.** In warm late-day light, film the linen moving lightly as she walks or turns. Finish with her smoothing the fabric once and looking relaxed. Keep the camera on the garment and her expression, not her skin.
+
+3. **The simple outfit reset.** Show her placing the top on a hanger after a day out, then putting it back on for an evening plan. Use a clean background and calm pacing to suggest it still feels wearable.
+
+## 4. Mots modifiés et raisons
+
+- **“look closer” → “look more closely”** : tournure plus naturelle avec le verbe *look*.
+- **“at what touched” → inchangé** : formulation simple et claire; seul *closer* a été ajusté.
+- **“labels that most of us” → “labels most of us”** : suppression de *that*, inutile ici.
+- **“Most” → “most”** : minuscule après *that*.
+- **“polyester, acrylic, nylon” → “polyester, acrylic, or nylon”** : *or* rend la liste naturelle en anglais.
+- **“And I discovered:” → “And I discovered that”** : relie naturellement les deux parties de la phrase.
+- **“BUT” → “but”** : casse et ton plus naturels à l’oral.
+- **“there isn't” → “there isn’t”** : apostrophe typographique, même sens.
+- **Ajout de “I couldn’t find linen clothes I liked, so I made my own.”** : pont personnel approuvé par la fondatrice; complète le « I was » inachevé.
+- **“that's I launched” → “That’s why I launched”** : correction de la phrase et capitalisation en début de ligne.
+- **“So that You” → “So you”** : correction de casse et suppression de *that*, qui n’est pas nécessaire.
+- **“natural and breathable and customisable” → “natural, breathable, and customisable”** : ponctuation plus fluide et orthographe américaine cohérente avec *favorite*.
+- **“customisable to your taste” → “customisable to your taste”** : harmonisation de l’orthographe; le sens reste le même.
+- **Aucun mot changé dans les autres lignes parlées**, sauf la ponctuation et les majuscules.
+
+---
+
 # Batch C, polyester: v12 = FOUNDER'S OWN VERSION, polished (FINAL main video) 2026-12-02
 
 ## MAIN VIDEO v12 (current)
