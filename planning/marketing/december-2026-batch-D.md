@@ -88,7 +88,6 @@ Founder is 1.68 m, not petite: tell HER story, not 'advisor'. Pleated Trousers (
 | 7.2–20.4 | Generated image of a shirt with oversized sleeves and a loose shape; then cut back to her speaking to camera. | “Well, I usually buy a bigger size to make it oversized. But a bigger size also means bigger sleeves and a shape that doesn't really fit, when all I want is extra length.” | |
 | 20.4–32 | Generated image of a lovely half-sleeve shirt. | “How many times did you look at that lovely half-sleeve shirt and wish the sleeves were full or the length was a bit longer to wear it at work?” | |
 | 32–40 | Back to her, speaking to camera in the same framing. | “I created Shaklek so you don't have to wear a shirt you don't like, or a bigger size, just to cover a bit more.” | |
-| 40–43.2 | She gestures toward the configurator screen recording. | “So I customise the length I want.” | |
 | 43.2–48 | Configurator screen recording: select sleeve Short or Long; select length Normal or Longer. | “You can choose short or long sleeves, and normal or longer length.” | **Short or Long** · **Normal or Longer** |
 | 48–50 | Same framing as earlier; she reveals herself wearing a Shaklek shirt with Longer selected. | “We customise it to you.” | |
 | 50–52 | She buttons the shirt, then walks out of frame. | “Made for you. Only you.” | **Made for you. Only you.** |
