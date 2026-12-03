@@ -135,7 +135,7 @@ export default async function DesignPage({
             <p className="mt-2 text-sm text-text-2">
               Wear it as a set with {setPrice.partnerName ? `the ${setPrice.partnerName}` : `any ${otherSide}`}:{" "}
               <span className="text-text">
-                AED {setPrice.from ? "from " : ""}{setPrice.aed} for both pieces
+                AED {setPrice.from ? "from " : ""}{setPrice.aed.toLocaleString("en-US")} for both pieces
               </span>
             </p>
           ) : null}

@@ -329,7 +329,7 @@ export default function DesignCustomizer({ item }: { item: CatalogItem }) {
         {setPrice.partnerName ? `With the ${setPrice.partnerName}` : `With any ${otherSide} from our collection`}
       </p>
       <p className="mt-0.5 font-display text-xl font-semibold text-text">
-        AED {setPrice.from ? "from " : ""}{setPrice.aed}{" "}
+        AED {setPrice.from ? "from " : ""}{setPrice.aed.toLocaleString("en-US")}{" "}
         <span className="font-sans text-xs font-normal text-text-2">for both pieces</span>
       </p>
       {!setPrice.from ? <p className="text-[12px] text-text-2">Bought separately: AED {setPrice.separately.toLocaleString("en-US")}</p> : null}

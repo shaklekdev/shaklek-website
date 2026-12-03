@@ -91,7 +91,7 @@ export default function CatalogCard({
               price, never "% off". Wording checked by shaklek-marketing. */}
           {setPriceFor(item.slug) ? (
             <span className="text-text">
-              {" "}· Set {setPriceFor(item.slug)!.from ? "from " : ""}AED {setPriceFor(item.slug)!.aed}
+              {" "}· Set {setPriceFor(item.slug)!.from ? "from " : ""}AED {setPriceFor(item.slug)!.aed.toLocaleString("en-US")}
             </span>
           ) : null}
         </p>

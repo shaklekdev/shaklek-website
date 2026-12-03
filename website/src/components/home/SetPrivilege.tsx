@@ -25,7 +25,7 @@ export default function SetPrivilege() {
       </p>
       {dress ? (
         <p className="mt-4 text-sm text-text">
-          A dress with its abaya: <span className="font-display text-xl">AED {dress.aed}</span>{" "}
+          A dress with its abaya: <span className="font-display text-xl">AED {dress.aed.toLocaleString("en-US")}</span>{" "}
           <span className="text-xs text-text-2">(bought separately AED {dress.separately.toLocaleString("en-US")})</span>
         </p>
       ) : null}

@@ -210,7 +210,7 @@ export default function CartPage() {
             className="mt-4 block rounded-shaklek-sm border border-accent bg-surface-2 px-4 py-3 text-sm text-text hover:bg-surface"
           >
             Add {missingSide} to make it a set: AED {nudgePrice.from ? "from " : ""}
-            {nudgePrice.aed} for both pieces.{" "}
+            {nudgePrice.aed.toLocaleString("en-US")} for both pieces.{" "}
             <span className="underline underline-offset-2">{nudgePrice.partner ? "See it" : "See the collection"}</span>
           </Link>
         )}
@@ -222,7 +222,7 @@ export default function CartPage() {
               {setsInCart === 1 ? "The set" : `${setsInCart} sets`}{" "}
               <span className="text-xs font-normal text-text-2">two pieces each</span>
             </p>
-            <p className="font-display text-lg text-text whitespace-nowrap">AED {setsTotal}</p>
+            <p className="font-display text-lg text-text whitespace-nowrap">AED {setsTotal.toLocaleString("en-US")}</p>
           </div>
         )}
 

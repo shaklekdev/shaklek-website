@@ -89,7 +89,7 @@ export default function BagOfferBar() {
   // Founder 2026-12-02: the set privilege must be seen from the home page too.
   const setLine = setPrice ? (
     <Link href="/catalog" className="underline-offset-2 hover:underline">
-      The set privilege: any top + any trousers, AED {setPrice.aed}
+      The set privilege: any top + any trousers, AED {setPrice.aed.toLocaleString("en-US")}
     </Link>
   ) : null;
 
