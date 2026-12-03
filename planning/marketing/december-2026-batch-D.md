@@ -99,3 +99,6 @@ Founder is 1.68 m, not petite: tell HER story, not 'advisor'. Pleated Trousers (
 **Spoken CTA:** “Comment ‘SHIRT’ to explore your options.”
 
 **CLOSED 2026-12-03 (founder):** "How many times..." dropped (audit: broke the length thread). Before = her own oversized white shirt; after = Shaklek Tie-Waist Shirt (slug utility-shirt), white, long + longer, tailor 2 days. Ad links to the Tie-Waist Shirt. Blind audit before the drop: storytelling 5/10, overall 6/10.
+
+## DECISION 2026-12-03 (founder): Batch D = video 1 + short cut + 1 static
+No video 2: the designer angle (wide leg vs high waist) is not her experience, and her real trousers story (hips vs waist) is Batch A. Short cut and static are cut from video 1 footage.
