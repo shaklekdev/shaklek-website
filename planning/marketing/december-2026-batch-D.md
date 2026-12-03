@@ -85,11 +85,10 @@ Founder is 1.68 m, not petite: tell HER story, not 'advisor'. Pleated Trousers (
 | Seconds | What we see | What she says | On-screen text |
 |---|---|---|---|
 | 0–7.2 | She films herself on her phone, speaking to camera. | “You love the shirt, but wish it was longer. You love the trousers, but wish they were wider.” | “Love the shirt. Want it longer.” / “Love the trousers. Want them wider.” |
-| 7.2–20.4 | Generated image of a shirt with oversized sleeves and a loose shape; then cut back to her speaking to camera. | “Well, I usually buy a bigger size to make it oversized. But a bigger size also means bigger sleeves and a shape that doesn't really fit, when all I want is extra length.” | |
-| 20.4–32 | Generated image of a lovely half-sleeve shirt. | “How many times did you look at that lovely half-sleeve shirt and wish the sleeves were full or the length was a bit longer to wear it at work?” | |
+| 7.2–20.4 | She wears her own oversized white shirt from another brand (real, not generated): wide sleeves, loose shape; she pulls the hem to show the length. | “Well, I usually buy a bigger size to make it oversized. But a bigger size also means bigger sleeves and a shape that doesn't really fit, when all I want is extra length.” | |
 | 32–40 | Back to her, speaking to camera in the same framing. | “I created Shaklek so you don't have to wear a shirt you don't like, or a bigger size, just to cover a bit more.” | |
 | 43.2–48 | Configurator screen recording: select sleeve Short or Long; select length Normal or Longer. | “You can choose short or long sleeves, and normal or longer length.” | **Short or Long** · **Normal or Longer** |
-| 48–50 | Same framing as earlier; she reveals herself wearing a Shaklek shirt with Longer selected. | “We customise it to you.” | |
+| 48–50 | SAME framing as the oversized shot; she reveals herself in the Shaklek Tie-Waist Shirt, white linen, long sleeves + Longer length. | “We customise it to you.” | |
 | 50–52 | She buttons the shirt, then walks out of frame. | “Made for you. Only you.” | **Made for you. Only you.** |
 | 52–54.4 | She looks to camera. | “Comment ‘SHIRT’ to explore your options.” | **Comment “SHIRT”** |
 
@@ -98,3 +97,5 @@ Founder is 1.68 m, not petite: tell HER story, not 'advisor'. Pleated Trousers (
 **Headline:** Choose the shirt details you want
 
 **Spoken CTA:** “Comment ‘SHIRT’ to explore your options.”
+
+**CLOSED 2026-12-03 (founder):** "How many times..." dropped (audit: broke the length thread). Before = her own oversized white shirt; after = Shaklek Tie-Waist Shirt (slug utility-shirt), white, long + longer, tailor 2 days. Ad links to the Tie-Waist Shirt. Blind audit before the drop: storytelling 5/10, overall 6/10.
