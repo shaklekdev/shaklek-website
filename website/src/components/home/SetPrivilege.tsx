@@ -16,7 +16,7 @@ export default function SetPrivilege() {
   return (
     <section className="border-y border-border bg-surface-2 px-6 py-10 text-center">
       <p className="text-[11px] font-semibold tracking-[0.2em] text-text">THE SET PRIVILEGE</p>
-      <p className="mt-2 text-sm text-text-2">Any top with any trousers from our collection, in any colour</p>
+      <p className="mt-2 text-sm text-text-2">Any top + any trousers from our collection</p>
       <p className="mt-3 font-display text-4xl text-text">
         AED {price.aed} <span className="font-sans text-sm text-text-2">for both pieces</span>
       </p>
