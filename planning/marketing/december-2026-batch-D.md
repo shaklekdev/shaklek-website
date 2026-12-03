@@ -102,3 +102,37 @@ Founder is 1.68 m, not petite: tell HER story, not 'advisor'. Pleated Trousers (
 
 ## DECISION 2026-12-03 (founder): Batch D = video 1 + short cut + 1 static
 No video 2: the designer angle (wide leg vs high waist) is not her experience, and her real trousers story (hips vs waist) is Batch A. Short cut and static are cut from video 1 footage.
+
+## Variants v1 (GPT, 2026-12-03, pending founder)
+## 1) Short cut — 18 seconds
+
+| Seconds | Shot | What she says (verbatim) | On-screen text |
+|---|---|---|---|
+| 0–4 | She films herself on her phone, speaking to camera. | “You love the shirt, but wish it was longer.” | “Love the shirt. Want it longer.” |
+| 4–9 | She wears her own oversized white shirt and pulls the hem to show the length. | “But a bigger size also means bigger sleeves and a shape that doesn't really fit, when all I want is extra length.” | |
+| 9–13 | Configurator screen recording: select sleeve and length options. | “You can choose short or long sleeves, and normal or longer length.” | **Short or Long** · **Normal or Longer** |
+| 13–16 | Same framing as oversized shot; she reveals herself in the Shaklek Tie-Waist Shirt. | “We customise it to you.” | |
+| 16–18 | She buttons the shirt, then walks out of frame. | “Made for you. Only you.” | **Made for you. Only you.** |
+
+## 2) Static — cold ad set
+
+**On-image text**
+
+**MAKE THE SHIRT YOURS**
+
+Choose short or long sleeves  
+Choose normal or longer length  
+Pick from 4 colours  
+Cut to your measurements
+
+*Tie-Waist Shirt*
+
+**Photos:** Use the Tie-Waist Shirt catalogue configurator photos only. Show the short and long sleeve options, normal and longer lengths, and all four colour options. Keep the photos grouped as a clear product selection layout.
+
+**Primary text (<125 chars):** Choose the sleeves, length and colour you want. Every Tie-Waist Shirt is cut to your measurements.
+
+**Headline (<40 chars):** Make the shirt yours
+
+**Button:** Shop now
+
+*Choisissez les manches, la longueur et la couleur qui vous conviennent.*
