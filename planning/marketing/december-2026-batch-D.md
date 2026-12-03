@@ -76,3 +76,26 @@ Combining them would mix two different desires. The “in-between” sleeve line
 *La préférence de longueur mène à la personnalisation des détails, puis à une chemise coupée selon ses mesures.*
 ## Video 2: designer recommendation (2026-12-03, pending founder)
 Founder is 1.68 m, not petite: tell HER story, not 'advisor'. Pleated Trousers (AED 619), Wide + Full length + High waist, Navy. Angle (choice, not A's fit defect): in shops, wide leg = low waist and high waist = slim leg; she chose both, at her length, for her heels. Check the configurator photo changes for High waist before filming (only leg and length have combo photos).
+
+---
+# Video 1 v5 (2026-12-03): founder-approved everyday hook; all locked lines verified
+
+## Video 1 — Shirt
+
+| Seconds | What we see | What she says | On-screen text |
+|---|---|---|---|
+| 0–7.2 | She films herself on her phone, speaking to camera. | “You love the shirt, but wish it was longer. You love the trousers, but wish they were wider.” | “Love the shirt. Want it longer.” / “Love the trousers. Want them wider.” |
+| 7.2–20.4 | Generated image of a shirt with oversized sleeves and a loose shape; then cut back to her speaking to camera. | “Well, I usually buy a bigger size to make it oversized. But a bigger size also means bigger sleeves and a shape that doesn't really fit, when all I want is extra length.” | |
+| 20.4–32 | Generated image of a lovely half-sleeve shirt. | “How many times did you look at that lovely half-sleeve shirt and wish the sleeves were full or the length was a bit longer to wear it at work?” | |
+| 32–40 | Back to her, speaking to camera in the same framing. | “You don't have to wear a shirt you don't like, or a bigger size, just to cover a bit more.” | |
+| 40–43.2 | She gestures toward the configurator screen recording. | “So I customise the length I want.” | |
+| 43.2–48 | Configurator screen recording: select sleeve Short or Long; select length Normal or Longer. | “You can choose short or long sleeves, and normal or longer length.” | **Short or Long** · **Normal or Longer** |
+| 48–50 | Same framing as earlier; she reveals herself wearing a Shaklek shirt with Longer selected. | “We customise it to you.” | |
+| 50–52 | She buttons the shirt, then walks out of frame. | “Made for you. Only you.” | **Made for you. Only you.** |
+| 52–54.4 | She looks to camera. | “Comment ‘SHIRT’ to explore your options.” | **Comment “SHIRT”** |
+
+**Meta primary text:** I used to buy a bigger size for extra length. That also meant bigger sleeves and a shape that did not fit the way I wanted. With Shaklek, choose short or long sleeves and normal or longer length. Each shirt is cut to your measurements.
+
+**Headline:** Choose the shirt details you want
+
+**Spoken CTA:** “Comment ‘SHIRT’ to explore your options.”
