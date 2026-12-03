@@ -2,7 +2,11 @@
 // our first customers". A top bought with ITS matching trousers costs AED 876
 // together (each piece at 75% of its price: 549 + 619 -> 412 + 464).
 // MIX AND MATCH, founder 2026-12-02: ANY of the four tops with ANY of the four
-// trousers, any colours. Dresses and abayas are not part of it.
+// trousers, any colours.
+// DRESS + ABAYA, founder 2026-12-03 ("what matters is to sell"): FIXED pairs
+// only, by her styling rule (catalog.ts COMPLETE_THE_LOOK): Buttoned Dress
+// with the Open Abaya, Slip Dress with the Buttoned Abaya -- never Buttoned
+// Dress with Buttoned Abaya. 849 + 999 -> 637 + 749 = 1,386.
 //
 // ⚠️ SHOWN AS A PRICE OF ITS OWN, NEVER AS A REDUCTION. Founder's decision
 // 2026-12-02 after reading Dubai Executive Council Resolution 13/2011 (fine 43:
@@ -38,6 +42,26 @@ export const SET_PERCENT_OFF = 25;
 export const SET_TOPS = ["oversized-shirt", "structured-blouse", "wrap-top", "utility-shirt"] as const;
 export const SET_BOTTOMS = ["wide-leg-trousers", "banded-trousers", "pleated-trousers", "cargo-trousers"] as const;
 
+// Fixed pairs, [dress, abaya]. Disjoint: each piece is in one pair only.
+export const SET_FIXED_PAIRS: ReadonlyArray<readonly [string, string]> = [
+  ["buttoned-dress", "open-abaya"],
+  ["slip-dress", "buttoned-abaya"],
+];
+
+/** The fixed partner of a dress or abaya, or null. */
+export function fixedPartner(slug: string): string | null {
+  for (const [a, b] of SET_FIXED_PAIRS) {
+    if (slug === a) return b;
+    if (slug === b) return a;
+  }
+  return null;
+}
+
+/** True when the piece takes part in any set (either kind). */
+export function inSetOffer(slug: string): boolean {
+  return setSide(slug) !== null || fixedPartner(slug) !== null;
+}
+
 export type SetSide = "top" | "bottom";
 
 export function setSide(slug: string): SetSide | null {
@@ -62,10 +86,27 @@ const priceOf = (slug: string) => catalog.find((c) => c.slug === slug)?.price;
 export function setPriceFor(
   slug: string,
   on: boolean = SET_OFFER_ON,
-): { aed: number; separately: number; from: boolean } | null {
-  const side = on ? setSide(slug) : null;
+): { aed: number; separately: number; from: boolean; partner: string | null; partnerName: string | null } | null {
+  if (!on) return null;
   const own = priceOf(slug);
-  if (!side || own === undefined) return null;
+  if (own === undefined) return null;
+
+  // A dress or abaya: priced with its one fixed partner.
+  const fixed = fixedPartner(slug);
+  if (fixed) {
+    const other = priceOf(fixed);
+    if (other === undefined) return null;
+    return {
+      aed: setUnitPrice(own) + setUnitPrice(other),
+      separately: own + other,
+      from: false,
+      partner: fixed,
+      partnerName: catalog.find((c) => c.slug === fixed)?.name ?? null,
+    };
+  }
+
+  const side = setSide(slug);
+  if (!side) return null;
   const others = (side === "top" ? SET_BOTTOMS : SET_TOPS)
     .map(priceOf)
     .filter((p): p is number => p !== undefined)
@@ -78,6 +119,8 @@ export function setPriceFor(
     // statement of today's prices, never shown crossed out or as "instead of".
     separately: cheapest.separately,
     from: others.some((o) => o.set !== cheapest.set),
+    partner: null,
+    partnerName: null,
   };
 }
 
@@ -94,44 +137,58 @@ export function setUnitsFor(lines: Line[], on: boolean = SET_OFFER_ON): number[]
   const units = lines.map(() => 0);
   if (!on) return units;
 
-  const count = (side: SetSide) =>
-    lines.reduce((n, l) => n + (setSide(l.slug) === side ? l.quantity : 0), 0);
-  const sets = Math.min(count("top"), count("bottom"));
-  if (!sets) return units;
-
-  // Hand the sets out line by line, the same number on each side.
-  for (const side of ["top", "bottom"] as const) {
+  // Hand `sets` units out line by line to the lines matching `belongs`.
+  const assign = (belongs: (slug: string) => boolean, sets: number) => {
     let left = sets;
     lines.forEach((l, i) => {
-      if (setSide(l.slug) !== side || left === 0) return;
+      if (!belongs(l.slug) || left === 0) return;
       const take = Math.min(l.quantity, left);
       units[i] = take;
       left -= take;
     });
+  };
+  const count = (belongs: (slug: string) => boolean) =>
+    lines.reduce((n, l) => n + (belongs(l.slug) ? l.quantity : 0), 0);
+
+  // Mix and match: any top with any trousers.
+  const isTop = (slug: string) => setSide(slug) === "top";
+  const isBottom = (slug: string) => setSide(slug) === "bottom";
+  const mixed = Math.min(count(isTop), count(isBottom));
+  assign(isTop, mixed);
+  assign(isBottom, mixed);
+
+  // Fixed pairs: each dress only with its own abaya.
+  for (const [a, b] of SET_FIXED_PAIRS) {
+    const isA = (slug: string) => slug === a;
+    const isB = (slug: string) => slug === b;
+    const pairs = Math.min(count(isA), count(isB));
+    assign(isA, pairs);
+    assign(isB, pairs);
   }
   return units;
 }
 
 /**
- * The sets in an order as (top, trousers) pairs, each with how many times it
+ * The sets in an order as (top, trousers) or (dress, abaya) pairs, each with how many times it
  * occurs: tops and trousers are paired in cart order. For the Stripe page,
  * which shows one line per set at the set's own price.
  */
 export function setPairsIn<T extends { slug: string; setUnits: number }>(
   lines: T[],
 ): { top: T; bottom: T; count: number }[] {
-  const expand = (side: SetSide) =>
-    lines.flatMap((l) => (setSide(l.slug) === side ? Array<T>(l.setUnits).fill(l) : []));
-  const tops = expand("top");
-  const bottoms = expand("bottom");
+  const expand = (belongs: (slug: string) => boolean) =>
+    lines.flatMap((l) => (belongs(l.slug) ? Array<T>(l.setUnits).fill(l) : []));
   const pairs: { top: T; bottom: T; count: number }[] = [];
-  tops.forEach((top, i) => {
-    const bottom = bottoms[i];
-    if (!bottom) return;
-    const last = pairs[pairs.length - 1];
-    if (last && last.top === top && last.bottom === bottom) last.count += 1;
-    else pairs.push({ top, bottom, count: 1 });
-  });
+  const zip = (firsts: T[], seconds: T[]) =>
+    firsts.forEach((top, i) => {
+      const bottom = seconds[i];
+      if (!bottom) return;
+      const last = pairs[pairs.length - 1];
+      if (last && last.top === top && last.bottom === bottom) last.count += 1;
+      else pairs.push({ top, bottom, count: 1 });
+    });
+  zip(expand((s) => setSide(s) === "top"), expand((s) => setSide(s) === "bottom"));
+  for (const [a, b] of SET_FIXED_PAIRS) zip(expand((s) => s === a), expand((s) => s === b));
   return pairs;
 }
 

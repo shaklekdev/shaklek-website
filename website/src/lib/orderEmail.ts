@@ -15,6 +15,18 @@ import { orderRef } from "@/lib/orderRef";
 import { catalog, includedWith } from "@/data/catalog";
 import { chosenLabelsForName, paramKeyFor } from "@/data/parameterSliders";
 import { buildEmail, type MailRow } from "@/lib/mail";
+import { inSetOffer, setUnitPrice } from "@/data/sets";
+
+// A garment sold as part of a set (src/data/sets.ts) is stored at its set unit
+// price (412 / 464 / 637 / 749). Founder 2026-12-03: the receipt must not list
+// those -- it shows the pieces as "Part of the set" and one line for the set.
+// Derived from name + price, not from the switch, so an order placed while the
+// offer was on still reads right after it is switched off.
+export function isSetPiece(item: { name: string; price: number }): boolean {
+  const c = catalog.find((x) => x.name === item.name);
+  if (!c || !inSetOffer(c.slug)) return false;
+  return item.price !== c.price && item.price === setUnitPrice(c.price);
+}
 
 export function discountLine(items: { price: number; quantity?: number }[], total: number): number {
   const subtotal = items.reduce((sum, i) => sum + i.price * (i.quantity ?? 1), 0);
@@ -69,7 +81,7 @@ export async function sendOrderNotificationEmail(
     .map((item, i) => {
       const qty = item.quantity && item.quantity > 1 ? ` x${item.quantity}` : "";
       const inc = includedWith(item.category).map((p) => ` + ${p.name}`).join("");
-      const parts = [`${i + 1}. ${item.name}${inc}${qty} · ${item.fabric}, ${item.color}, size ${item.size}, AED ${item.price}`];
+      const parts = [`${i + 1}. ${item.name}${inc}${qty} · ${item.fabric}, ${item.color}, size ${item.size}, AED ${item.price}${isSetPiece(item) ? " (set price)" : ""}`];
       if (item.measurements) parts.push(`   Measurements: ${item.measurements}`);
       // Same filter as the customer's copy: never the premium defaults she was
       // never offered (founder got "1 pocket" on the first real order, 2026-11-17).
@@ -200,14 +212,26 @@ export function buildCustomerConfirmation(opts: {
     return {
       name: `${item.name}${includedWith(item.category).map((p) => ` with matching ${p.name.toLowerCase()}`).join("")}${item.quantity && item.quantity > 1 ? ` \u00d7${item.quantity}` : ""}`,
       spec: [spec, changes].filter(Boolean).join(" \u00b7 ") || undefined,
-      amount: `AED ${item.price}`,
+      amount: isSetPiece(item) ? "Part of the set" : `AED ${item.price}`,
     };
   });
+
+  // One line for the set(s): their pieces add up to it, and nothing is shown
+  // as a reduction.
+  const setPieces = items.filter(isSetPiece);
+  const setCount = setPieces.reduce((n, i) => n + (i.quantity ?? 1), 0) / 2;
+  const setTotal = setPieces.reduce((n, i) => n + i.price * (i.quantity ?? 1), 0);
 
   const discount = discountLine(items, total);
 
   const totals: { label: string; amount: string; strong?: boolean }[] = [];
   if (discount > 0) totals.push({ label: "Discount", amount: `\u2212AED ${discount.toFixed(2)}` });
+  if (setCount > 0) {
+    totals.push({
+      label: setCount === 1 ? "The set" : `${setCount} sets`,
+      amount: `AED ${setTotal}`,
+    });
+  }
   totals.push({ label: "Total", amount: `AED ${total}`, strong: true });
 
 

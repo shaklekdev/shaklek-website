@@ -133,7 +133,7 @@ export default async function DesignPage({
               A price of its own, never "% off" or a crossed-out price. */}
           {setPrice ? (
             <p className="mt-2 text-sm text-text-2">
-              Wear it as a set with any {otherSide}:{" "}
+              Wear it as a set with {setPrice.partnerName ? `the ${setPrice.partnerName}` : `any ${otherSide}`}:{" "}
               <span className="text-text">
                 AED {setPrice.from ? "from " : ""}{setPrice.aed} for both pieces
               </span>

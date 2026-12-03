@@ -325,7 +325,9 @@ export default function DesignCustomizer({ item }: { item: CatalogItem }) {
   const setLine = setPrice ? (
     <div className="border border-text px-3 py-2.5 text-left">
       <p className="text-[10px] font-semibold tracking-[0.16em] text-text">THE SET PRIVILEGE</p>
-      <p className="mt-0.5 text-[13px] text-text">With any {otherSide} from our collection</p>
+      <p className="mt-0.5 text-[13px] text-text">
+        {setPrice.partnerName ? `With the ${setPrice.partnerName}` : `With any ${otherSide} from our collection`}
+      </p>
       <p className="mt-0.5 font-display text-xl font-semibold text-text">
         AED {setPrice.from ? "from " : ""}{setPrice.aed}{" "}
         <span className="font-sans text-xs font-normal text-text-2">for both pieces</span>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SET_TOPS, setPriceFor } from "@/data/sets";
+import { SET_FIXED_PAIRS, SET_TOPS, setPriceFor } from "@/data/sets";
 
 // THE SET PRIVILEGE on the home page, founder 2026-12-02: people landing on the
 // home page must see it, not only on a product page. Right under the hero.
@@ -11,6 +11,8 @@ import { SET_TOPS, setPriceFor } from "@/data/sets";
 export default function SetPrivilege() {
   const price = setPriceFor(SET_TOPS[0]);
   if (!price) return null;
+  // Dress + abaya (founder 2026-12-03): one line under the main offer.
+  const dress = setPriceFor(SET_FIXED_PAIRS[0][0]);
   return (
     <section className="border-y border-border bg-surface-2 px-6 py-10 text-center">
       <p className="text-[11px] font-semibold tracking-[0.2em] text-text">THE SET PRIVILEGE</p>
@@ -21,6 +23,12 @@ export default function SetPrivilege() {
       <p className="mt-1 text-xs text-text-2">
         Bought separately: AED {price.separately.toLocaleString("en-US")}
       </p>
+      {dress ? (
+        <p className="mt-4 text-sm text-text">
+          A dress with its abaya: <span className="font-display text-xl">AED {dress.aed}</span>{" "}
+          <span className="text-xs text-text-2">(bought separately AED {dress.separately.toLocaleString("en-US")})</span>
+        </p>
+      ) : null}
       <Link
         href="/catalog"
         className="mt-6 inline-block rounded-full bg-accent px-8 py-3.5 text-sm text-white transition-opacity hover:opacity-90"

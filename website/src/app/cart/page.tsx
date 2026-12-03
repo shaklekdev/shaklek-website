@@ -10,7 +10,7 @@ import { cartThumbnail } from "@/lib/cartThumbnail";
 import { MAX_QUANTITY_PER_ITEM } from "@/lib/pricing";
 import { CART_INCLUDED_LINE } from "@/data/included";
 import CheckoutForm from "@/components/CheckoutForm";
-import { SET_OFFER_ON, setPriceFor, setSide, setUnitPrice } from "@/data/sets";
+import { SET_OFFER_ON, inSetOffer, setPriceFor, setSide, setUnitPrice } from "@/data/sets";
 import IncludedInPrice from "@/components/IncludedInPrice";
 
 /** The slider set a cart line's product uses. The line stores a slug, so the
@@ -50,9 +50,14 @@ export default function CartPage() {
   const setsTotal = items.reduce((sum, i, n) => sum + setUnitPrice(i.price) * setUnits[n], 0);
   // The set nudge (mix and match): a top or trousers left over without a
   // partner. Shows the side that is missing; only while the offer is on.
-  const leftover = items.find((i, n) => setSide(i.slug) && i.quantity > setUnits[n]);
-  const missingSide = SET_OFFER_ON && leftover ? (setSide(leftover.slug) === "top" ? "trousers" : "top") : null;
-  const nudgePrice = leftover ? setPriceFor(leftover.slug) : null;
+  // Dress + abaya: the leftover piece's own fixed partner, by name.
+  const leftover = items.find((i, n) => inSetOffer(i.slug) && i.quantity > setUnits[n]);
+  const nudgePrice = SET_OFFER_ON && leftover ? setPriceFor(leftover.slug) : null;
+  const missingSide = nudgePrice
+    ? nudgePrice.partnerName
+      ? `the ${nudgePrice.partnerName}`
+      : `any ${setSide(leftover!.slug) === "top" ? "trousers" : "top"}`
+    : null;
 
   return (
     <div className="flex flex-1 flex-col bg-bg">
@@ -201,12 +206,12 @@ export default function CartPage() {
             2026-12-02. */}
         {missingSide && nudgePrice && (
           <Link
-            href="/catalog"
+            href={nudgePrice.partner ? `/design/${nudgePrice.partner}` : "/catalog"}
             className="mt-4 block rounded-shaklek-sm border border-accent bg-surface-2 px-4 py-3 text-sm text-text hover:bg-surface"
           >
-            Add any {missingSide} to make it a set: AED {nudgePrice.from ? "from " : ""}
+            Add {missingSide} to make it a set: AED {nudgePrice.from ? "from " : ""}
             {nudgePrice.aed} for both pieces.{" "}
-            <span className="underline underline-offset-2">See the collection</span>
+            <span className="underline underline-offset-2">{nudgePrice.partner ? "See it" : "See the collection"}</span>
           </Link>
         )}
 
@@ -215,7 +220,7 @@ export default function CartPage() {
           <div className="mt-4 flex items-center justify-between rounded-shaklek-sm border border-border bg-surface p-4">
             <p className="text-[15px] font-medium text-text">
               {setsInCart === 1 ? "The set" : `${setsInCart} sets`}{" "}
-              <span className="text-xs font-normal text-text-2">top and trousers</span>
+              <span className="text-xs font-normal text-text-2">two pieces each</span>
             </p>
             <p className="font-display text-lg text-text whitespace-nowrap">AED {setsTotal}</p>
           </div>
