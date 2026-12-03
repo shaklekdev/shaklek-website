@@ -168,4 +168,4 @@ Cut to your measurements
 
 Personnalisez la chemise à votre silhouette et selon vos envies.
 ## Static FINAL (founder 2026-12-03)
-"MAKE IT YOURS": one figure cut 2x2 (left = long sleeve + longer length, right = short sleeve + standard; left arm raised so the longer hem shows), choices listed below (sleeve, length, colour, pockets, closure; no labels on the photo), "DESIGNED BY YOU. MADE FOR YOU.", logo top, "TIE-WAIST SHIRT · AED 549 / MADE TO ORDER · HANDMADE · 100% LINEN". Files: brand-assets/ads-2026-12/batch-D-statics/D-static-FINAL-4x5.png + -9x16.png (local). Filming guide: december-2026-filming-guide-D.md.
+"MAKE IT YOURS": one figure cut 2x2 (left = long sleeve + longer length, right = short sleeve + standard; left arm raised so the longer hem shows), choices listed below (sleeve, length, colour, pockets; closure dropped: too much text), "DESIGNED BY YOU. MADE FOR YOU.", logo top, "TIE-WAIST SHIRT · AED 549 · HANDMADE TO ORDER". Files: brand-assets/ads-2026-12/batch-D-statics/D-static-FINAL-4x5.png + -9x16.png (local). Filming guide: december-2026-filming-guide-D.md.
