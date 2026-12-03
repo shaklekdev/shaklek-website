@@ -773,3 +773,6 @@ Shaklek is an engaged, customer-focused brand. We make only what you want, to yo
 
 ## Update 2026-12-02 (founder): outfit + last line
 C is filmed in the BURGUNDY linen set (wide-leg trousers + new "Draped Top", name chosen by founder). Last line (GPT): "Comment LINEN to see the top." A is filmed in the WHITE set vs ready-made white trousers. Shoot this weekend (5-6 Dec); batch launch ~8-10 Dec, together, no early retargeting (founder).
+
+## Update 2026-12-03: B-roll from the 'what your abaya is made of' post (founder ok)
+In the edit, use plastic-shredding footage (Pexels 3196563) over line 6 ('Polyester is plastic...') and flax/weaving clips around 'We make clothes only from 100% linen'. See december-2026-ad-plastic-reel.md.
