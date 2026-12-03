@@ -136,3 +136,34 @@ Cut to your measurements
 **Button:** Shop now
 
 *Choisissez les manches, la longueur et la couleur qui vous conviennent.*
+## Short cut v3 (GPT round 3, all lines verified) + static (round 2). Audit: short cut 5/10 before the fix (it stopped at the problem), static 7/10.
+| Table seconds | Which shot | What she says (verbatim) | On-screen text |
+|---|---|---|---|
+| 0–4.8 | She films herself on her phone, speaking to camera. | “You love the shirt, but wish it was longer. You love the trousers, but wish they were wider.” | “Love the shirt. Want it longer.” / “Love the trousers. Want them wider.” |
+| 4.8–16.8 | In her own oversized white shirt, she pulls the hem to show the length. | “Well, I usually buy a bigger size to make it oversized. But a bigger size also means bigger sleeves and a shape that doesn't really fit, when all I want is extra length.” | |
+| 16.8–23.2 | Configurator screen recording: select sleeve Short or Long; select length Normal or Longer. | “You can choose short or long sleeves, and normal or longer length.” | **Short or Long** · **Normal or Longer** |
+| 23.2–24.8 | Same framing as the oversized-shirt shot; she reveals herself in the Shaklek Tie-Waist Shirt, white linen, long sleeves + Longer length. | “We customise it to you.” | |
+| 24.8–26.4 | She buttons the shirt, then walks out of frame. | “Made for you. Only you.” | **Made for you. Only you.** |
+| 26.4–28.0 | She looks to camera. |  | **Shop the Tie-Waist Shirt** |
+## 2) Static — cold ad
+
+**On-image text**
+
+**MAKE THE SHIRT YOURS**
+
+Choose short or long sleeves  
+Choose normal or longer length  
+Choose from 4 colours  
+Cut to your measurements
+
+*Tie-Waist Shirt*
+
+**Photos:** Use the catalogue configurator photos of the Tie-Waist Shirt to show the available sleeve options, lengths, and four colours. Keep the product imagery together with the text; no logo or price at the bottom.
+
+**Primary text:** Make the Tie-Waist Shirt yours: choose your sleeves, length and colour. Each one is cut to your measurements.
+
+**Headline:** Choose the details you want
+
+**Button:** Shop now
+
+Personnalisez la chemise à votre silhouette et selon vos envies.
