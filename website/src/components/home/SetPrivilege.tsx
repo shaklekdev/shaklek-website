@@ -25,15 +25,17 @@ export default function SetPrivilege() {
       </p>
       {dress ? (
         <p className="mt-4 text-sm text-text">
-          A dress with its abaya: <span className="font-display text-xl">AED {dress.aed.toLocaleString("en-US")}</span>{" "}
-          <span className="text-xs text-text-2">(bought separately AED {dress.separately.toLocaleString("en-US")})</span>
+          A dress + its abaya: <span className="font-display text-xl">AED {dress.aed.toLocaleString("en-US")}</span>
         </p>
+      ) : null}
+      {dress ? (
+        <p className="mt-1 text-xs text-text-2">Bought separately: AED {dress.separately.toLocaleString("en-US")}</p>
       ) : null}
       <Link
         href="/catalog"
         className="mt-6 inline-block rounded-full bg-accent px-8 py-3.5 text-sm text-white transition-opacity hover:opacity-90"
       >
-        Compose your set
+        Choose your set
       </Link>
     </section>
   );
