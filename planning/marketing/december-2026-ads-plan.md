@@ -90,3 +90,7 @@ Batch A stays on FIT (customisation only as support: her why "my fit, my style, 
 ## Decision 2026-12-02
 
 - Founder chose the "recommended" test: 2 batches only, A (FIT, Cuffed Trousers navy AED 619: ~60 s founder video + short cut + static "Ready-made brands vs Shaklek") and C (POLYESTER), 3 creatives each in the cold ad set; static "Made only for you" to retargeting (phase 2); ~AED 770 total, ABO ~AED 55/day per batch (~110/day), ~7 days, both launched the same day; B (heat) and D (customisation) moved to a second wave. Open items before launch: playbook Decision log, 2026-12-02.
+
+## Decision 2026-12-03
+
+- Founder: Batch D (customisation, Tie-Waist Shirt AED 549) launches FIRST and ALONE when filmed (~12-06/07), 1 ad set, AED 55/day x 7 days; A + C join later as new ad sets at the same daily budget, launched the same day. Replaces "B and D second wave". Setup and checks: playbook Decision log, 2026-12-03.
