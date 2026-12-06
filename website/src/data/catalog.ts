@@ -424,10 +424,10 @@ export const catalog: CatalogItem[] = [
     image: "/catalog/utility-shirt/utility-shirt-ivory-combo-short-longer-front-v2.jpg",
     backImage: "/catalog/utility-shirt/utility-shirt-ivory-combo-short-longer-back-v2.jpg",
     colorImages: {
-      Ivory: { front: "/catalog/utility-shirt/utility-shirt-ivory-front-v4-nf.jpg", back: "/catalog/utility-shirt/utility-shirt-ivory-back-v4-nf.jpg" },
-      White: { front: "/catalog/utility-shirt/utility-shirt-white-front-v4-nf.jpg", back: "/catalog/utility-shirt/utility-shirt-white-back-v4-nf.jpg" },
-      Navy: { front: "/catalog/utility-shirt/utility-shirt-navy-front-v4-nf.jpg", back: "/catalog/utility-shirt/utility-shirt-navy-back-v5-nf.jpg" },
-      Burgundy: { front: "/catalog/utility-shirt/utility-shirt-burgundy-front-v4-nf.jpg", back: "/catalog/utility-shirt/utility-shirt-burgundy-back-v4-nf.jpg" },
+      Ivory: { front: "/catalog/utility-shirt/utility-shirt-ivory-front-v6-nf.jpg", back: "/catalog/utility-shirt/utility-shirt-ivory-back-v6-nf.jpg" },
+      White: { front: "/catalog/utility-shirt/utility-shirt-white-front-v6-nf.jpg", back: "/catalog/utility-shirt/utility-shirt-white-back-v6-nf.jpg" },
+      Navy: { front: "/catalog/utility-shirt/utility-shirt-navy-front-v6-nf.jpg", back: "/catalog/utility-shirt/utility-shirt-navy-back-v6-nf.jpg" },
+      Burgundy: { front: "/catalog/utility-shirt/utility-shirt-burgundy-front-v6-nf.jpg", back: "/catalog/utility-shirt/utility-shirt-burgundy-back-v6-nf.jpg" },
     },
     // "short:normal" isn't generated -- it's identical to colorImages above
     // (the existing photo's short sleeve + tie-waist length is the "short:normal"
