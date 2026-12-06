@@ -12,6 +12,7 @@ import Header from "@/components/Header";
 import { WHATSAPP_URL } from "@/lib/contact";
 import { useCart } from "@/lib/CartContext";
 import type { CartItem } from "@/lib/CartContext";
+import { trackGooglePurchase } from "@/lib/googleAds";
 
 const LAST_ORDER_KEY = "shaklek-last-order";
 
@@ -300,6 +301,7 @@ function trackPurchaseOnce(
       order_id: orderId,
       ...money(total),
     }, `purchase-${orderId}`); // same id the webhook sends server-side (lib/metaCapi.ts)
+    trackGooglePurchase(orderId, total);
   } catch {
     // Never let analytics break the page that confirms someone's order.
   }

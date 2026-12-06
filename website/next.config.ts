@@ -62,6 +62,17 @@ const CLERK_PROTECT = "https://*.protect.clerk.com";
 const META_SCRIPT = "https://connect.facebook.net";
 const META_ENDPOINT = "https://www.facebook.com";
 
+// Google Ads conversion tag (components/GoogleAdsTag.tsx), added 2026-12-06.
+// Hosts copied from Google's own CSP guide
+// (developers.google.com/tag-platform/security/guides/csp, "Google Ads"
+// section), read the same day. www.google.ae is the UAE country domain: CSP
+// cannot wildcard a TLD, so each one must be listed. Like the Meta hosts, they
+// are allowed ahead of the tag being switched on, because a blocked tag fails
+// silently and reports zero conversions. NOTE: googleapis.com is still NOT
+// allowed (see connect-src below) -- none of these is that host.
+const GOOGLE_ADS_SCRIPT = "https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com";
+const GOOGLE_ADS_ENDPOINTS = "https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://www.google.com https://www.google.ae";
+
 const buildCsp = (isDev: boolean) => [
   "default-src 'self'",
   // 'wasm-unsafe-eval' (2026-11-13): online fitting runs a pose model as
@@ -72,13 +83,13 @@ const buildCsp = (isDev: boolean) => [
   // and cannot be switched off; connect-src below BLOCKS it (security review
   // 2026-11-13: counters only, no image data, but still a third party). Never
   // add googleapis.com to connect-src.
-  `script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'${isDev ? " 'unsafe-eval'" : ""} ${CLERK_HOSTS} ${CLERK_PROTECT} https://challenges.cloudflare.com ${META_SCRIPT}`,
-  `connect-src 'self' ${CLERK_HOSTS} ${CLERK_PROTECT} https://clerk-telemetry.com https://*.clerk-telemetry.com https://img.clerk.com ${META_ENDPOINT}`,
-  `img-src 'self' data: blob: https://img.clerk.com ${META_ENDPOINT}`,
+  `script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'${isDev ? " 'unsafe-eval'" : ""} ${CLERK_HOSTS} ${CLERK_PROTECT} https://challenges.cloudflare.com ${META_SCRIPT} ${GOOGLE_ADS_SCRIPT}`,
+  `connect-src 'self' ${CLERK_HOSTS} ${CLERK_PROTECT} https://clerk-telemetry.com https://*.clerk-telemetry.com https://img.clerk.com ${META_ENDPOINT} ${GOOGLE_ADS_ENDPOINTS} https://ad.doubleclick.net`,
+  `img-src 'self' data: blob: https://img.clerk.com ${META_ENDPOINT} ${GOOGLE_ADS_ENDPOINTS}`,
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' https://fonts.gstatic.com",
   "worker-src 'self' blob:",
-  `frame-src 'self' ${CLERK_PROTECT} https://challenges.cloudflare.com`,
+  `frame-src 'self' ${CLERK_PROTECT} https://challenges.cloudflare.com https://www.googletagmanager.com`,
   "frame-ancestors 'none'",
   "base-uri 'self'",
   "form-action 'self'",

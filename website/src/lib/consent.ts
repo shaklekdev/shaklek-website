@@ -45,6 +45,16 @@ export function writeConsent(state: "granted" | "denied"): void {
   } catch {
     /* never break the page over a tracker */
   }
+  // Same for Google Ads (components/GoogleAdsTag.tsx, 2026-12-06): gtag.js also
+  // keeps running after our <Script> unmounts. Consent Mode "update" is
+  // Google's own switch. Security review 2026-12-06.
+  try {
+    const w = window as unknown as { gtag?: (...a: unknown[]) => void };
+    const v = state === "denied" ? "denied" : "granted";
+    w.gtag?.("consent", "update", { ad_storage: v, ad_user_data: v, ad_personalization: v });
+  } catch {
+    /* never break the page over a tracker */
+  }
   if (state === "denied") clearMarketingCookies();
   window.dispatchEvent(new CustomEvent(CONSENT_EVENT, { detail: state }));
 }
@@ -62,7 +72,8 @@ export function requestConsentChange(): void {
 }
 
 // Meta's cookies, dropped by the pixel script once it has run.
-const MARKETING_COOKIES = ["_fbp", "_fbc"];
+// Plus Google Ads' click/conversion cookies (gtag.js), added 2026-12-06.
+const MARKETING_COOKIES = ["_fbp", "_fbc", "_gcl_au", "_gcl_aw", "_gcl_gb", "_gcl_gs"];
 
 /**
  * Withdrawing has to actually remove something, or "Decline" is a promise the

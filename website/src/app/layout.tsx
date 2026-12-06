@@ -10,6 +10,7 @@ import {
 import Footer from "@/components/Footer";
 import { CartProvider } from "@/lib/CartContext";
 import MetaPixel from "@/components/MetaPixel";
+import GoogleAdsTag from "@/components/GoogleAdsTag";
 import CookieConsent from "@/components/CookieConsent";
 import LaunchOffer from "@/components/LaunchOffer";
 import "./globals.css";
@@ -154,6 +155,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             ships inert and is switched on with an environment variable
             rather than a code change on a live storefront. */}
         <MetaPixel />
+        <GoogleAdsTag />
         {/* The consent bar must mount wherever the pixel does: without a way
             to answer, the gate would simply mean the pixel never fires.
             LaunchOffer is separate on purpose and grants nothing about
