@@ -891,3 +891,5 @@ https://graziadaily.co.uk/fashion/shopping/lace-bomber-jacket/ ,
 https://www.whowhatwear.com/fashion/runway/fashion-week-trends-spring-summer-2027 ,
 https://www.vogue.co.kr/2026/11/27/ (SS27 three keywords) ,
 https://www.marieclaire.com.au/shopping/jacket-for-summer-women/
+
+**Founder decision 2026-12-06 (overrides the option list above):** options = LENGTH (below the hip, default / mid-thigh) and SLEEVE = FULL (default, gathered at the wrist) or THREE-QUARTER (gathered just below the elbow). No short/puff sleeve ("half does not make sense"). Price still open; hem elastic vs drawstring still open.
