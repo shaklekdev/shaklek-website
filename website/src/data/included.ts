@@ -111,7 +111,10 @@ export const SHEET_INCLUDED = {
   heading: "All included",
   tailored: [
     "Your true measurements, taken free: at home in Dubai, or virtual from your phone", // founder 2026-11-22 (was "Fitting after you order")
-    "Cut to your measurements, with every customisation you choose",
+    // Founder 2026-12-06: the line above already says measurements; this one
+    // is only the customisation (was "Cut to your measurements, with every
+    // customisation you choose", which repeated it).
+    "Every customisation you choose, made for you",
     "Delivery across the UAE, 10 working days after your fitting",
     "Fit guarantee: your perfect fit is our responsibility",
   ],
