@@ -43,13 +43,27 @@ export default function FittingTest() {
     return [head, ...lines].join("\n");
   }
 
+  // SHARE FIRST, then copy, then show the text. "Copy all results" did not
+  // work on the founder's phone (2026-12-06): mobile browsers often refuse
+  // the clipboard. The phone's share sheet (WhatsApp, Notes, Mail) always
+  // works, and the text box below is the last resort: select all, copy.
+  const [showText, setShowText] = useState(false);
   async function copy() {
+    const text = csv();
     try {
-      await navigator.clipboard.writeText(csv());
+      if (navigator.share) {
+        await navigator.share({ title: "Fitting test", text });
+        return;
+      }
+    } catch {
+      // cancelled or refused: fall through to the clipboard
+    }
+    try {
+      await navigator.clipboard.writeText(text);
       setCopied(true);
       setTimeout(() => setCopied(false), 2500);
     } catch {
-      setCopied(false);
+      setShowText(true);
     }
   }
 
@@ -119,8 +133,16 @@ export default function FittingTest() {
 
       {runs.length > 0 && (
         <button type="button" className={`${btn} mt-8 w-full`} onClick={copy}>
-          {copied ? "Copied" : "Copy all results"}
+          {copied ? "Copied" : "Send the results"}
         </button>
+      )}
+      {runs.length > 0 && (
+        <button type="button" className="mt-3 w-full text-center text-xs text-text-3 underline" onClick={() => setShowText((v) => !v)}>
+          {showText ? "Hide the text" : "Show the results as text"}
+        </button>
+      )}
+      {showText && (
+        <textarea readOnly value={csv()} rows={8} className="mt-2 w-full border border-border-strong p-2 font-mono text-xs" onFocus={(e) => e.currentTarget.select()} />
       )}
 
       {open ? <OnlineFitting onDone={done} onClose={() => setOpen(false)} /> : null}
