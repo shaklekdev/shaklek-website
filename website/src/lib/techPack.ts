@@ -520,7 +520,9 @@ export function buildPdf(
         if (online) {
           for (const [label, re] of [
             ["Shoulders", /shoulders (\d+)cm/],
-            ["Arm length", /arm (\d+)cm/],
+            // "; arm", not "arm": "upper arm 30cm" must not be read as the arm length.
+            ["Arm length", /; arm (\d+)cm/],
+            ["Upper arm", /upper arm (\d+)cm/],
             ["Waist to floor", /waist to floor (\d+)cm/],
             ["Inside leg", /inside leg (\d+)cm/],
             ["Underbust", /underbust (\d+)cm/],
