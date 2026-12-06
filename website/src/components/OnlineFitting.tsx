@@ -59,6 +59,7 @@ const FIELDS: { key: keyof Estimate; label: string; min: number; max: number }[]
   { key: "sleeve", label: "Arm length", min: 30, max: 90 },
   { key: "outseam", label: "Waist to floor", min: 60, max: 140 },
   { key: "inseam", label: "Inside leg", min: 40, max: 110 },
+  { key: "upperArm", label: "Upper arm", min: 18, max: 55 },
 ];
 // Inside leg may be left blank: it cannot be measured when the feet are
 // together, and our team confirms it on WhatsApp.

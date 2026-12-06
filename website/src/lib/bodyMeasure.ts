@@ -51,6 +51,7 @@ export type Estimate = {
   sleeve: number;
   outseam: number; // natural waist to floor
   inseam: number; // crotch to floor
+  upperArm: number; // upper arm circumference, mid shoulder-to-elbow
 };
 
 /** tape / estimate, per measurement. 1 = uncalibrated. Set from validation data only. */
@@ -69,6 +70,7 @@ export const CALIBRATION: Record<keyof Estimate, number> = {
   sleeve: 1,
   outseam: 1,
   inseam: 1,
+  upperArm: 1,
 };
 
 // MediaPipe pose landmark indices.
@@ -427,7 +429,29 @@ export function estimate(front: View, side: View, heightCm: number): Estimate {
   if (crotchY < 0) crotchY = fHip.y + 0.0388 * fH;
   const inseam = (fe.bottom - crotchY) * fScale;
 
-  const raw: Estimate = { bust, waist, hip, height: heightCm, shoulder, sleeve, outseam, inseam };
+  // UPPER ARM (added 2026-12-06: many women struggle with sleeves tight on the
+  // arm, so the tailor needs it). Front photo, halfway from shoulder to
+  // elbow: the arm's own run of person pixels, corrected for the arm's angle
+  // (an A-pose arm crosses the row at a slant, so the horizontal run is
+  // longer than the arm is thick: x cos). Circumference = pi x thickness, the
+  // arm being close to round. Kept only when it sits within ANSUR II women's
+  // range (biceps 0.13-0.26 x stature); otherwise, or when the arm touches
+  // the body and its run is the torso, the population value 0.1878 x stature.
+  // AN ESTIMATE, like the rest, until calibrated against tape.
+  const armCirc = (sh: number, el: number) => {
+    const a = f(sh), b = f(el);
+    const m = mid(a, b);
+    const w = smoothWidth(front, m.y, m.x);
+    const len = Math.max(1, dist(a, b));
+    const cos = Math.abs(b.y - a.y) / len;
+    const thickCm = w * cos * fScale;
+    const c = Math.PI * thickCm;
+    return c >= 0.13 * heightCm && c <= 0.26 * heightCm ? c : 0;
+  };
+  const arms = [armCirc(L.lShoulder, L.lElbow), armCirc(L.rShoulder, L.rElbow)].filter((c) => c > 0);
+  const upperArm = arms.length ? Math.max(...arms) : 0.1878 * heightCm;
+
+  const raw: Estimate = { bust, waist, hip, height: heightCm, shoulder, sleeve, outseam, inseam, upperArm };
   const out = {} as Estimate;
   for (const k of Object.keys(raw) as (keyof Estimate)[]) {
     out[k] = Math.round(raw[k] * CALIBRATION[k]);

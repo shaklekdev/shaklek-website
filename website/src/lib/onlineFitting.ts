@@ -15,6 +15,10 @@ export const FITTING_RANGES: Record<FittingKey, { min: number; max: number; labe
   outseam: { min: 60, max: 140, label: "Waist to floor" },
   inseam: { min: 40, max: 110, label: "Inside leg" },
 };
+// Upper arm, added 2026-12-06. OPTIONAL in a submission so a page loaded
+// before the release (no field) still saves; when present it is range-checked
+// like the rest.
+export const UPPER_ARM_RANGE = { min: 18, max: 55, label: "Upper arm" };
 
 export const TOP_SIZES = ["XS", "S", "M", "L", "XL", "XXL"] as const;
 export const TROUSER_SIZES = ["32", "34", "36", "38", "40", "42", "44", "46"] as const;
@@ -45,6 +49,7 @@ export function bustFromBra(bandEu: number, cup: string): number | null {
 
 export type FittingSubmission = {
   values: Record<FittingKey, number>;
+  upperArm?: number;
   topSize?: string;
   trouserSize?: string;
   bra?: string; // "75B"
@@ -63,12 +68,19 @@ export function validateFitting(input: unknown): FittingSubmission | null {
     if (!Number.isFinite(n) || n < r.min || n > r.max) return null;
     values[k] = Math.round(n);
   }
+  let upperArm: number | undefined;
+  if (raw.upperArm !== undefined && raw.upperArm !== null && raw.upperArm !== "") {
+    const n = Number(raw.upperArm);
+    if (!Number.isFinite(n) || n < UPPER_ARM_RANGE.min || n > UPPER_ARM_RANGE.max) return null;
+    upperArm = Math.round(n);
+  }
   const pick = (v: unknown, list: readonly string[]) =>
     typeof v === "string" && list.includes(v) ? v : undefined;
   const bra =
     typeof o.bra === "string" && /^(65|70|75|80|85|90|95|100)[A-G]$/.test(o.bra) ? o.bra : undefined;
   return {
     values,
+    upperArm,
     topSize: pick(o.topSize, TOP_SIZES),
     trouserSize: pick(o.trouserSize, TROUSER_SIZES),
     bra,
@@ -91,6 +103,7 @@ export function composeFitting(s: FittingSubmission): string {
     `Bust / chest: ${v.bust}cm, Waist: ${v.waist}cm, Hip: ${v.hip}cm, Height: ${v.height}cm, ` +
     `Online fitting (estimated, confirm on WhatsApp): shoulders ${v.shoulder}cm; arm ${v.sleeve}cm; ` +
     `waist to floor ${v.outseam}cm; inside leg ${v.inseam}cm` +
+    (s.upperArm ? `; upper arm ${s.upperArm}cm` : "") +
     // Underbust = the EU band (EN 13402: the band IS the underbust in cm);
     // the tailor sheet reads it (founder, 2026-11-14).
     (s.bra ? `; underbust ${s.bra.match(/^\d+/)?.[0]}cm` : "") +
