@@ -232,10 +232,12 @@ export default function SizePicker({
           (/measure/[id], linked from the confirmation page and email). */}
       {/* Phones: the Tailored line is hidden; the sheet's All included says
           it right below (founder 2026-11-20, "repetition"). */}
-      <p className={`mt-3 text-[13px] leading-relaxed text-text-2 ${sizeMode === "tailored" ? "hidden" : ""}`}>
+      <p className={`mt-3 text-[13px] leading-relaxed text-text-2 `}>
         {sizeMode === "tailored" ? (
           <>
-            <span className="font-medium text-text">Free after payment:</span> home fitting in Dubai or virtual fitting.
+            {/* Founder's own line, 2026-12-06 (the virtual fitting is our
+                online tool on her phone, never a video call). */}
+            Enjoy a fitting at home in Dubai, or with our online fitting tool, after payment.
           </>
         ) : (
           <>
