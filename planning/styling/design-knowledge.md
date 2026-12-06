@@ -754,31 +754,137 @@ Sources (2026-11-21):
 - https://www.apetogentleman.com/key-mens-pant-trends/ (blog, weak)
 - 2026-11-21, founder on white tunic set v1 (`tunic-wideleg-white-sky-set-v1-pro.jpg`): REJECTED, "on dirait un habit indien", nothing like the references. Rules: (1) where the sfifa runs, NO base fabric may show between the braid and the edge: the braid sits flush to the collar edge and the opening edge, the collar is covered from where the braid starts; (2) the collar, body and sleeve shapes must come from the inspiration photo, not a generic tunic. Lesson: describing an inspiration in words lets the model invent a generic (here Indian kurta) shape; edit the inspiration photo itself (internal use only) or use her sketch.
 
-## 14. Zipped linen bomber (PROPOSED 2026-12-06, not approved, nothing generated, no price set)
+## 14. Zip Overshirt, ex "zipped linen bomber" (FINAL SPEC 2026-12-06 after the founder's 4 decisions; no sample sewn, nothing generated, price not set)
 
-Founder reference: `planning/styling/inspiration-bomber-2026-12-06/` (natural
-linen, oversized, dropped shoulder, narrow neck band, hangs open, two flap
-pockets with a button, drawstring hem and cuffs). Her change: a zip. A zipped
-skirt comes next.
+Founder reference: `planning/styling/inspiration-bomber-2026-12-06/pin-952652127419002593.jpg`
+(natural linen on a hanger, dropped shoulder, collarless band, hangs open, two
+low flap pockets with a button, drawstring hem and cuffs with a small frill
+below the gather). Her change: a zip. A zipped skirt comes next.
 
-Trend check 2026-12-06 (re-check after 2027-03-06):
+### Founder decisions, 2026-12-06, FINAL (do not reopen)
+1. A SHIRT COLLAR, pointed, on a stand, like our shirts, replaces the
+   collarless band. The zip runs to the top of the collar stand.
+2. POCKETS ON THE CHEST, flat and discreet, no big flap. Not at the hip.
+3. SLEEVES puffed, gathered TIGHT at the wrist as in her photo, so the sleeve
+   blouses above.
+4. BODY bloused, gathered at the VERY BOTTOM EDGE, and that edge falls BELOW
+   the widest point of the hips (pear-shape rule). Not a hip-level bomber band.
+
+### Final spec (designer, 2026-12-06)
+- **Name: Zip Overshirt** (slug `zip-overshirt`, category Shirt). Also
+  considered: Zip Jacket (promises a lined, structured piece we do not make),
+  Puff Overshirt (names the volume, not the feature she asked for). It is no
+  longer a bomber: do not use the word in copy.
+- **Collar.** Same soft pointed collar on a stand as the Oversized Shirt
+  (stand about 3 cm, points about 7 cm, light fusible only). The collar leaf
+  ends each side at the zip.
+- **Zip.** ONE open-end metal zip, fine teeth (#3, about 5 mm of visible
+  metal), exposed, centre front, from the bottom edge to the top of the collar
+  stand. Tape dyed to the linen. Metal by ground, same logic as the trims:
+  Ivory pale champagne gold (never yellow gold), Burgundy gold, Navy silver,
+  White silver. The zip is the single focal point: no sfifa, no aakad, no
+  contrast stitching on this piece.
+- **Pockets.** Two flat patch pockets on the chest, about 10 x 11 cm, no
+  flap, no button, tone-on-tone stitching, top edge about 4 cm above the
+  underarm line so they sit above the bust, each centred between zip and
+  armhole. Patch, not welt: a welt sags in fluid linen and is hard to make.
+- **Sleeves.** Dropped shoulder (about 5 cm past the shoulder point), no pad.
+  Sleeve cut about 4 cm longer than the arm and wide (upper arm + about 14 cm
+  ease). Wrist: 1 cm elastic in a casing at the VERY edge, relaxed length =
+  wrist + 1 cm. No cord, no frill below the gather.
+- **Body.** Straight and wide (bust + about 30 cm ease), cut about 5 cm longer
+  than its finished length so it blouses over the hem. Bottom edge: 2.5 cm
+  elastic in a casing at the VERY edge, no hanging cords, no frill. Elastic,
+  not a drawcord: it stretches when she sits and leaves nothing dangling next
+  to the zip. Relaxed elastic length = her body measure at the hem level + 2 cm
+  (it is narrower there than at the hip, so the hem stays down instead of
+  riding up to the waist, which is what a hip-level band does on a pear shape).
+  The casing elastic is stitched down 2 cm before the zip so the zip lies flat.
+- **Still holds from the first spec:** unlined, front facing, light fusible
+  strip (about 3 cm) under each zip tape, no rib knit anywhere, pre-wash linen
+  AND zip tape, sew one sample and wash it at 30°C before selling (tape does
+  not shrink, linen does: a waving zip is the failure to look for).
+- **Tailor.** Medium. Roughly +1 h over the Oversized Shirt (three elastic
+  casings and the zip set through the collar stand, minus the button placket
+  and buttonholes). Fabric roughly 2.3 m (estimate, to confirm on the sample).
+  Made-to-measure constraint: metal zips come in fixed lengths, so buy longer
+  and shorten FROM THE TOP (remove teeth, new top stops).
+- **Price.** Not set. It waits for the tailor's stitching quote and the zip
+  cost. Designer view: it should sit above the shirts, because it takes more
+  cloth and a metal zip, and well below the dresses.
+
+### Configurator: 2 options with photos (same key as the shirts, `sleeve:length`)
+- **LENGTH.** `normal` (DEFAULT) = bottom edge 8 cm below the widest point of
+  the hip, about crotch level, the seat fully covered. `longer` = mid-thigh,
+  20 cm below the widest point, about fingertip level. "High hip" is gone:
+  founder decision 4 forbids it.
+- **SLEEVE.** `long` (DEFAULT) = gathered tight at the wrist. `short` = the
+  same puffed sleeve gathered just above the elbow. Three-quarter is dropped:
+  an elastic on the forearm slides down to the wrist, and in a photo it barely
+  differs from the long sleeve.
+- Default cell `long:normal` is the base photo; 3 cells to generate per colour.
+- To change in code when the piece is added: `construction.ts` describes the
+  Shirt lengths as "high hip / low hip" and `Shirt:closure:zip` as a CONCEALED
+  zip. Both are wrong for this piece (below the hip; EXPOSED metal zip) and
+  need a piece-level text, or the tailor sheet will contradict the photo.
+- Risk on `longer`: a bloused body gathered at mid-thigh can read as a cocoon
+  and must be walked and sat in on the sample before it is offered.
+
+### Image brief: pin these in EVERY prompt (numbers, not adjectives)
+Not to be run without the founder's clear go. Run
+`planning/styling/generation-checklist.md` first.
+
+References. Do NOT pass the whole pin: a fresh generation copies the reference
+garment faithfully, defects included (CLAUDE.md §4c, checklist #16). Pass
+IMAGE 1 = the pin cropped to ONE sleeve, elbow to cuff, labelled "sleeve
+volume and wrist gather only"; IMAGE 2 = our Oversized Shirt catalogue photo of
+the same colour, labelled "collar on its stand, and the fabric: soft fluid
+linen that drapes and folds like IMAGE 2"; IMAGE 3 = the face crop.
+
+Pinned lines:
+1. Pointed shirt collar on a 3 cm stand, exactly the collar of IMAGE 2, lying
+   open. NOT a collarless band, not a rib collar.
+2. ONE metal zip, 5 mm of visible [champagne gold / gold / silver] teeth, one
+   straight vertical line down the centre front from the bottom edge to the
+   top of the collar stand, closed up to the base of the collar. The front is
+   CLOSED. No buttons anywhere.
+3. Two flat patch pockets on the CHEST, 10 x 11 cm, top edge 4 cm above the
+   underarm line, no flap, no button, same-colour stitching. NOTHING at the
+   hip or waist: no pocket, no flap, no button.
+4. Sleeves: shoulder seam 5 cm below the shoulder point; the sleeve is 3x the
+   width of her wrist at mid-forearm and closes to the width of the wrist at
+   a 1 cm elasticated edge. No cord, no bow, no frill below the gather.
+5. Body: at its widest, just above the hem, the silhouette is 1.3x the width
+   of her hips, then it gathers in to the width of the body at a 2.5 cm
+   elasticated bottom edge. That edge is at crotch level, 8 cm BELOW the
+   widest point of her hips, the seat covered (longer: mid-thigh, fingertip
+   level). No drawstring, no hanging cords, no frill below the gather, no rib
+   band.
+6. Colour word + hex of our colour (Ivory #f5f0e8, White #fafafa, Navy
+   #0a2d4a, Burgundy #4a1a2d), matte, never the pin's raw oatmeal.
+7. Worn by our model, standing, full length, with the trousers, shoes ("nude
+   heeled sandals"), and "one single smooth seamless studio backdrop with NO
+   visible panel edges, vertical lines, seams or dark bands".
+
+What the pin drags back and each prompt must override: the open front with no
+zip; the collarless band; the two low flap pockets with a button; the hanging
+drawstring cords at hem and cuffs; the frill below each gather; a hem that
+stops at the high hip; the raw oatmeal colour and coarse open weave; the
+hanger and the room instead of a model on our backdrop.
+
+### Superseded the same day (history, do not reuse)
+First proposal, before her decisions: narrow self-fabric neck band, two
+slanted welt pockets at the hip, drawstring hem, elasticated cuffs, options
+LENGTH high hip / covers the seat and SLEEVE full / three-quarter.
+
+### Trend check 2026-12-06 (re-check after 2027-03-06)
 - The bomber is current, but in satin, technical nylon, lace, leather and
   denim (Marie Claire UK, Grazia UK, Who What Wear, Net-a-Porter). No runway
-  or editorial source found for a LINEN bomber: treat it as an open niche,
-  not as a confirmed trend. Do not write "trend" in copy.
+  or editorial source found for a LINEN bomber or a zipped linen overshirt:
+  an open niche, not a confirmed trend. Do not write "trend" in copy.
 - SS27: polished sportswear and windbreakers return, skirts are the lead item
   (Vogue Korea 2026-11-27, single source). Longline linen blazers are fading,
   cropped linen stays (Marie Claire Australia, single source, weak).
-
-Proposal: narrow self-fabric neck band, no rib knit anywhere; fine metal
-open-end zip, tape in the linen colour; two slanted welt pockets instead of
-the flaps; drawstring hem; elasticated cuffs without cords; unlined, front
-facing, light fusible strip under the zip. Options: LENGTH high hip / covers
-the seat, SLEEVE full / three-quarter.
-
-Open risks: zip tape does not shrink and linen does (pre-wash both, sew one
-sample, wash it at 30°C before selling); the hem must not land on the widest
-part of the hip; price waits for the tailor's stitching quote.
 
 Sources: https://www.marieclaire.co.uk/fashion/shopping/technical-bomber-jacket ,
 https://graziadaily.co.uk/fashion/shopping/lace-bomber-jacket/ ,
