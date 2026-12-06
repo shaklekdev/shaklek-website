@@ -889,6 +889,20 @@ git add website/public/catalog/ website/src/data/catalog.ts
 
 ## 7. How to work here — the expensive lessons
 
+### ⚠️ RELIABLE, NOT QUICK. Founder's rule, 2026-12-06.
+
+> **"I DO NOT CARE ABOUT QUICK ANSWER, I WANT ONLY RELIABLE ANSWER."**
+
+Never state something as fact that you have not verified: not "trending", not
+"live", not "done", not "the site says". Check the source and its date first,
+however long it takes. If you cannot verify it, **the first words are "I'm not
+sure"**, then how to check. A caveat added after a confident answer, or only
+when she asks "how do you know?", is the same failure as a wrong answer.
+
+Why: on 2026-12-06 a session listed songs as "trending now" from undated blog
+lists and admitted it only when she asked how it knew. She acts on what we say.
+
+
 These cost more than any technical problem in this project. Every one is from
 a real failure on 2026-08-20/21.
 
