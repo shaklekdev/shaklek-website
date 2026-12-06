@@ -159,7 +159,7 @@ async function persistOrder(
         // request claimed, and reduced to ids that genuinely exist for it.
         // This reaches a tailor's document, so nothing a client can type may
         // survive -- same rule as price, quantity and fabric.
-        fitNotes: resolveFitNotes(priced[index].category, item.fitNotes),
+        fitNotes: resolveFitNotes(priced[index].category, item.fitNotes, priced[index].slug),
         // Only labels of sliders the customer was actually OFFERED for this
         // piece. A cart line restored for editing used to come back with the
         // never-offered premium defaults ("1 pocket, Button closure"), and the

@@ -134,10 +134,10 @@ export default function CartPage() {
                     till, which reads as "it did not save" -- and this is the
                     one part of the order the customer cannot see on the
                     garment before it is made. */}
-                {resolveFitNotes(item.category, item.fitNotes).length > 0 && (
+                {resolveFitNotes(item.category, item.fitNotes, item.slug).length > 0 && (
                   <p className="mt-1 text-xs text-text-3">
                     Usually:{" "}
-                    {resolveFitNotes(item.category, item.fitNotes)
+                    {resolveFitNotes(item.category, item.fitNotes, item.slug)
                       .map((id) => fitNoteLabel(item.category, id)?.toLowerCase())
                       .filter(Boolean)
                       .join(", ")}

@@ -114,6 +114,23 @@ const BY_CATEGORY: Record<string, FitNote[]> = {
   Abaya: ABAYA_NOTES,
 };
 
+// PER-PIECE EXTRAS, offered only on pieces that really have the detail
+// (founder 2026-12-06: "has to be added only on items that actually have
+// pockets"). The Tie-Waist Shirt (utility-shirt) is the only piece with chest
+// pockets (construction.ts: two flap chest pockets), and the Batch D ad
+// promises "POCKETS 0 · 1 · 2". Two-pocket is the default, so only the
+// changes are offered. Same rules as above: ids are stored, labels shown, and
+// the server re-resolves them against the SERVER-priced slug.
+const EXTRA_BY_SLUG: Record<string, { category: string; notes: FitNote[] }> = {
+  "utility-shirt": {
+    category: "Shirt",
+    notes: [
+      { id: "pockets-one", label: "One chest pocket" },
+      { id: "pockets-none", label: "No chest pockets" },
+    ],
+  },
+};
+
 const LEGACY_BY_CATEGORY: Record<string, FitNote[]> = {
   Shirt: SHIRT_NOTES,
   Pants: PANTS_NOTES,
@@ -124,18 +141,26 @@ const LEGACY_BY_CATEGORY: Record<string, FitNote[]> = {
 /** The options offered for a category. Empty for anything unrecognised -- an
  *  uploaded design has no category until a stylist reads it, and guessing a
  *  garment's fit vocabulary is worse than not asking. */
-export function fitNotesForCategory(category: string): FitNote[] {
+export function fitNotesForCategory(category: string, slug?: string): FitNote[] {
   // Object.hasOwn, not a bare index: `BY_CATEGORY["constructor"]` returns a
   // FUNCTION, and the callers that .filter() the result then throw. Not
   // reachable from a request today, but /cart reads a localStorage category
   // straight into here. Security review, 2026-09-12.
-  return Object.hasOwn(BY_CATEGORY, category) ? BY_CATEGORY[category] : [];
+  const base = Object.hasOwn(BY_CATEGORY, category) ? BY_CATEGORY[category] : [];
+  // The extra applies only when the slug AND the category agree, so a
+  // mismatched pair (a stale client, a forged body) never unlocks it.
+  const entry = slug && Object.hasOwn(EXTRA_BY_SLUG, slug) ? EXTRA_BY_SLUG[slug] : undefined;
+  const extra = entry && entry.category === category ? entry.notes : [];
+  return base.length === 0 ? [] : [...base, ...extra];
 }
 
 export function fitNoteLabel(category: string, id: string): string | undefined {
   // Offered first, then the pre-2026-11-20 lists, so old orders still read.
   const legacy = Object.hasOwn(LEGACY_BY_CATEGORY, category) ? LEGACY_BY_CATEGORY[category] : [];
-  return [...fitNotesForCategory(category), ...legacy].find((n) => n.id === id)?.label;
+  // Per-piece extras are looked up by id alone: the tech pack and the cart
+  // only hold the category, and every extra id is unique.
+  const extras = Object.values(EXTRA_BY_SLUG).flatMap((e) => e.notes);
+  return [...fitNotesForCategory(category), ...legacy, ...extras].find((n) => n.id === id)?.label;
 }
 
 /**
@@ -145,9 +170,9 @@ export function fitNoteLabel(category: string, id: string): string | undefined {
  * rather than rejected: a stale client should not be able to block a
  * legitimate checkout over an optional field.
  */
-export function resolveFitNotes(category: unknown, value: unknown): string[] {
+export function resolveFitNotes(category: unknown, value: unknown, slug?: unknown): string[] {
   if (typeof category !== "string") return [];
-  const allowed = fitNotesForCategory(category);
+  const allowed = fitNotesForCategory(category, typeof slug === "string" ? slug : undefined);
   if (allowed.length === 0) return [];
   if (!Array.isArray(value)) return [];
   const asked = new Set(value.filter((v): v is string => typeof v === "string"));

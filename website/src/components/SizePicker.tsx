@@ -42,6 +42,7 @@ export default function SizePicker({
   sizeMode,
   size,
   category,
+  slug,
   fitNotes,
   onFitNotesChange,
   initialMeasurements,
@@ -57,6 +58,8 @@ export default function SizePicker({
   // Which ladder to show. Trousers and skirts are bought as EU numbers, tops
   // as letters -- one chart, two labellings (sizeChart.ts).
   category: string;
+  /** Catalogue slug: unlocks per-piece options (e.g. pockets on the Tie-Waist Shirt). */
+  slug?: string;
   fitNotes: string[];
   onFitNotesChange: (ids: string[]) => void;
   measurements: string;
@@ -96,7 +99,7 @@ export default function SizePicker({
   const measurementsValid = true;
   // Empty for an uploaded design, whose garment type nobody has read yet --
   // the question then renders not at all rather than guessing a vocabulary.
-  const options = fitNotesForCategory(category);
+  const options = fitNotesForCategory(category, slug);
   useEffect(() => {
     onMeasurementsValidChange?.(measurementsValid);
     // eslint-disable-next-line react-hooks/exhaustive-deps

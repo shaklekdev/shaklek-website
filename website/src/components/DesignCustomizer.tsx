@@ -249,7 +249,7 @@ export default function DesignCustomizer({ item }: { item: CatalogItem }) {
         sizeMode: line.size === "Tailored" ? "tailored" : "standard",
         size: line.size === "Tailored" ? prev.size : line.size,
         measurements: line.measurements,
-        fitNotes: resolveFitNotes(item.category, line.fitNotes),
+        fitNotes: resolveFitNotes(item.category, line.fitNotes, item.slug),
         // Only offered sliders come back: changesFromLabels also refills the
         // premium tier at its defaults, which then rode into the order.
         changes: changesFromLabels(paramKeyFor(item), line.changes, item.defaultChanges).filter((c) =>
@@ -606,6 +606,7 @@ export default function DesignCustomizer({ item }: { item: CatalogItem }) {
               sizeMode={spec.sizeMode}
               size={spec.size}
               category={spec.garmentType}
+              slug={item.slug}
               fitNotes={spec.fitNotes}
               onFitNotesChange={(fitNotes) => setSpec((s) => ({ ...s, fitNotes }))}
               measurements={spec.measurements}
