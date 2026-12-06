@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import OnlineFitting, { type OnlineFittingResult } from "@/components/OnlineFitting";
 
 // See app/dashboard/fitting-test/page.tsx. In-memory only: closing the tab
@@ -21,7 +21,30 @@ type Run = { who: string; height: number; est: Record<string, number>; tape: Rec
 export default function FittingTest() {
   const [who, setWho] = useState("");
   const [open, setOpen] = useState(false);
+  // Kept in sessionStorage (this tab, this phone only) so a reload does not
+  // lose a session: mobile Safari often reloads the page while the photo
+  // picker is open. Never sent anywhere; cleared when the tab closes or with
+  // "Start over".
+  const KEY = "shaklek-fitting-test";
   const [runs, setRuns] = useState<Run[]>([]);
+  const [loaded, setLoaded] = useState(false);
+  useEffect(() => {
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(KEY) ?? "[]");
+      if (Array.isArray(saved)) setRuns(saved);
+    } catch {
+      // ignore a corrupt entry
+    }
+    setLoaded(true);
+  }, []);
+  useEffect(() => {
+    if (!loaded) return;
+    try {
+      sessionStorage.setItem(KEY, JSON.stringify(runs));
+    } catch {
+      // storage full or blocked: the page still works, it just will not survive a reload
+    }
+  }, [runs, loaded]);
   const [copied, setCopied] = useState(false);
 
   function done(r: OnlineFittingResult) {
@@ -74,7 +97,7 @@ export default function FittingTest() {
       <h1 className="text-xl font-semibold">Fitting test</h1>
       <p className="mt-2 text-sm text-text-2">
         Run the online fitting, keep the numbers as they come (do not edit them), then type the tape
-        measurement next to each one. Nothing is saved; copy the results before closing the page.
+        measurement next to each one. Results stay on this phone until you close the tab; send them before closing.
       </p>
 
       <div className="mt-6 flex gap-2">
@@ -139,6 +162,17 @@ export default function FittingTest() {
       {runs.length > 0 && (
         <button type="button" className="mt-3 w-full text-center text-xs text-text-3 underline" onClick={() => setShowText((v) => !v)}>
           {showText ? "Hide the text" : "Show the results as text"}
+        </button>
+      )}
+      {runs.length > 0 && (
+        <button
+          type="button"
+          className="mt-6 w-full text-center text-xs text-text-3 underline"
+          onClick={() => {
+            if (window.confirm("Clear every result on this page?")) setRuns([]);
+          }}
+        >
+          Start over
         </button>
       )}
       {showText && (
