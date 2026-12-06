@@ -157,6 +157,8 @@ export const ITEM_CONSTRUCTION: Record<string, ConstructionNotes> = {
     details: [
       { text: "Zip fly, closed at the waistband with one button", view: "front" },
       { text: "Flat turned-up cuff — never gathered, elasticated or tapered" },
+      // Founder 2026-12-06: the Cuffed Trousers have front pockets too.
+      { text: "Front side pockets at the hip, both sides", view: "front" },
       { text: "Simple welt back pockets — no flaps, no buttons", view: "back" },
       { text: "Leg falls straight to the cuff" },
     ],
