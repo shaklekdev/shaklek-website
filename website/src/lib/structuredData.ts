@@ -51,7 +51,9 @@ export function productJsonLd(item: CatalogItem) {
       priceCurrency: "AED",
       // The "from" price the page shows; options can only add to it.
       price: item.price,
-      availability: "https://schema.org/MadeToOrder",
+      // NOT schema.org/MadeToOrder: Google's Rich Results Test rejects it as
+      // an invalid enum value (tested 2026-12-06). InStock = orderable now.
+      availability: "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
       seller: { "@type": "Organization", name: SITE_NAME },
       shippingDetails: {
