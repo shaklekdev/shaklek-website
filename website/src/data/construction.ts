@@ -168,10 +168,8 @@ export const ITEM_CONSTRUCTION: Record<string, ConstructionNotes> = {
     details: [
       { text: "Zip fly, closed at the waistband with one button", view: "front" },
       { text: "Two deep front pleats each side, released from the waistband, pressed at the top only", view: "front" },
-      // Founder 2026-12-06: assume front pockets like the other trousers
-      // ("I don't see them but let's assume they do"); the photos do not show
-      // them, so confirm with the tailor.
-      { text: "Front side pockets at the hip, both sides (not visible in the photos: confirm)", view: "front" },
+      // NO front pockets (founder 2026-12-06: the photos show none; front
+      // pockets under two deep pleats would look odd). Welt back pockets only.
       { text: "Belt loops on the waistband" },
       { text: "Full at the hip, gently narrower towards the ankle" },
       { text: "Simple welt back pockets — no flaps, no buttons", view: "back" },
