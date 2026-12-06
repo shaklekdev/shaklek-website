@@ -131,6 +131,24 @@ const EXTRA_BY_SLUG: Record<string, { category: string; notes: FitNote[] }> = {
   },
 };
 
+// Choices that exclude each other: a shirt cannot have one pocket AND none.
+// The picker swaps within a group; the server drops a contradictory pair
+// rather than guess which one she meant (security review 2026-12-06).
+const EXCLUSIVE_GROUPS: string[][] = [["pockets-one", "pockets-none"]];
+
+/** Toggle one note on or off, clearing any choice it excludes. */
+export function toggleFitNote(current: string[], id: string): string[] {
+  if (current.includes(id)) return current.filter((x) => x !== id);
+  const rivals = EXCLUSIVE_GROUPS.find((g) => g.includes(id)) ?? [];
+  return [...current.filter((x) => !rivals.includes(x)), id];
+}
+
+/** Per-piece extras are CONSTRUCTION changes (a pocket count), not a fit
+ *  preference: the tech pack prints them as instructions. */
+export function isConstructionNote(id: string): boolean {
+  return Object.values(EXTRA_BY_SLUG).some((e) => e.notes.some((n) => n.id === id));
+}
+
 const LEGACY_BY_CATEGORY: Record<string, FitNote[]> = {
   Shirt: SHIRT_NOTES,
   Pants: PANTS_NOTES,
@@ -176,5 +194,8 @@ export function resolveFitNotes(category: unknown, value: unknown, slug?: unknow
   if (allowed.length === 0) return [];
   if (!Array.isArray(value)) return [];
   const asked = new Set(value.filter((v): v is string => typeof v === "string"));
+  for (const group of EXCLUSIVE_GROUPS) {
+    if (group.filter((id) => asked.has(id)).length > 1) group.forEach((id) => asked.delete(id));
+  }
   return allowed.filter((n) => asked.has(n.id)).map((n) => n.id);
 }

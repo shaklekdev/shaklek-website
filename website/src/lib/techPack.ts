@@ -20,7 +20,7 @@ import { nearestSize, rowForSize, sizeLabel } from "@/data/sizeChart";
 import { constructionFor, noteForOption } from "@/data/construction";
 import { flatPath } from "@/data/flats";
 import { parseMeasurements, FIELD_LABELS } from "@/lib/measurements";
-import { fitNoteLabel } from "@/data/fitNotes";
+import { fitNoteLabel, isConstructionNote } from "@/data/fitNotes";
 import { fitFeedbackLines } from "@/data/fitFeedback";
 import { orderRef } from "@/lib/orderRef";
 
@@ -670,9 +670,30 @@ export function buildPdf(
       // house standard for -- the same thing this document already refuses to
       // do for seam allowance and stitch density. The workshop decides the
       // amount; we only say what she told us.
-      const fitLabels = (item.fitNotes ?? [])
+      // Construction choices (a pocket count) are instructions, printed in
+      // their own block below; only the habit-type preferences stay here.
+      const constructionLabels = (item.fitNotes ?? [])
+        .filter((id) => isConstructionNote(id))
         .map((id) => fitNoteLabel(category, id))
         .filter((label): label is string => Boolean(label));
+      const fitLabels = (item.fitNotes ?? [])
+        .filter((id) => !isConstructionNote(id))
+        .map((id) => fitNoteLabel(category, id))
+        .filter((label): label is string => Boolean(label));
+      if (constructionLabels.length > 0) {
+        doc.moveDown(0.45);
+        doc
+          .font("Helvetica-Bold")
+          .fontSize(10)
+          .fillColor(INK)
+          .text("CONSTRUCTION CHANGE CHOSEN BY THE CUSTOMER", left, doc.y, { width });
+        doc.moveDown(0.15);
+        para("An instruction, not a preference: make the garment this way. It overrides the construction list below.", MUTED, 9);
+        doc.moveDown(0.25);
+        for (const label of constructionLabels) {
+          doc.font("Helvetica-Bold").fontSize(11).fillColor(INK).text(`•  ${label}`, left, doc.y, { width });
+        }
+      }
       if (fitLabels.length > 0) {
         // EVERY draw here passes `left` explicitly. The block above this one
         // writes its values at left + 118, and pdfkit keeps doc.x there -- so

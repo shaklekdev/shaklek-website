@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { SIZE_CHART, sizeLabel, sizesForCategory } from "@/data/sizeChart";
-import { fitNotesForCategory } from "@/data/fitNotes";
+import { fitNotesForCategory, toggleFitNote } from "@/data/fitNotes";
 import type { SizeMode } from "@/data/designSpec";
 // Shared with the tailor's tech pack, which parses these on the server --
 // see src/lib/measurements.ts for why there is only one copy.
@@ -485,11 +485,7 @@ export default function SizePicker({
                     type="button"
                     aria-pressed={on}
                     onClick={() =>
-                      onFitNotesChange(
-                        on
-                          ? fitNotes.filter((id) => id !== n.id)
-                          : [...fitNotes, n.id],
-                      )
+                      onFitNotesChange(toggleFitNote(fitNotes, n.id))
                     }
                     className={`min-h-9 rounded-full border px-3 py-1.5 text-xs transition-colors ${
                       on
