@@ -144,6 +144,9 @@ export const ITEM_CONSTRUCTION: Record<string, ConstructionNotes> = {
       { text: "Zip fly, closed at the waistband with one button", view: "front" },
       { text: "High waistband sitting at the natural waist, with belt loops" },
       { text: "One front pleat each side, released below the waistband", view: "front" },
+      // Founder 2026-12-06: "the relaxed trousers have front pockets" (visible
+      // at the hip in the catalogue photo); this entry used to omit them.
+      { text: "Front side pockets at the hip, both sides", view: "front" },
       { text: "Simple welt back pockets — no flaps, no buttons", view: "back" },
       { text: "No taper anywhere in the leg" },
       { text: "Plain hem, no cuff" },
