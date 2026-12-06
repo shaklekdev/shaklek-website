@@ -10,6 +10,7 @@ import { SITE_URL } from "@/lib/seo";
  * derived from catalog.ts -- plus what Google requires for apparel and Meta
  * does not: identifier_exists=no (we have no GTIN/MPN), gender, age_group, a
  * precise google_product_category, and UAE shipping at AED 0.
+ * Handling time lives in Merchant Center's delivery settings, not here.
  *
  * No g:size: every piece is made to the customer's measurements or any size
  * XS-XXL at one price, so there is no per-size variant to list.
@@ -74,8 +75,9 @@ export async function GET() {
           `      <g:product_type>${esc(`Womenswear > ${item.category}`)}</g:product_type>`,
           // Delivery is included in every price (app/shipping/page.tsx).
           `      <g:shipping><g:country>AE</g:country><g:price>0.00 AED</g:price></g:shipping>`,
-          // "Ready in 10 working days" (app/shipping/page.tsx).
-          `      <g:max_handling_time>10</g:max_handling_time>`,
+          // No max_handling_time here ON PURPOSE: the founder set handling
+          // 10-14 days, Mon-Sat, cut-off 2 PM in Merchant Center itself
+          // (2026-12-06). An item-level value would override her setting.
           "    </item>",
         ]
           .filter(Boolean)
