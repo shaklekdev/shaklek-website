@@ -6,6 +6,7 @@ import { setPriceFor, setSide } from "@/data/sets";
 import CatalogCard from "@/components/CatalogCard";
 import type { Metadata } from "next";
 import { DEFAULT_OG_IMAGE, NOINDEX, pageMetadata } from "@/lib/seo";
+import { jsonLdHtml, productJsonLd } from "@/lib/structuredData";
 
 export function generateStaticParams() {
   return catalog.map((item) => ({ slug: item.slug }));
@@ -59,6 +60,10 @@ export default async function DesignPage({
   return (
     <div className="flex flex-1 flex-col bg-bg">
       <Header />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(productJsonLd(item)) }}
+      />
       {/* max-w-xl kept the whole customizer in a 576px column on a 1440px
           screen, leaving ~60% of the viewport empty. Widened from lg up so the
           two-column customizer has room; the narrower cap still applies on

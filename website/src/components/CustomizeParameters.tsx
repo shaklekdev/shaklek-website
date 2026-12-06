@@ -283,7 +283,9 @@ export default function CustomizeParameters({
         {activeImage && (
           <Image
             src={activeImage}
-            alt={view === "back" ? "Back view" : "Front view"}
+            // Named for Google Images and screen readers (SEO audit 2026-12-06):
+            // "Front view" alone told neither what the garment was.
+            alt={`${itemName} in ${spec.color} linen, ${view === "back" ? "back" : "front"} view`}
             fill
             sizes={PREVIEW_SIZES}
             className="object-contain"

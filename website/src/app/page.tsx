@@ -8,6 +8,7 @@ import ProductRail from "@/components/home/ProductRail";
 import SetPrivilege from "@/components/home/SetPrivilege";
 import BackToTop from "@/components/BackToTop";
 import HomeFaq from "@/components/home/HomeFaq";
+import { jsonLdHtml, organizationJsonLd } from "@/lib/structuredData";
 import {
   pageMetadata,
   SITE_DESCRIPTION,
@@ -55,6 +56,10 @@ export default function Home() {
   return (
     <div className="flex flex-1 flex-col bg-bg">
       <Header />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(organizationJsonLd()) }}
+      />
       {/* Full-bleed photo hero since 2026-11-21 (founder, Zavi structure). */}
       <HomeHero />
       {/* The set privilege, founder 2026-12-02. Nothing while the offer is off. */}
