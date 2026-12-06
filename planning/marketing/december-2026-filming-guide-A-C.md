@@ -16,12 +16,12 @@ Tout le reste (configurateur, chiffres, bouteille d'eau, textes) est ajouté au 
 **A1. Pantalon du commerce, face caméra, cadré taille-tête.** Pouce dans l'écart à la taille, puis tu dis :
 > Stop buying pants and paying a tailor to fix them. I used to do that too.
 > They fit my hips, but not my waist. I paid the tailor again and waited again.
-> Why pay twice?
+> But why pay twice?
 > I never found trousers that were my fit, my style, and a fair price.
 
 **A2. Change de pantalon (Cuffed Shaklek), MÊME cadrage.** Tu commences par « So I made them » en refaisant le geste du pouce (plus rien à tirer), puis tu enchaînes :
 > So I made them.
-> That's why Shaklek trousers are cut to your measurements. Choose your fit, length and colour. And you don't have to move: we take your measurements online or at your house.
+> Shaklek trousers are cut to your measurements. You choose your fit, length and colour. And you don't have to move: we take your measurements online or at your house.
 > Ready in about 10 working days.
 > Made for you. Only you.
 > Comment your height and usual trouser size. We'll help you choose.
@@ -43,14 +43,14 @@ Tout le reste (configurateur, chiffres, bouteille d'eau, textes) est ajouté au 
 > The smell stayed on my clothes, sometimes even after washing.
 > I had acne on my back and chest.
 > All this made me look more closely at what touched my skin day and night.
-> I checked the labels. Most of us never do. Most of my clothes were polyester, even the expensive ones.
-> Polyester is plastic, the same plastic as a water bottle. It traps sweat, while linen absorbs over 20 times more moisture.
-> But I couldn't find linen for women like me,
+> So I started checking the labels. Most of us never do. I discovered that most of my clothes were polyester, even the expensive ones.
+> Polyester is plastic, the same plastic as a water bottle. It traps sweat, the smell... my skin was suffering. While linen is 100% natural, made from a plant, and absorbs over 20 times more moisture than polyester.
+> But I couldn't find linen designs I really liked,
 
 **C3. Change de haut (Peplum en lin), MÊME cadrage.** Tu enchaînes :
 > so I created Shaklek.
-> So you don't have to choose between clean fabrics and something you like.
-> We make clothes only from 100% linen. It's natural, breathable, and customisable to your taste.
+> So you don't have to choose between clean fabrics and something you like, because only you decide how it's made.
+> We make customisable clothes from 100% linen. It's natural, breathable, and made only for you.
 > After a long, hot day in Dubai, your favourite linen top still feels fresh. No plastic feeling. No smell. *(dis-le en souriant, détendue)*
 > Made for you. Only you.
 > Comment LINEN to see the blouse.

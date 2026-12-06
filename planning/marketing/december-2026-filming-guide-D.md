@@ -5,8 +5,8 @@
 
 **D1. Chemise oversize, face caméra, cadrée tête-genoux.** Tu tires sur l'ourlet pour montrer la longueur, tu montres une manche trop large.
 > You love the shirt, but wish it was longer. You love the trousers, but wish they were wider.
-> Well, I usually buy a bigger size to make it oversized. But a bigger size also means bigger sleeves and a shape that doesn't really fit, when all I want is extra length.
-> I created Shaklek so you don't have to wear a shirt you don't like, or a bigger size, just to cover a bit more.
+> Well, I usually buy a bigger size shirt to make it cover more. But a bigger size also means bigger sleeves and a shape that doesn't really fit, when all I want is extra length.
+> I created Shaklek so you don't have to wear a bigger size, just to cover a bit more.
 
 **D2. Enregistrement d'écran du configurateur (Tie-Waist Shirt)** : clique Short → Long, puis Normal → Longer, puis une couleur. Tu le dis en voix off ou face caméra :
 > You can choose short or long sleeves, and normal or longer length.
