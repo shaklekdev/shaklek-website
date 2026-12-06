@@ -45,8 +45,8 @@ I pull at the gap at my waist with my thumb, then say:
 > My clothes felt like a plastic bag. Because they were.
 
 **C2. Synthetic top, facing camera, holding its label.**
-> The smell stayed on my clothes, sometimes even after washing.
 > I had acne on my back and chest.
+> The smell stayed on my clothes, sometimes even after washing.
 > All this made me look more closely at what touched my skin day and night.
 > I checked the labels. Most of us never do. Most of my clothes were polyester, even the expensive ones.
 > Polyester is plastic, the same plastic as a water bottle. It traps sweat, while linen absorbs over 20 times more moisture.

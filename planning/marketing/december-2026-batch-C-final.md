@@ -54,8 +54,8 @@
 
 ## Spoken lines (FINAL, founder-approved)
 1. My clothes felt like a plastic bag. Because they were.
-2. The smell stayed on my clothes, sometimes even after washing.
-3. I had acne on my back and chest.
+2. I had acne on my back and chest.
+3. The smell stayed on my clothes, sometimes even after washing.
 4. All this made me look more closely at what touched my skin day and night.
 5. I checked the labels. Most of us never do. Most of my clothes were polyester, even the expensive ones.
 6. Polyester is plastic, the same plastic as a water bottle. It traps sweat, while linen absorbs over 20 times more moisture.
@@ -72,8 +72,8 @@
 | seconds | what we see | what she says | on-screen text |
 |---|---|---|---|
 | 0–4 | Dubai daylight. She wears a clear plastic bag over her clothes, then looks down at it. | My clothes felt like a plastic bag. Because they were. | CLOTHES THAT FEEL LIKE PLASTIC? |
-| 4–9 | Close shot of the fabric; she touches it, then turns toward camera. | The smell stayed on my clothes, sometimes even after washing. | |
-| 9–12 | She gestures to her back and chest. | I had acne on my back and chest. | |
+| 4–7 | She gestures to her back and chest. | I had acne on my back and chest. | |
+| 7–12 | Close shot of the fabric; she touches it, then turns toward camera. | The smell stayed on my clothes, sometimes even after washing. | |
 | 12–16 | She studies the fabric at her sleeve. | All this made me look more closely at what touched my skin day and night. | |
 | 16–21 | She checks a garment label; close-up fills the frame. | I checked the labels. Most of us never do. | 100% POLYESTER |
 | 21–26 | She holds up a second garment and turns it to show its label. | Most of my clothes were polyester, even the expensive ones. | |
@@ -776,3 +776,5 @@ C is filmed in the BURGUNDY linen set (wide-leg trousers + new "Draped Top", nam
 
 ## Update 2026-12-03: B-roll from the 'what your abaya is made of' post (founder ok)
 In the edit, use plastic-shredding footage (Pexels 3196563) over line 6 ('Polyester is plastic...') and flax/weaving clips around 'We make clothes only from 100% linen'. See december-2026-ad-plastic-reel.md.
+
+## Update 2026-12-06 (founder): acne line BEFORE the smell line ("acne is more powerful"). Applied in v15, the review copy, the A+C filming guide and the videographer brief.
