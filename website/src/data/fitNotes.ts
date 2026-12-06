@@ -66,6 +66,7 @@ const SHIRT_NOTES: FitNote[] = [
   { id: "too-loose", label: "A closer fit overall" },
   { id: "body-long", label: "Shorter in the body" },
   { id: "body-short", label: "Longer in the body" },
+  { id: "tight-hip", label: "More room at the hip" },
 ];
 
 const PANTS_NOTES: FitNote[] = [
@@ -73,7 +74,9 @@ const PANTS_NOTES: FitNote[] = [
   { id: "legs-short", label: "Longer in the leg" },
   { id: "waist-loose", label: "A closer waist" },
   { id: "waist-tight", label: "More room at the waist" },
-  { id: "tight-hip", label: "More room at the hip" },
+  // Label widened 2026-12-06 (fit research: hip AND thigh is where pear
+  // shapes run out of room); id unchanged so old orders still resolve.
+  { id: "tight-hip", label: "More room at the hip and thigh" },
 ];
 
 const SKIRT_NOTES: FitNote[] = [
@@ -90,6 +93,7 @@ const DRESS_NOTES: FitNote[] = [
   { id: "tight-chest", label: "More room in the chest" },
   { id: "waist-tight", label: "More room at the waist" },
   { id: "too-loose", label: "A closer fit overall" },
+  { id: "tight-hip", label: "More room at the hip" },
 ];
 
 // THREE PER PIECE (founder 2026-11-20: "on fait 3 par pièce ?"). The three
@@ -100,14 +104,21 @@ const DRESS_NOTES: FitNote[] = [
 // print their labels on the tech pack and in the cart.
 const pick = (list: FitNote[], ids: string[]) => ids.map((id) => list.find((n) => n.id === id)!);
 
-const ABAYA_NOTES: FitNote[] = [
+const ABAYA_ALL: FitNote[] = [
   { id: "abaya-longer", label: "A little longer" },
+  { id: "abaya-shorter", label: "A little shorter" },
   { id: "sleeves-short", label: "Sleeves a little longer" },
   { id: "abaya-room", label: "A little more room" },
 ];
+// 2026-12-06, fit research (planning/marketing/fit-struggles-research-2026-12.md):
+// abaya complaints are length both ways and sleeves; "more room" adds little
+// on a cut that is already loose. Kept in ABAYA_ALL so old orders still print.
+const ABAYA_NOTES: FitNote[] = pick(ABAYA_ALL, ["abaya-longer", "abaya-shorter", "sleeves-short"]);
 
 const BY_CATEGORY: Record<string, FitNote[]> = {
-  Shirt: pick(SHIRT_NOTES, ["sleeves-short", "sleeves-long", "tight-chest"]),
+  // 2026-12-06 fit research: "Sleeves a little shorter" -> "More room at the
+  // hip" (the longer length lands on the hip of a pear shape).
+  Shirt: pick(SHIRT_NOTES, ["sleeves-short", "tight-chest", "tight-hip"]),
   Pants: pick(PANTS_NOTES, ["legs-long", "legs-short", "tight-hip"]),
   Skirt: pick(SKIRT_NOTES, ["skirt-long", "skirt-short", "tight-hip"]),
   Dress: pick(DRESS_NOTES, ["dress-long", "dress-short", "tight-chest"]),
@@ -160,7 +171,15 @@ export function isConstructionNote(id: string): boolean {
   return Object.values(EXTRA_BY_SLUG).some((e) => e.notes.some((n) => n.id === id));
 }
 
+// Per-piece replacement of the category's three, when one piece needs a
+// different third bubble. Slip Dress (2026-12-06 fit research): fitted at the
+// hip in non-stretch linen, so hip room beats chest room.
+const BASE_BY_SLUG: Record<string, { category: string; notes: FitNote[] }> = {
+  "slip-dress": { category: "Dress", notes: pick(DRESS_NOTES, ["dress-long", "dress-short", "tight-hip"]) },
+};
+
 const LEGACY_BY_CATEGORY: Record<string, FitNote[]> = {
+  Abaya: ABAYA_ALL,
   Shirt: SHIRT_NOTES,
   Pants: PANTS_NOTES,
   Skirt: SKIRT_NOTES,
@@ -175,7 +194,13 @@ export function fitNotesForCategory(category: string, slug?: string): FitNote[] 
   // FUNCTION, and the callers that .filter() the result then throw. Not
   // reachable from a request today, but /cart reads a localStorage category
   // straight into here. Security review, 2026-09-12.
-  const base = Object.hasOwn(BY_CATEGORY, category) ? BY_CATEGORY[category] : [];
+  const override = slug && Object.hasOwn(BASE_BY_SLUG, slug) ? BASE_BY_SLUG[slug] : undefined;
+  const base =
+    override && override.category === category
+      ? override.notes
+      : Object.hasOwn(BY_CATEGORY, category)
+        ? BY_CATEGORY[category]
+        : [];
   // The extra applies only when the slug AND the category agree, so a
   // mismatched pair (a stale client, a forged body) never unlocks it.
   const entry = slug && Object.hasOwn(EXTRA_BY_SLUG, slug) ? EXTRA_BY_SLUG[slug] : undefined;
