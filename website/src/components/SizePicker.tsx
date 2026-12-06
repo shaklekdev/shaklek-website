@@ -237,7 +237,7 @@ export default function SizePicker({
           <>
             {/* Founder's own line, 2026-12-06 (the virtual fitting is our
                 online tool on her phone, never a video call). */}
-            Enjoy online fitting from your phone, or free home fitting in Dubai.
+            After payment, enjoy online fitting from your phone, or free home fitting in Dubai.
           </>
         ) : (
           <>
