@@ -71,7 +71,7 @@ export async function GET() {
           `      <g:price>${item.price}.00 AED</g:price>`,
           `      <g:color>${esc(c.name)}</g:color>`,
           `      <g:material>100% linen</g:material>`,
-          `      <g:product_type>${esc(`Womenswear &gt; ${item.category}`)}</g:product_type>`,
+          `      <g:product_type>${esc(`Womenswear > ${item.category}`)}</g:product_type>`,
           `      <g:google_product_category>Apparel &amp; Accessories &gt; Clothing</g:google_product_category>`,
           "    </item>",
         ]
