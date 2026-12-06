@@ -726,6 +726,23 @@ ol.flow code{font-family:var(--font-mono);font-size:.85em;background:var(--gold-
       points at it (job 419). Verified on the live bundle: 0 chunks with the old id,
       1 with the new. The old pixel 1901863017445226 (old ad account) is retired.</strong>
     </p>
+    <p>
+      <strong>GOOGLE, added 2026-12-06.</strong>
+      (1) <code>/feed/google.xml</code>: Merchant Center account 5925490197 fetches it
+      daily (was <code>/feed/meta.xml</code> until 6 Dec); free listings, UAE only.
+      (2) schema.org JSON-LD (Product on every <code>/design/*</code>, Organization on
+      <code>/</code>) and <code>/llms.txt</code>, all derived from catalog data.
+      (3) Google Ads purchase tag (<code>components/GoogleAdsTag.tsx</code>,
+      <code>lib/googleAds.ts</code>): <strong>OFF</strong> until
+      <code>NEXT_PUBLIC_GOOGLE_ADS_ID</code> and
+      <code>NEXT_PUBLIC_GOOGLE_ADS_PURCHASE_LABEL</code> are set (NEXT_PUBLIC, build-time,
+      redeploy needed; neither is set). Consent-gated like the pixel;
+      enhanced conversions pinned off in code. CSP now allows Google's documented Ads
+      hosts (googletagmanager, googleadservices, googleads.g.doubleclick.net,
+      pagead2.googlesyndication.com, www.google.com, www.google.ae, ad.doubleclick.net).
+      (4) Google Business Profile created (service area UAE + Dubai), not yet verified.
+      No Google Ads account exists yet.
+    </p>
   </div>
 
   <h3 class="flow-h3">P0 — DONE 2026-08-26 <span class="flow-tag">738 KB to 310 KB</span></h3>
