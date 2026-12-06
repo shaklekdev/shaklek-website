@@ -178,6 +178,8 @@ export const ITEM_CONSTRUCTION: Record<string, ConstructionNotes> = {
     silhouette: "Wide-leg cargo pant with patch pockets on the outside of each leg",
     details: [
       { text: "Zip fly, closed at the waistband with one button", view: "front" },
+      // Founder 2026-12-06: the Cargo Trousers have front pockets too.
+      { text: "Front side pockets at the hip, both sides", view: "front" },
       { text: "Cargo pockets on the outer thigh, both legs: bellows patch pocket with a flap and one button" },
       { text: "BELT LOOPS: CONFIRM WITH THE CUSTOMER before cutting (the back photos show them; default is none, the drawstring replaces them)" },
       { text: "Cord drawstring through the front waistband, tied in a bow at centre front over the zip", view: "front" },
