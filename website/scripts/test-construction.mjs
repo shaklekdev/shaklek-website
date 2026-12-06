@@ -5,7 +5,7 @@
 //
 // Run: npx tsx scripts/test-construction.mjs
 import { catalog } from "../src/data/catalog.ts";
-import { SHIRT_PARAMS, PANTS_PARAMS } from "../src/data/parameterSliders.ts";
+import { SHIRT_PARAMS, PANTS_PARAMS, OVERSHIRT_PARAMS } from "../src/data/parameterSliders.ts";
 import { ITEM_CONSTRUCTION, OPTION_CONSTRUCTION } from "../src/data/construction.ts";
 
 let fail = 0;
@@ -20,6 +20,9 @@ for (const item of catalog) {
 const expected = new Set();
 for (const [category, params] of [
   ["Shirt", SHIRT_PARAMS],
+  // The Zip Overshirt's own sliders: category Shirt (the tech pack keys option
+  // notes by the item's category), param set "Overshirt".
+  ["Shirt", OVERSHIRT_PARAMS],
   ["Pants", PANTS_PARAMS],
 ]) {
   for (const p of params) {

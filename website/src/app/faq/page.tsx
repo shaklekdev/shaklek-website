@@ -2,7 +2,7 @@ import LegalPage from "@/components/LegalPage";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
-import { BASE_PRICE_BY_CATEGORY } from "@/data/catalog";
+import { BASE_PRICE_BY_CATEGORY, catalog } from "@/data/catalog";
 
 export const metadata: Metadata = pageMetadata({
   title: "Questions",
@@ -123,7 +123,8 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
     a: (
       <>
         One fixed price per category, whatever your size: shirts AED{" "}
-        {BASE_PRICE_BY_CATEGORY.Shirt}, trousers AED{" "}
+        {BASE_PRICE_BY_CATEGORY.Shirt}, the Zip Overshirt AED{" "}
+        {catalog.find((c) => c.slug === "zip-overshirt")?.price}, trousers AED{" "}
         {BASE_PRICE_BY_CATEGORY.Pants}, dresses AED{" "}
         {BASE_PRICE_BY_CATEGORY.Dress}, abayas AED{" "}
         {BASE_PRICE_BY_CATEGORY.Abaya} with matching shayla. Every option

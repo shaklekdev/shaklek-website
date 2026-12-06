@@ -1,5 +1,5 @@
 import { catalog } from "@/data/catalog";
-import { comboKeyFromLabels } from "@/data/parameterSliders";
+import { comboKeyFromLabels, paramKeyFor } from "@/data/parameterSliders";
 import type { CartItem } from "@/lib/CartContext";
 
 const bySlug = new Map(catalog.map((item) => [item.slug, item]));
@@ -22,7 +22,8 @@ export function cartThumbnail(item: Pick<CartItem, "slug" | "color" | "changes" 
   const catalogItem = bySlug.get(item.slug);
   if (!catalogItem) return undefined;
 
-  const comboKey = comboKeyFromLabels(catalogItem.category, item.changes);
+  // paramKeyFor, not category: pieces with their own sliders (2026-12-06).
+  const comboKey = comboKeyFromLabels(paramKeyFor(catalogItem), item.changes);
   const combo = comboKey ? catalogItem.comboImages?.[item.color]?.[comboKey] : undefined;
   return combo?.front ?? catalogItem.colorImages?.[item.color]?.front ?? catalogItem.image;
 }

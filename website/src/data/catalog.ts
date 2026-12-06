@@ -456,6 +456,53 @@ export const catalog: CatalogItem[] = [
     },
     defaultChanges: { sleeve_length: "short", garment_length: "longer" },
   },
+  // ZIP OVERSHIRT, founder 2026-12-06 (spec: planning/styling/design-knowledge.md
+  // §14; images: catalog-archive/2026-12-06-zip-overshirt/). Category "Shirt"
+  // for fit notes, fabric and the tech pack; its own sliders via paramSet
+  // "Overshirt" (three-quarter/long sleeve x hip/long body). AED 699: above the
+  // shirts on purpose (an overshirt is outerwear), same tailoring cost as a
+  // shirt plus the zip. NOT in the set offer (sets.ts lists tops by slug).
+  {
+    slug: "zip-overshirt",
+    name: "Zip Overshirt",
+    category: "Shirt",
+    paramSet: "Overshirt",
+    price: 699,
+    descriptor: "Metal zip, gathered cuffs and hem",
+    gradient: ["#ede6d9", "#ddd4c4"],
+    image: "/catalog/zip-overshirt/zip-overshirt-ivory-front.jpg",
+    backImage: "/catalog/zip-overshirt/zip-overshirt-ivory-back.jpg",
+    colorImages: {
+      Ivory: { front: "/catalog/zip-overshirt/zip-overshirt-ivory-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-ivory-back.jpg" },
+      White: { front: "/catalog/zip-overshirt/zip-overshirt-white-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-white-back.jpg" },
+      Navy: { front: "/catalog/zip-overshirt/zip-overshirt-navy-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-navy-back.jpg" },
+      Burgundy: { front: "/catalog/zip-overshirt/zip-overshirt-burgundy-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-burgundy-back.jpg" },
+    },
+    // "long:long" is the base photo (colorImages), never generated twice.
+    comboImages: {
+      Ivory: {
+        "three-quarter:long": { front: "/catalog/zip-overshirt/zip-overshirt-ivory-combo-three-quarter-long-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-ivory-combo-three-quarter-long-back.jpg" },
+        "long:hip": { front: "/catalog/zip-overshirt/zip-overshirt-ivory-combo-long-hip-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-ivory-combo-long-hip-back.jpg" },
+        "three-quarter:hip": { front: "/catalog/zip-overshirt/zip-overshirt-ivory-combo-three-quarter-hip-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-ivory-combo-three-quarter-hip-back.jpg" },
+      },
+      White: {
+        "three-quarter:long": { front: "/catalog/zip-overshirt/zip-overshirt-white-combo-three-quarter-long-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-white-combo-three-quarter-long-back.jpg" },
+        "long:hip": { front: "/catalog/zip-overshirt/zip-overshirt-white-combo-long-hip-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-white-combo-long-hip-back.jpg" },
+        "three-quarter:hip": { front: "/catalog/zip-overshirt/zip-overshirt-white-combo-three-quarter-hip-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-white-combo-three-quarter-hip-back.jpg" },
+      },
+      Navy: {
+        "three-quarter:long": { front: "/catalog/zip-overshirt/zip-overshirt-navy-combo-three-quarter-long-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-navy-combo-three-quarter-long-back.jpg" },
+        "long:hip": { front: "/catalog/zip-overshirt/zip-overshirt-navy-combo-long-hip-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-navy-combo-long-hip-back.jpg" },
+        "three-quarter:hip": { front: "/catalog/zip-overshirt/zip-overshirt-navy-combo-three-quarter-hip-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-navy-combo-three-quarter-hip-back.jpg" },
+      },
+      Burgundy: {
+        "three-quarter:long": { front: "/catalog/zip-overshirt/zip-overshirt-burgundy-combo-three-quarter-long-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-burgundy-combo-three-quarter-long-back.jpg" },
+        "long:hip": { front: "/catalog/zip-overshirt/zip-overshirt-burgundy-combo-long-hip-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-burgundy-combo-long-hip-back.jpg" },
+        "three-quarter:hip": { front: "/catalog/zip-overshirt/zip-overshirt-burgundy-combo-three-quarter-hip-front.jpg", back: "/catalog/zip-overshirt/zip-overshirt-burgundy-combo-three-quarter-hip-back.jpg" },
+      },
+    },
+    defaultChanges: { sleeve_length: "long", garment_length: "long" },
+  },
   // ⚠️ THE ABAYA, ADDED 2026-09-19. FIRST ITEM THAT IS NOT A SHIRT OR A PAIR OF
   // TROUSERS, and the first that ships with ONE colourway.
   //

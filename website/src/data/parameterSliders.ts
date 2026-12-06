@@ -325,6 +325,37 @@ export const ABAYA_JACKET_PARAMS: SliderParam[] = [
   },
 ];
 
+// ZIP OVERSHIRT (founder 2026-12-06). Category stays "Shirt" (fit notes,
+// fabric, tech pack), but its two photographed options are its own: sleeve
+// THREE-QUARTER or LONG, body to the HIP or LONG (below the hip). The founder
+// rejected a short sleeve ("half does not make sense"). SLEEVE IS DECLARED
+// FIRST, so the photo key reads `sleeve:length` like every shirt; the default
+// photo (colorImages) is long:long.
+export const OVERSHIRT_PARAMS: SliderParam[] = [
+  {
+    name: "Sleeves",
+    type: "sleeve_length",
+    tier: "render",
+    options: [
+      { value: "three-quarter", text: "Three-quarter" },
+      { value: "long", text: "Long" },
+    ],
+    defaultIndex: 1,
+    labelFor: (text) => `${text} sleeves`,
+  },
+  {
+    name: "Length",
+    type: "garment_length",
+    tier: "render",
+    options: [
+      { value: "hip", text: "Hip" },
+      { value: "long", text: "Long" },
+    ],
+    defaultIndex: 1,
+    labelFor: (text) => `${text} length`,
+  },
+];
+
 // ⚠️ THE ARGUMENT IS A PARAM-SET KEY, NOT ALWAYS A CATEGORY. It is normally
 // the item's category, but an item may override it with `paramSet` so that two
 // products in the SAME category can offer different sliders.
@@ -348,6 +379,7 @@ export function paramsForCategory(key: string): SliderParam[] | null {
   if (key === "Dress") return DRESS_PARAMS;
   if (key === "Abaya") return ABAYA_PARAMS;
   if (key === "AbayaJacket") return ABAYA_JACKET_PARAMS;
+  if (key === "Overshirt") return OVERSHIRT_PARAMS;
   return null;
 }
 

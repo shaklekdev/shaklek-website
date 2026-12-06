@@ -59,7 +59,9 @@ function catalogItemFor(item: SpecItem) {
 function imagesFor(item: SpecItem): { front?: string; back?: string; comboKey: string | null } {
   const catalogItem = catalogItemFor(item);
   if (!catalogItem) return { comboKey: null };
-  const comboKey = comboKeyFromLabels(catalogItem.category, item.changes);
+  // paramKeyFor: a piece with its own sliders (Zip Overshirt, Buttoned Abaya)
+  // builds its photo key from ITS list, not the category's (2026-12-06).
+  const comboKey = comboKeyFromLabels(paramKeyFor(catalogItem), item.changes);
   const byCombo =
     item.color && comboKey ? catalogItem.comboImages?.[item.color]?.[comboKey] : undefined;
   const byColor = item.color ? catalogItem.colorImages?.[item.color] : undefined;
@@ -739,7 +741,11 @@ export function buildPdf(
 
       // -- cut and construction ------------------------------------------
       const typed = catalogItem
-        ? changesFromLabels(category, item.changes, catalogItem.defaultChanges)
+        ? // paramKeyFor, not category: a piece with its own sliders (the Zip
+          // Overshirt's three-quarter/hip, the Buttoned Abaya's closures) must
+          // be read with ITS list, or her choice is lost and the default cut
+          // prints instead (found 2026-12-06 adding the overshirt).
+          changesFromLabels(paramKeyFor(catalogItem), item.changes, catalogItem.defaultChanges)
         : [];
       // paramKeyFor when we have the catalogue item: which sliders are
       // "render" tier decides which of her choices print as CUT notes, and two

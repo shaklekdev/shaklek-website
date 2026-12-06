@@ -126,6 +126,20 @@ export const ITEM_CONSTRUCTION: Record<string, ConstructionNotes> = {
       { text: "Plain single back panel, no opening", view: "back" },
     ],
   },
+  // Founder 2026-12-06 (planning/styling/design-knowledge.md §14).
+  "zip-overshirt": {
+    silhouette: "Relaxed linen overshirt, dropped shoulder, bloused body gathered at the hem, worn open",
+    details: [
+      { text: "Pointed shirt collar on a 3cm stand, soft (as the Oversized Shirt)", view: "front" },
+      { text: "ONE separating fine metal zip (about 5mm teeth), hem to top of the collar stand: champagne on Ivory, gold on Burgundy, silver on Navy and White. No buttons", view: "front" },
+      { text: "Light 3cm fusible strip under each zip tape; pre-wash the linen AND the zip tape (wash test at 30C before the first sale)", view: "front" },
+      { text: "NO pockets by default (in-seam side pockets only if the customer asks)", view: "front" },
+      { text: "Dropped shoulder about 5cm; full sleeve gathered by a 1cm elastic cuff", view: "front" },
+      { text: "Roomy body gathered by a 2.5cm elastic at the very bottom edge; no drawstring, nothing hanging", view: "front" },
+      { text: "Plain back in one piece with a straight shoulder yoke; NO zip or opening at the back", view: "back" },
+      { text: "Unlined, front facings, flat-felled or neat finished seams", view: "front" },
+    ],
+  },
   "utility-shirt": {
     silhouette: "Utility shirt with flap chest pockets and a drawstring waist",
     details: [
@@ -207,6 +221,10 @@ export const OPTION_CONSTRUCTION: Record<string, string> = {
   "Shirt:sleeve_length:long": "Long sleeve, finishing at the wrist bone. Sleeve end as in this piece's construction (cuff or plain turned hem).",
   "Shirt:garment_length:normal": "Standard body length, hem sitting at the high hip.",
   "Shirt:garment_length:longer": "Extended body length, hem sitting at the low hip.",
+  // Zip Overshirt (paramSet "Overshirt", category Shirt), founder 2026-12-06.
+  "Shirt:sleeve_length:three-quarter": "Three-quarter sleeve, full and puffed, gathered by a 1cm elastic cuff 5cm below the elbow.",
+  "Shirt:garment_length:hip": "Short body: the elasticated hem sits at hip level (top of the hip bone).",
+  "Shirt:garment_length:long": "Long body: the elasticated hem sits about 8cm BELOW the widest point of the hips, never on it.",
   // Shirt — premium tier (committed at its default, not customer-editable)
   "Shirt:pocket:0": "No pockets. Omit entirely — do not topstitch a pocket outline.",
   "Shirt:pocket:1": "One patch chest pocket, left side as worn.",

@@ -142,6 +142,9 @@ const TROUSER_POCKETS: FitNote[] = [
 
 const EXTRA_BY_SLUG: Record<string, { category: string; notes: FitNote[] }> = {
   "wide-leg-trousers": { category: "Pants", notes: TROUSER_POCKETS },
+  // Zip Overshirt: no pockets by default; in-seam side pockets on request
+  // (founder 2026-12-06), invisible, no volume at the hip.
+  "zip-overshirt": { category: "Shirt", notes: [{ id: "pockets-side-add", label: "Side pockets" }] },
   "banded-trousers": { category: "Pants", notes: TROUSER_POCKETS },
   // Pleated: back pockets only (no front pockets, founder 2026-12-06).
   "pleated-trousers": { category: "Pants", notes: TROUSER_POCKETS.filter((n) => n.id === "pockets-back-none") },
