@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { SIZE_CHART, sizeLabel, sizesForCategory } from "@/data/sizeChart";
-import { fitNotesForCategory, isConstructionNote, toggleFitNote } from "@/data/fitNotes";
+import { fitNotesForCategory, toggleFitNote } from "@/data/fitNotes";
 import type { SizeMode } from "@/data/designSpec";
 // Shared with the tailor's tech pack, which parses these on the server --
 // see src/lib/measurements.ts for why there is only one copy.
@@ -475,21 +475,12 @@ export default function SizePicker({
             {/* Founder 2026-11-20: chips in EVERY size mode now (was Standard only,
                 her 2026-09-14 rule). A friend found them very useful, and in
                 Tailored they tell us her preference before the fitting. */}
-            {/* Founder 2026-12-06: three adjustments per piece, and the
-                pocket choices on their own small line below so the three
-                stay three. */}
-            {[
-              { title: null as string | null, list: options.filter((n) => !isConstructionNote(n.id)) },
-              { title: "Pockets", list: options.filter((n) => isConstructionNote(n.id)) },
-            ]
-              .filter((g) => g.list.length > 0)
-              .map((g) => (
-            <div key={g.title ?? "fit"} className="mt-2">
-            {g.title && (
-              <p className="mb-1 text-[11px] font-medium uppercase tracking-[0.14em] text-text-3">{g.title}</p>
-            )}
-            <div className="flex flex-wrap gap-1.5">
-              {g.list.map((n) => {
+            {/* Founder 2026-12-06: no "Pockets" heading ("just adds more
+                text"): the pocket bubbles sit in the same row, after the
+                three adjustments. */}
+            {options.length > 0 && (
+            <div className="mt-2 flex flex-wrap gap-1.5">
+              {options.map((n) => {
                 const on = fitNotes.includes(n.id);
                 return (
                   <button
@@ -510,8 +501,7 @@ export default function SizePicker({
                 );
               })}
             </div>
-            </div>
-              ))}
+            )}
               {detailSlot}
             </div>
           </details>
