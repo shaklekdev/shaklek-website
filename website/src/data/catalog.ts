@@ -572,10 +572,8 @@ export const catalog: CatalogItem[] = [
     // type, fabric and every option included": two abayas at two prices invites a
     // question the page cannot answer.
     //
-    // ⏳ WHETHER THE SHAYLA COMES WITH THIS ONE TOO IS UNCONFIRMED. She wrote
-    // "Abaya 949 + sheila" without naming which abaya, and one price per piece
-    // type is her own rule, so both carry it until she says otherwise. It is a
-    // styling question, not a cost one: the margin is identical either way.
+    // ✅ SHAYLA INCLUDED WITH EVERY ABAYA, this one too. Founder, 2026-12-06:
+    // "chaque abaya avec sheyla". (Was flagged unconfirmed since 2026-09-27.)
     price: 999,
     descriptor: "Frog closures, worn open or closed",
     gradient: ["#f2ede4", "#e6e0d6"],
