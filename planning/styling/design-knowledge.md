@@ -753,3 +753,35 @@ Sources (2026-11-21):
 - https://www.answeroverflow.com/m/1222938253100060775 (forum, anecdotal) , https://www.jcrew.com/p/mens/categories/clothing/shirts/linen/short-sleeve-baird-mcnutt-irish-linen-shirt/BE546 (reviews)
 - https://www.apetogentleman.com/key-mens-pant-trends/ (blog, weak)
 - 2026-11-21, founder on white tunic set v1 (`tunic-wideleg-white-sky-set-v1-pro.jpg`): REJECTED, "on dirait un habit indien", nothing like the references. Rules: (1) where the sfifa runs, NO base fabric may show between the braid and the edge: the braid sits flush to the collar edge and the opening edge, the collar is covered from where the braid starts; (2) the collar, body and sleeve shapes must come from the inspiration photo, not a generic tunic. Lesson: describing an inspiration in words lets the model invent a generic (here Indian kurta) shape; edit the inspiration photo itself (internal use only) or use her sketch.
+
+## 14. Zipped linen bomber (PROPOSED 2026-12-06, not approved, nothing generated, no price set)
+
+Founder reference: `planning/styling/inspiration-bomber-2026-12-06/` (natural
+linen, oversized, dropped shoulder, narrow neck band, hangs open, two flap
+pockets with a button, drawstring hem and cuffs). Her change: a zip. A zipped
+skirt comes next.
+
+Trend check 2026-12-06 (re-check after 2027-03-06):
+- The bomber is current, but in satin, technical nylon, lace, leather and
+  denim (Marie Claire UK, Grazia UK, Who What Wear, Net-a-Porter). No runway
+  or editorial source found for a LINEN bomber: treat it as an open niche,
+  not as a confirmed trend. Do not write "trend" in copy.
+- SS27: polished sportswear and windbreakers return, skirts are the lead item
+  (Vogue Korea 2026-11-27, single source). Longline linen blazers are fading,
+  cropped linen stays (Marie Claire Australia, single source, weak).
+
+Proposal: narrow self-fabric neck band, no rib knit anywhere; fine metal
+open-end zip, tape in the linen colour; two slanted welt pockets instead of
+the flaps; drawstring hem; elasticated cuffs without cords; unlined, front
+facing, light fusible strip under the zip. Options: LENGTH high hip / covers
+the seat, SLEEVE full / three-quarter.
+
+Open risks: zip tape does not shrink and linen does (pre-wash both, sew one
+sample, wash it at 30°C before selling); the hem must not land on the widest
+part of the hip; price waits for the tailor's stitching quote.
+
+Sources: https://www.marieclaire.co.uk/fashion/shopping/technical-bomber-jacket ,
+https://graziadaily.co.uk/fashion/shopping/lace-bomber-jacket/ ,
+https://www.whowhatwear.com/fashion/runway/fashion-week-trends-spring-summer-2027 ,
+https://www.vogue.co.kr/2026/11/27/ (SS27 three keywords) ,
+https://www.marieclaire.com.au/shopping/jacket-for-summer-women/
