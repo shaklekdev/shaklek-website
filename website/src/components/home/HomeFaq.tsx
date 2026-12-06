@@ -48,19 +48,12 @@ const QUESTIONS = [
     q: "How long does it take?",
     a: (
       <>
-        10 working days. Our team cuts and sews your piece by hand, for you.
+        10 working days.
       </>
     ),
   },
-  {
-    q: "What fabrics do you use?",
-    a: (
-      <>
-        100% natural linen. It breathes in Gulf heat and softens with every
-        wear.
-      </>
-    ),
-  },
+  // "What fabrics do you use?" removed 2026-12-06: the hero and the linen tile
+  // already say 100% linen on this screen (founder: no useless repetition).
 ];
 
 export default function HomeFaq() {

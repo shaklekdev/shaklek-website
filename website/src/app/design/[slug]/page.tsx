@@ -131,14 +131,7 @@ export default async function DesignPage({
           <h2 className="border-t border-border pt-8 text-lg text-text">Complete your look</h2>
           {/* Wording checked by shaklek-marketing, 2026-12-02.
               A price of its own, never "% off" or a crossed-out price. */}
-          {setPrice ? (
-            <p className="mt-2 text-sm text-text-2">
-              Add {setPrice.partnerName ? `the ${setPrice.partnerName}` : `any ${otherSide}`}:{" "}
-              <span className="text-text">
-                {setPrice.from ? "from " : ""}AED {setPrice.aed.toLocaleString("en-US")} for the set
-              </span>
-            </p>
-          ) : null}
+          {/* Set sentence removed 2026-12-06: the set block above and every card already say AED 876. */}
           <div className="mt-5 grid grid-cols-2 gap-x-5 gap-y-8 sm:gap-x-6 lg:grid-cols-3">
             {looks.map((l) => (
               <CatalogCard key={l.slug} item={l} cta={false} />

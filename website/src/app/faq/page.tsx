@@ -126,8 +126,8 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
         {BASE_PRICE_BY_CATEGORY.Shirt}, trousers AED{" "}
         {BASE_PRICE_BY_CATEGORY.Pants}, dresses AED{" "}
         {BASE_PRICE_BY_CATEGORY.Dress}, abayas AED{" "}
-        {BASE_PRICE_BY_CATEGORY.Abaya} with matching shayla. Every option and
-        delivery included.
+        {BASE_PRICE_BY_CATEGORY.Abaya} with matching shayla. Every option
+        included.
       </>
     ),
   },

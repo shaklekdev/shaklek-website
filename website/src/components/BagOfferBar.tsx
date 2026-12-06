@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { SET_OFFER_ON, SET_TOPS, setPriceFor } from "@/data/sets";
@@ -67,7 +68,9 @@ export default function BagOfferBar() {
   // Which message the phone slot shows: 0 bag, 1 delivery, 2 the set price
   // (only while the set offer is on, src/data/sets.ts).
   const [slot, setSlot] = useState(0);
-  const slots = SET_OFFER_ON ? 3 : 2;
+  // Founder 2026-12-06: not on the home page, where the set block says it.
+  const onHome = usePathname() === "/";
+  const slots = SET_OFFER_ON && !onHome ? 3 : 2;
   const [fading, setFading] = useState(false);
   useEffect(() => {
     let swap: number | undefined;
@@ -87,7 +90,7 @@ export default function BagOfferBar() {
   const showSet = slot === 2;
   const setPrice = setPriceFor(SET_TOPS[0]);
   // Founder 2026-12-02: the set privilege must be seen from the home page too.
-  const setLine = setPrice ? (
+  const setLine = setPrice && !onHome ? (
     <Link href="/catalog" className="underline-offset-2 hover:underline">
       The set: any top + any trousers, AED {setPrice.aed.toLocaleString("en-US")}
     </Link>

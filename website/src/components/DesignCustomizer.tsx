@@ -42,7 +42,8 @@ import ShaklekPlusSignup, { SHAKLEK_PLUS_ON } from "@/components/ShaklekPlusSign
 // "About", not "Up to" (founder 2026-11-20): the checkout line already said
 // "Ready in about 3 weeks" and the two disagreed a page apart.
 // 10 working days since 2026-11-20 (founder), same as the checkout line.
-const LEAD_TIME = "Made for you in 10 working days.";
+// LEAD_TIME removed 2026-12-06 (founder: said once per screen; "All included"
+// carries the exact wording, "10 working days after your fitting").
 
 type SavedMeasurements = { bust: string; waist: string; hip: string; height: string; notes: string };
 
@@ -728,9 +729,6 @@ export default function DesignCustomizer({ item }: { item: CatalogItem }) {
                     made. Here it is a fact somebody needs before paying, so it
                     sits at 11px under the price with the visit line, not in a
                     pill next to the button. */}
-                <p className="mt-0.5 text-[11px] text-text-3">
-                  {LEAD_TIME}
-                </p>
               </div>
               <button
                 onClick={handleSave}

@@ -55,7 +55,6 @@ export const INCLUDED_HOME_LEAD = "All included";
 export const INCLUDED_HOME_CHIPS: IncludedLine[] = [
   { key: "home", label: "Private home fitting in Dubai" },
   { key: "virtual", label: "Virtual fitting" }, // founder 2026-11-13
-  { key: "sliders", label: "Every customisation" },
   { key: "parcel", label: "UAE delivery" },
 ];
 
