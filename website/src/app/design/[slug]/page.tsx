@@ -7,6 +7,7 @@ import CatalogCard from "@/components/CatalogCard";
 import type { Metadata } from "next";
 import { DEFAULT_OG_IMAGE, NOINDEX, pageMetadata } from "@/lib/seo";
 import { jsonLdHtml, productJsonLd } from "@/lib/structuredData";
+import { PRODUCT_SEO } from "@/data/productSeo";
 
 export function generateStaticParams() {
   return catalog.map((item) => ({ slug: item.slug }));
@@ -35,9 +36,12 @@ export async function generateMetadata({
       }
     : DEFAULT_OG_IMAGE;
 
+  const seo = PRODUCT_SEO[item.slug];
   return pageMetadata({
-    title: item.name,
-    description: `${item.name}. ${item.descriptor}. Made to order in your measurements, from AED ${item.price}. Choose the colour, cut and length, and our team makes it for you.`,
+    title: seo?.title ?? item.name,
+    description:
+      seo?.description ??
+      `${item.name}. ${item.descriptor}. Made to order in your measurements, from AED ${item.price}. Choose the colour, cut and length, and our team makes it for you.`,
     path: `/design/${item.slug}`,
     images: [image],
   });
