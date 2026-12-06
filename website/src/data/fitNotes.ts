@@ -121,7 +121,18 @@ const BY_CATEGORY: Record<string, FitNote[]> = {
 // promises "POCKETS 0 · 1 · 2". Two-pocket is the default, so only the
 // changes are offered. Same rules as above: ids are stored, labels shown, and
 // the server re-resolves them against the SERVER-priced slug.
+// Every trouser has front side pockets and welt back pockets (construction.ts,
+// founder 2026-12-06); the customer may drop either. Independent choices.
+const TROUSER_POCKETS: FitNote[] = [
+  { id: "pockets-front-none", label: "No front pockets" },
+  { id: "pockets-back-none", label: "No back pockets" },
+];
+
 const EXTRA_BY_SLUG: Record<string, { category: string; notes: FitNote[] }> = {
+  "wide-leg-trousers": { category: "Pants", notes: TROUSER_POCKETS },
+  "banded-trousers": { category: "Pants", notes: TROUSER_POCKETS },
+  "pleated-trousers": { category: "Pants", notes: TROUSER_POCKETS },
+  "cargo-trousers": { category: "Pants", notes: TROUSER_POCKETS },
   "utility-shirt": {
     category: "Shirt",
     notes: [
