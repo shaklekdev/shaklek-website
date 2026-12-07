@@ -1,3 +1,4 @@
+import { PRODUCT_INTRO } from "@/data/productDescriptions";
 import { includedWith } from "@/data/catalog";
 import { catalog } from "@/data/catalog";
 import { colors } from "@/data/colors";
@@ -46,8 +47,11 @@ export async function GET() {
       const image = `${SITE_URL}${photo}`;
       const back = item.colorImages?.[c.name]?.back;
 
+      // The product page's own intro first (data/productDescriptions.ts,
+      // fact-checked against photos), then the made-to-order line. 2026-12-07.
       const description =
-        `${item.descriptor}. Made to order in 100% natural linen, cut to your ` +
+        (PRODUCT_INTRO[item.slug] ? `${PRODUCT_INTRO[item.slug]} ` : `${item.descriptor}. `) +
+        `Made to order in 100% natural linen, cut to your ` +
         `measurements or a standard size for the same price. Choose the cut, the ` +
         `length and the colour, and our team makes it for you, piece by piece, ` +
         `in 10 working days. Delivered anywhere in the UAE.`;

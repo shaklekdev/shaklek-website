@@ -8,6 +8,7 @@ import type { Metadata } from "next";
 import { DEFAULT_OG_IMAGE, NOINDEX, pageMetadata } from "@/lib/seo";
 import { jsonLdHtml, productJsonLd } from "@/lib/structuredData";
 import { PRODUCT_SEO } from "@/data/productSeo";
+import ProductDescription from "@/components/ProductDescription";
 
 export function generateStaticParams() {
   return catalog.map((item) => ({ slug: item.slug }));
@@ -77,6 +78,7 @@ export default async function DesignPage({
           at that moment is an invitation to leave. The header still carries
           Catalog for anyone who genuinely wants it. */}
       <DesignCustomizer item={item} />
+      <ProductDescription item={item} />
       {/* ⚠️ THE ONE PLACE THIS WAS MISSING. The visit and the delivery are both
           Dubai-only and both say so on /catalog, /size-guide, /shipping, the
           FAQ and the checkout summary -- everywhere EXCEPT the page where
