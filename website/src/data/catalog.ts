@@ -128,7 +128,7 @@ export const BASE_PRICE_BY_CATEGORY: Record<CatalogItem["category"], number> = {
 // ⚠️ SLUGS DID NOT CHANGE, deliberately. /design/banded-trousers still resolves
 // and keeps its search history; renaming a URL throws that away for nothing.
 // So slug and name now disagree on three items, and that is intended.
-export const catalog: CatalogItem[] = [
+const ALL_ITEMS: CatalogItem[] = [
   {
     slug: "oversized-shirt",
     name: "Oversized Shirt",
@@ -774,6 +774,17 @@ export const catalog: CatalogItem[] = [
     defaultChanges: { neckline: "round", garment_length: "maxi" },
   },
 ];
+
+// ⚠️ HIDDEN PIECES: kept in the file (photos, sliders, construction all ready)
+// but filtered out of `catalog`, so every consumer drops them at once: no page
+// (generateStaticParams -> 404), no catalogue card, no sitemap/feeds/llms.txt,
+// no Complete-your-look card, and the SERVER PRICING refuses the slug, so it
+// cannot be ordered even from a stale cart. Founder 2026-12-09: Zip Overshirt
+// hidden "until we do the proper testing" (staging test checkout, tailor
+// sample, 30C wash test of the zip). It had gone live on 2026-12-07 untested.
+const HIDDEN_SLUGS = new Set<string>(["zip-overshirt"]);
+
+export const catalog: CatalogItem[] = ALL_ITEMS.filter((i) => !HIDDEN_SLUGS.has(i.slug));
 
 // ⚠️ WHAT A PIECE INCLUDES, BY CATEGORY -- so every abaya carries the shayla,
 // including any abaya added later, without anyone remembering to tick a box.

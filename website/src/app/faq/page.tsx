@@ -123,8 +123,12 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
     a: (
       <>
         One fixed price per category, whatever your size: shirts AED{" "}
-        {BASE_PRICE_BY_CATEGORY.Shirt}, the Zip Overshirt AED{" "}
-        {catalog.find((c) => c.slug === "zip-overshirt")?.price}, trousers AED{" "}
+        {BASE_PRICE_BY_CATEGORY.Shirt},
+        {/* Only while the Zip Overshirt is on sale (hidden 2026-12-09, catalog.ts HIDDEN_SLUGS). */}
+        {catalog.some((c) => c.slug === "zip-overshirt")
+          ? ` the Zip Overshirt AED ${catalog.find((c) => c.slug === "zip-overshirt")?.price},`
+          : null}{" "}
+        trousers AED{" "}
         {BASE_PRICE_BY_CATEGORY.Pants}, dresses AED{" "}
         {BASE_PRICE_BY_CATEGORY.Dress}, abayas AED{" "}
         {BASE_PRICE_BY_CATEGORY.Abaya} with matching shayla. Every option
