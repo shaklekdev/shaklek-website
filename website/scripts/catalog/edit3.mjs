@@ -41,7 +41,7 @@ const body = {
   // prompt did not stop it. Constraining the output to 2:3 portrait makes a
   // side-by-side layout impossible to draw. CLAUDE.md already documents this
   // config for the abaya shoot; it was simply never carried into these scripts.
-  generationConfig: { imageConfig: { aspectRatio: "2:3" } },
+  generationConfig: { imageConfig: { aspectRatio: process.env.EDIT3_ASPECT || "2:3", ...(process.env.EDIT3_SIZE ? { imageSize: process.env.EDIT3_SIZE } : {}) } },
 };
 
 const res = await fetch(
