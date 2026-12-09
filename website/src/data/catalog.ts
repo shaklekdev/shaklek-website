@@ -773,6 +773,48 @@ const ALL_ITEMS: CatalogItem[] = [
     // + 1 back per length = 6 frames per colourway, not 8.
     defaultChanges: { neckline: "round", garment_length: "maxi" },
   },
+
+  // ZIP SKIRT, founder 2026-12-09 (images: catalog-archive/2026-12-07-zip-skirt/,
+  // faces cropped below the nose except the Ivory cover pair, as every piece).
+  // AED 649: the designer's suggestion, approved by the founder 2026-12-09.
+  // Category "Skirt" with its own sliders (SKIRT_PARAMS: midi/maxi x slim/straight).
+  // ⚠️ THREE COLOURS, NO WHITE: white linen is see-through on a skirt (founder
+  // 2026-12-09). It may come back later with a free separate cotton slip; until
+  // then the absence of White in colorImages is what keeps it off the page AND
+  // what makes the server refuse it (pricing.ts colorsFor).
+  {
+    slug: "zip-skirt",
+    name: "Zip Skirt",
+    category: "Skirt",
+    price: 649,
+    descriptor: "Slit height of your choice",
+    gradient: ["#ede6d9", "#ddd4c4"],
+    image: "/catalog/zip-skirt/zip-skirt-ivory-front.jpg",
+    backImage: "/catalog/zip-skirt/zip-skirt-ivory-back.jpg",
+    colorImages: {
+      Ivory: { front: "/catalog/zip-skirt/zip-skirt-ivory-front.jpg", back: "/catalog/zip-skirt/zip-skirt-ivory-back.jpg" },
+      Navy: { front: "/catalog/zip-skirt/zip-skirt-navy-front-nf.jpg", back: "/catalog/zip-skirt/zip-skirt-navy-back-nf.jpg" },
+      Burgundy: { front: "/catalog/zip-skirt/zip-skirt-burgundy-front-nf.jpg", back: "/catalog/zip-skirt/zip-skirt-burgundy-back-nf.jpg" },
+    },
+    // "midi:slim" is the base photo (colorImages), never generated twice.
+    comboImages: {
+      Ivory: {
+        "midi:straight": { front: "/catalog/zip-skirt/zip-skirt-ivory-combo-midi-straight-front-nf.jpg", back: "/catalog/zip-skirt/zip-skirt-ivory-combo-midi-straight-back-nf.jpg" },
+        "maxi:slim": { front: "/catalog/zip-skirt/zip-skirt-ivory-combo-maxi-slim-front-nf.jpg", back: "/catalog/zip-skirt/zip-skirt-ivory-combo-maxi-slim-back-nf.jpg" },
+        "maxi:straight": { front: "/catalog/zip-skirt/zip-skirt-ivory-combo-maxi-straight-front-nf.jpg", back: "/catalog/zip-skirt/zip-skirt-ivory-combo-maxi-straight-back-nf.jpg" },
+      },
+      Navy: {
+        "midi:straight": { front: "/catalog/zip-skirt/zip-skirt-navy-combo-midi-straight-front-nf.jpg", back: "/catalog/zip-skirt/zip-skirt-navy-combo-midi-straight-back-nf.jpg" },
+        "maxi:slim": { front: "/catalog/zip-skirt/zip-skirt-navy-combo-maxi-slim-front-nf.jpg", back: "/catalog/zip-skirt/zip-skirt-navy-combo-maxi-slim-back-nf.jpg" },
+        "maxi:straight": { front: "/catalog/zip-skirt/zip-skirt-navy-combo-maxi-straight-front-nf.jpg", back: "/catalog/zip-skirt/zip-skirt-navy-combo-maxi-straight-back-nf.jpg" },
+      },
+      Burgundy: {
+        "midi:straight": { front: "/catalog/zip-skirt/zip-skirt-burgundy-combo-midi-straight-front-nf.jpg", back: "/catalog/zip-skirt/zip-skirt-burgundy-combo-midi-straight-back-nf.jpg" },
+        "maxi:slim": { front: "/catalog/zip-skirt/zip-skirt-burgundy-combo-maxi-slim-front-nf.jpg", back: "/catalog/zip-skirt/zip-skirt-burgundy-combo-maxi-slim-back-nf.jpg" },
+        "maxi:straight": { front: "/catalog/zip-skirt/zip-skirt-burgundy-combo-maxi-straight-front-nf.jpg", back: "/catalog/zip-skirt/zip-skirt-burgundy-combo-maxi-straight-back-nf.jpg" },
+      },
+    },
+  },
 ];
 
 // ⚠️ HIDDEN PIECES: kept in the file (photos, sliders, construction all ready)
@@ -782,7 +824,7 @@ const ALL_ITEMS: CatalogItem[] = [
 // cannot be ordered even from a stale cart. Founder 2026-12-09: Zip Overshirt
 // hidden "until we do the proper testing" (staging test checkout, tailor
 // sample, 30C wash test of the zip). It had gone live on 2026-12-07 untested.
-const HIDDEN_SLUGS = new Set<string>(["zip-overshirt"]);
+export const HIDDEN_SLUGS = new Set<string>(["zip-overshirt"]);
 
 export const catalog: CatalogItem[] = ALL_ITEMS.filter((i) => !HIDDEN_SLUGS.has(i.slug));
 

@@ -356,6 +356,37 @@ export const OVERSHIRT_PARAMS: SliderParam[] = [
   },
 ];
 
+// ZIP SKIRT (founder 2026-12-09). LENGTH is declared FIRST, so the photo key
+// reads `length:fit` ("midi:slim"). Midi = hem just below the knee, maxi = hem
+// just above the ankle; slim narrows toward the hem, straight falls as a column
+// (the founder kept straight on purpose). The default photo (colorImages) is
+// midi:slim. Slit HEIGHT is not a slider: it is agreed with the customer when
+// we take her measurements ("Slit height of your choice").
+export const SKIRT_PARAMS: SliderParam[] = [
+  {
+    name: "Length",
+    type: "garment_length",
+    tier: "render",
+    options: [
+      { value: "midi", text: "Midi" },
+      { value: "maxi", text: "Maxi" },
+    ],
+    defaultIndex: 0,
+    labelFor: (text) => `${text} length`,
+  },
+  {
+    name: "Fit",
+    type: "fit",
+    tier: "render",
+    options: [
+      { value: "slim", text: "Slim" },
+      { value: "straight", text: "Straight" },
+    ],
+    defaultIndex: 0,
+    labelFor: (text) => `${text} fit`,
+  },
+];
+
 // ⚠️ THE ARGUMENT IS A PARAM-SET KEY, NOT ALWAYS A CATEGORY. It is normally
 // the item's category, but an item may override it with `paramSet` so that two
 // products in the SAME category can offer different sliders.
@@ -380,6 +411,7 @@ export function paramsForCategory(key: string): SliderParam[] | null {
   if (key === "Abaya") return ABAYA_PARAMS;
   if (key === "AbayaJacket") return ABAYA_JACKET_PARAMS;
   if (key === "Overshirt") return OVERSHIRT_PARAMS;
+  if (key === "Skirt") return SKIRT_PARAMS;
   return null;
 }
 

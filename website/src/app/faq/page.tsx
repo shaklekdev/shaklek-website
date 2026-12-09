@@ -129,7 +129,12 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
           ? ` the Zip Overshirt AED ${catalog.find((c) => c.slug === "zip-overshirt")?.price},`
           : null}{" "}
         trousers AED{" "}
-        {BASE_PRICE_BY_CATEGORY.Pants}, dresses AED{" "}
+        {BASE_PRICE_BY_CATEGORY.Pants},
+        {/* The one skirt (2026-12-09); derived, so the FAQ cannot drift from catalog.ts. */}
+        {catalog.some((c) => c.slug === "zip-skirt")
+          ? ` the Zip Skirt AED ${catalog.find((c) => c.slug === "zip-skirt")?.price},`
+          : null}{" "}
+        dresses AED{" "}
         {BASE_PRICE_BY_CATEGORY.Dress}, abayas AED{" "}
         {BASE_PRICE_BY_CATEGORY.Abaya} with matching shayla. Every option
         included.

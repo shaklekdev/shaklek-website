@@ -4,8 +4,8 @@
 // PDF would just omit the line.
 //
 // Run: npx tsx scripts/test-construction.mjs
-import { catalog } from "../src/data/catalog.ts";
-import { SHIRT_PARAMS, PANTS_PARAMS, OVERSHIRT_PARAMS } from "../src/data/parameterSliders.ts";
+import { catalog, HIDDEN_SLUGS } from "../src/data/catalog.ts";
+import { SHIRT_PARAMS, PANTS_PARAMS, OVERSHIRT_PARAMS, SKIRT_PARAMS } from "../src/data/parameterSliders.ts";
 import { ITEM_CONSTRUCTION, OPTION_CONSTRUCTION } from "../src/data/construction.ts";
 
 let fail = 0;
@@ -24,6 +24,7 @@ for (const [category, params] of [
   // notes by the item's category), param set "Overshirt".
   ["Shirt", OVERSHIRT_PARAMS],
   ["Pants", PANTS_PARAMS],
+  ["Skirt", SKIRT_PARAMS],
 ]) {
   for (const p of params) {
     for (const o of p.options) {
@@ -49,7 +50,9 @@ for (const key of Object.keys(OPTION_CONSTRUCTION)) {
 // Item construction keyed to a slug that no longer exists is the same problem.
 const slugs = new Set(catalog.map((c) => c.slug));
 for (const slug of Object.keys(ITEM_CONSTRUCTION)) {
-  if (!slugs.has(slug)) {
+  // A HIDDEN piece (catalog.ts HIDDEN_SLUGS) keeps its construction for when it
+  // re-opens; that is not stale.
+  if (!slugs.has(slug) && !HIDDEN_SLUGS.has(slug)) {
     console.error(`STALE item construction, no such catalog item: ${slug}`);
     fail++;
   }

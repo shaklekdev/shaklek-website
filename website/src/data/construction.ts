@@ -126,6 +126,22 @@ export const ITEM_CONSTRUCTION: Record<string, ConstructionNotes> = {
       { text: "Plain single back panel, no opening", view: "back" },
     ],
   },
+  // Founder 2026-12-09, as photographed (catalog-archive/2026-12-07-zip-skirt/).
+  // ⚠️ The photographs supersede design-knowledge.md §15 (that proposal had an
+  // off-centre zip opening from the hem; she chose a centre-front zip with a
+  // FIXED stop and a permanent slit below it).
+  "zip-skirt": {
+    silhouette: "High-waist linen skirt, centre-front zip, permanent front slit below it; slim (narrows to the hem) or straight (column)",
+    details: [
+      { text: "4cm straight waistband at the natural waist, light fusible", view: "front" },
+      { text: "ONE exposed fine metal zip, CENTRE FRONT, from the top of the waistband down to a FIXED bottom stop: the slider pulls from the TOP only, NO slider or opening at the bottom. Champagne on Ivory, silver on Navy, gold on Burgundy", view: "front" },
+      { text: "Zip end height = the SLIT HEIGHT, chosen by the customer and confirmed at measurement. Photographed default: midi just above the knee, maxi just below the knee", view: "front" },
+      { text: "Permanent open slit from the zip stop to the hem, straight edges, faced with self fabric (the facing shows inside the slit)", view: "front" },
+      { text: "Two front darts", view: "front" },
+      { text: "Plain back: one centre-back seam waistband to hem, two back darts. NO zip, NO slit, NO vent at the back", view: "back" },
+      { text: "No pockets. Unlined. Pre-wash the linen AND the zip tape (wash test at 30C before the first sale)", view: "front" },
+    ],
+  },
   // Founder 2026-12-06 (planning/styling/design-knowledge.md §14).
   "zip-overshirt": {
     silhouette: "Relaxed linen overshirt, dropped shoulder, bloused body gathered at the hem, worn open",
@@ -247,6 +263,11 @@ export const OPTION_CONSTRUCTION: Record<string, string> = {
   "Pants:pocket:none": "No pockets. Omit entirely — do not topstitch a pocket outline.",
   "Pants:pocket:yes":
     "Side seam pockets, plus simple welt back pockets — no flaps, no buttons.",
+  // Zip Skirt (SKIRT_PARAMS), founder 2026-12-09.
+  "Skirt:garment_length:midi": "Midi: hem just below the knee (upper calf).",
+  "Skirt:garment_length:maxi": "Maxi: hem just above the ankle bone.",
+  "Skirt:fit:slim": "Slim: skims the hip, then narrows gradually to the hem (pencil).",
+  "Skirt:fit:straight": "Straight: falls as a column from the hip, as wide at the hem as at the hip. Do NOT taper.",
 };
 
 export function constructionFor(slug: string): ConstructionNotes | null {
