@@ -140,15 +140,21 @@ const TROUSER_POCKETS: FitNote[] = [
   { id: "pockets-back-none", label: "No back pockets" },
 ];
 
+// HIGHER WAIST on every trouser (founder 2026-12-09: the trouser options reel
+// shows "HIGHER WAIST" under FIT, so the site has to offer it before the post
+// goes out). A construction change (the rise), so it lives with the extras and
+// the tech pack prints it as an instruction, not a fit preference.
+const HIGHER_WAIST: FitNote = { id: "waist-higher", label: "Higher waist" };
+
 const EXTRA_BY_SLUG: Record<string, { category: string; notes: FitNote[] }> = {
-  "wide-leg-trousers": { category: "Pants", notes: TROUSER_POCKETS },
+  "wide-leg-trousers": { category: "Pants", notes: [HIGHER_WAIST, ...TROUSER_POCKETS] },
   // Zip Overshirt: no pockets by default; in-seam side pockets on request
   // (founder 2026-12-06), invisible, no volume at the hip.
   "zip-overshirt": { category: "Shirt", notes: [{ id: "pockets-side-add", label: "Side pockets" }] },
-  "banded-trousers": { category: "Pants", notes: TROUSER_POCKETS },
+  "banded-trousers": { category: "Pants", notes: [HIGHER_WAIST, ...TROUSER_POCKETS] },
   // Pleated: back pockets only (no front pockets, founder 2026-12-06).
-  "pleated-trousers": { category: "Pants", notes: TROUSER_POCKETS.filter((n) => n.id === "pockets-back-none") },
-  "cargo-trousers": { category: "Pants", notes: TROUSER_POCKETS },
+  "pleated-trousers": { category: "Pants", notes: [HIGHER_WAIST, ...TROUSER_POCKETS.filter((n) => n.id === "pockets-back-none")] },
+  "cargo-trousers": { category: "Pants", notes: [HIGHER_WAIST, ...TROUSER_POCKETS] },
   "utility-shirt": {
     category: "Shirt",
     notes: [
