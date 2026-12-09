@@ -884,6 +884,13 @@ export const COMPLETE_THE_LOOK: Record<string, string[]> = {
   "buttoned-abaya": ["structured-blouse", "banded-trousers", "slip-dress"], // founder 2026-11-11: a matching set + the dress, like the open abaya
   "slip-dress": ["buttoned-abaya", "open-abaya"], // founder 2026-11-11: second card
   "buttoned-dress": ["open-abaya"],
+  // ZIP SKIRT, 2026-12-09. The zip and slit are the focal point, so the top is
+  // quiet: 1) the Oversized Shirt tucked in, as photographed; 2) the Peplum
+  // Blouse, same dressy register; 3) the jacket the founder asked for = the
+  // OPEN Abaya worn open (founder 2026-12-09, "it's fine"): no closures, so
+  // nothing competes with the zip (her 2026-10-11 rule, two sets of fastenings
+  // fight). One-way: the tops' lists are full, in the order she set 2026-11-11.
+  "zip-skirt": ["oversized-shirt", "structured-blouse", "open-abaya"],
 };
 
 export function completeTheLook(slug: string): CatalogItem[] {
