@@ -43,4 +43,6 @@ export const PRODUCT_INTRO: Record<string, string> = {
     "This 100% linen slip dress has a sleeveless A-line shape, a high round neckline or a V neckline, and a midi or maxi length. It has no seam at the waist. The linen feels light and breathable.",
   "buttoned-dress":
     "This linen dress has a sleeveless shape, a round or V neckline, and a midi or maxi length. The V neckline comes with a pointed shirt collar; the round neckline has no collar. It is shaped at the waist, with small fabric-covered buttons down the front and pockets in the side seams. The linen is breathable and softens with washing.",
+  "zip-skirt":
+    "This skirt has a slim or straight shape and a midi or maxi length. A 4 cm straight waistband sits at the natural waist, with two front darts and an exposed centre-front zip that ends above an open slit of your choice. The 100% linen feels breathable and soft, and softens with washing.",
 };

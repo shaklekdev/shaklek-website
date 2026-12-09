@@ -74,4 +74,9 @@ export const PRODUCT_SEO: Record<string, { title: string; description: string }>
     description:
       "A sleeveless linen dress with buttons to the hem and pockets for daily wear. Choose a round or V neckline and midi or maxi length, made to measure.",
   },
+  "zip-skirt": {
+    title: "Linen Front Zip Skirt for Women in Dubai",
+    description:
+      "A 100% linen skirt for women in Dubai, with a front zip and open front slit. Choose the slit height; we cut it to your measurements in the UAE.",
+  },
 };

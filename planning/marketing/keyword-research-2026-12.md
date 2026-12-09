@@ -271,3 +271,16 @@ competitor pages (CAS, SoulSimple) but not in any title observed.
   nothing — low use *in autocomplete*, not proof of zero searches.
 - Whether "uk / pakistan / india" suggestions under `gl=ae` reflect UAE
   residents or global bleed.
+
+## Skirt (added 2026-12-09, for the Zip Skirt)
+
+AC, hl=en gl=ae, 13 seeds. Volumes UNVERIFIED as above.
+- `linen skirt` → linen skirt midi, linen skirt maxi, linen skirts for women, linen skirt set
+- `linen skirt dubai` → only itself (no UAE-specific tail)
+- `linen skirt women` → … midi, maxi, long, white, black, knee length
+- `linen midi skirt` / `linen maxi skirt` → … for women, white, black, set
+- `front slit skirt` → … for women, midi, long, outfit; `skirt with slit` → … in front
+- `front zip skirt` → zip front skirt women's, front zip midi skirt; `zip skirt` → … for women, midi, long
+- `column skirt` → column skirt midi, column skirt maxi
+- `midi skirt dubai`, `maxi skirt dubai` → mostly dresses; `long skirt dubai` appears
+Narrow first: "linen midi skirt", "linen maxi skirt", "linen skirt" + women; differentiator words people type: "front slit", "front zip", "column".
