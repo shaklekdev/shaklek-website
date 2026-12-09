@@ -87,6 +87,7 @@ const SKIRT_NOTES: FitNote[] = [
   { id: "waist-loose", label: "A closer waist" },
   { id: "waist-tight", label: "More room at the waist" },
   { id: "tight-hip", label: "More room at the hip" },
+  { id: "tight-thigh", label: "More room at the thigh" },
 ];
 
 const DRESS_NOTES: FitNote[] = [
@@ -131,7 +132,7 @@ const BY_CATEGORY: Record<string, FitNote[]> = {
   // "A closer waist" NOT offered: without a reliable waist number (online fitting
   // not yet calibrated) the promise cannot be kept. Old ids stay for printing.
   Pants: pick(PANTS_NOTES, ["tight-hip", "tight-thigh"]),
-  Skirt: pick(SKIRT_NOTES, ["skirt-long", "skirt-short", "tight-hip"]),
+  Skirt: pick(SKIRT_NOTES, ["tight-hip", "tight-thigh"]), // same rule as trousers/dresses (2026-12-09): no length bubble
   Dress: pick(DRESS_NOTES, ["tight-chest", "tight-hip"]),
   Abaya: ABAYA_NOTES,
 };
