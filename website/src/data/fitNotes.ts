@@ -75,9 +75,10 @@ const PANTS_NOTES: FitNote[] = [
   { id: "legs-short", label: "Longer in the leg" },
   { id: "waist-loose", label: "A closer waist" },
   { id: "waist-tight", label: "More room at the waist" },
-  // Label widened 2026-12-06 (fit research: hip AND thigh is where pear
-  // shapes run out of room); id unchanged so old orders still resolve.
-  { id: "tight-hip", label: "More room at the hip and thigh" },
+  // 2026-12-09 founder: hip and thigh are two separate choices again (the
+  // label was "More room at the hip and thigh" 2026-12-06 -> 2026-12-09).
+  { id: "tight-hip", label: "More room at the hip" },
+  { id: "tight-thigh", label: "More room at the thigh" },
 ];
 
 const SKIRT_NOTES: FitNote[] = [
@@ -124,9 +125,14 @@ const BY_CATEGORY: Record<string, FitNote[]> = {
   // frustration; a standard-size buyer gives no arm measurement). Wording by GPT,
   // picked by the founder. sleeves-short stays in SHIRT_NOTES so old lines print.
   Shirt: pick(SHIRT_NOTES, ["tight-chest", "tight-hip", "tight-arm"]),
-  Pants: pick(PANTS_NOTES, ["legs-long", "legs-short", "tight-hip"]),
+  // 2026-12-09 founder: leg and dress LENGTH bubbles removed, they repeated the
+  // customizer's length choice and confused customers ("too repetitive"). A very
+  // tall or petite customer picks Tailored (free) and length follows her numbers.
+  // "A closer waist" NOT offered: without a reliable waist number (online fitting
+  // not yet calibrated) the promise cannot be kept. Old ids stay for printing.
+  Pants: pick(PANTS_NOTES, ["tight-hip", "tight-thigh"]),
   Skirt: pick(SKIRT_NOTES, ["skirt-long", "skirt-short", "tight-hip"]),
-  Dress: pick(DRESS_NOTES, ["dress-long", "dress-short", "tight-chest"]),
+  Dress: pick(DRESS_NOTES, ["tight-chest", "tight-hip"]),
   Abaya: ABAYA_NOTES,
 };
 
@@ -191,7 +197,7 @@ export function isConstructionNote(id: string): boolean {
 // different third bubble. Slip Dress (2026-12-06 fit research): fitted at the
 // hip in non-stretch linen, so hip room beats chest room.
 const BASE_BY_SLUG: Record<string, { category: string; notes: FitNote[] }> = {
-  "slip-dress": { category: "Dress", notes: pick(DRESS_NOTES, ["dress-long", "dress-short", "tight-hip"]) },
+  "slip-dress": { category: "Dress", notes: pick(DRESS_NOTES, ["tight-chest", "tight-hip"]) },
 };
 
 const LEGACY_BY_CATEGORY: Record<string, FitNote[]> = {
