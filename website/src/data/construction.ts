@@ -113,7 +113,7 @@ export const ITEM_CONSTRUCTION: Record<string, ConstructionNotes> = {
       { text: "Separate waistband seamed at the natural waist, front and back" },
       { text: "Gathered peplum below the waistband" },
       { text: "Buttons down the centre front from the bottom of the V through the waistband and peplum", view: "front" },
-      { text: "Puff sleeve gathered at the head. Short: gathered into a narrow band. Long: gathered into a deep cuff with 3 buttons" },
+      { text: "Puff sleeve gathered at the head. Short: gathered into a narrow band. Long: gathered into a deep cuff with 3 buttons. If the customer asks for a wider upper arm, lengthen the band as well" },
     ],
   },
   "wrap-top": {

@@ -67,6 +67,7 @@ const SHIRT_NOTES: FitNote[] = [
   { id: "body-long", label: "Shorter in the body" },
   { id: "body-short", label: "Longer in the body" },
   { id: "tight-hip", label: "More room at the hip" },
+  { id: "tight-arm", label: "Wider at the upper arm" },
 ];
 
 const PANTS_NOTES: FitNote[] = [
@@ -118,7 +119,11 @@ const ABAYA_NOTES: FitNote[] = pick(ABAYA_ALL, ["abaya-longer", "abaya-shorter",
 const BY_CATEGORY: Record<string, FitNote[]> = {
   // 2026-12-06 fit research: "Sleeves a little shorter" -> "More room at the
   // hip" (the longer length lands on the hip of a pear shape).
-  Shirt: pick(SHIRT_NOTES, ["sleeves-short", "tight-chest", "tight-hip"]),
+  // 2026-12-09 founder: "Sleeves a little longer" competed with the sleeve-length
+  // choice -> "Wider at the upper arm" (tight sleeves on the arm are a top-3
+  // frustration; a standard-size buyer gives no arm measurement). Wording by GPT,
+  // picked by the founder. sleeves-short stays in SHIRT_NOTES so old lines print.
+  Shirt: pick(SHIRT_NOTES, ["tight-chest", "tight-hip", "tight-arm"]),
   Pants: pick(PANTS_NOTES, ["legs-long", "legs-short", "tight-hip"]),
   Skirt: pick(SKIRT_NOTES, ["skirt-long", "skirt-short", "tight-hip"]),
   Dress: pick(DRESS_NOTES, ["dress-long", "dress-short", "tight-chest"]),
