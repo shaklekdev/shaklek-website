@@ -31,7 +31,7 @@ I pull at the gap at my waist with my thumb, then say:
 > Made for you. Only you.
 > Comment your height and usual trouser size. We'll help you choose.
 
-**A3. Movement, no talking.** I walk towards the camera, sit down, stand up, pick up my bag and walk out of frame. Full body, wearing the Shaklek white set.
+**A3. Movement, no talking.** I walk towards the camera, sit down, stand up and walk out of frame (no bag, founder 2026-12-13). Full body, wearing the Shaklek white set.
 
 **Photos, same place, same pose.** Three-quarter view from behind (45°), wearing the white bodysuit tucked in, with flat shoes and my hands joined in front.
 - Photo 1: ready-made white trousers (the waist gaps at the back).
