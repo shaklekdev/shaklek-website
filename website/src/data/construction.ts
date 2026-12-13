@@ -116,14 +116,22 @@ export const ITEM_CONSTRUCTION: Record<string, ConstructionNotes> = {
       { text: "Puff sleeve gathered at the head. Short: gathered into a narrow band. Long: gathered into a deep cuff with 3 buttons. If the customer asks for a wider upper arm, lengthen the band as well" },
     ],
   },
+  // 2026-12-13: the Wrap SHIRT replaces the old Wrap Top on this slug. Read off
+  // the approved photographs (catalog-archive/2026-12-09-wrap-shirt/FINAL-cropped)
+  // and design-knowledge.md 16.1. The photo wins over the brief. No sample yet:
+  // the tailor confirms the waist shaping and the closure on the first one.
   "wrap-top": {
-    silhouette: "Wrap-front top with a self-fabric tie closing at the side",
+    silhouette: "Linen wrap shirt: shirt collar, fronts crossing diagonally to the wearer's left waist, shaped waist, no centre button line",
     details: [
-      { text: "Front wraps over in a soft crossover V and ties at the side seam", view: "front" },
-      { text: "Self-fabric tie cut from the same cloth, not a purchased band" },
-      { text: "No buttons and no zip — the tie is the only closure" },
-      { text: "Long sleeve gathered into a narrow band at the wrist" },
-      { text: "Plain single back panel, no opening", view: "back" },
+      { text: "Pointed shirt collar on a stand, worn open", view: "front" },
+      { text: "Right front crosses diagonally from the collar to the wearer's LEFT side of the waist; full under-front behind it, so nothing opens", view: "front" },
+      { text: "Small buttons visible on the under-front at the top of the V, mid-chest", view: "front" },
+      { text: "Soft gathered folds fan out from the wearer's left side waist, gathered into the edge of the crossing front; NO button visible there (photographed). Closure under it: tailor to confirm (hidden button or press stud)", view: "front" },
+      { text: "Waist shaped all round; back has a yoke and is taken in at the waist (darts), otherwise plain", view: "back" },
+      { text: "Straight grain, NOT bias cut; the diagonal front edge is stay-taped" },
+      { text: "Normal length: covers the hip, hem slightly longer on one side. Longer: asymmetric hem falling lower on one side, to the upper thigh" },
+      { text: "Long sleeve: buttoned shirt cuff. Short sleeve: turned-up cuff" },
+      { text: "No pockets, no tie, no sash, no drawstring" },
     ],
   },
   // Founder 2026-12-09, as photographed (catalog-archive/2026-12-07-zip-skirt/).

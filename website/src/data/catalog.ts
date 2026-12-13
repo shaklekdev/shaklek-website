@@ -294,47 +294,45 @@ const ALL_ITEMS: CatalogItem[] = [
   },
   {
     slug: "wrap-top",
-    name: "Wrap Top",
+    name: "Wrap Shirt",
     category: "Shirt",
     price: 549,
-    descriptor: "Soft drape, tie waist",
+    descriptor: "Asymmetric hem, shaped waist",
     gradient: ["#f2ede4", "#e6e0d6"],
-    image: "/catalog/wrap-top/wrap-top-ivory-combo-long-normal-front-v2.jpg",
-    backImage: "/catalog/wrap-top/wrap-top-ivory-back-v4.jpg",
+    // 2026-12-13: the Wrap SHIRT replaces the old Wrap Top design on the same
+    // slug (founder 2026-12-09). Photos: catalog-archive/2026-12-09-wrap-shirt/
+    // FINAL-cropped. White is shown with NAVY trousers (white on white merged).
+    // Base photo = long:normal, the SHIRT_PARAMS default, so no defaultChanges.
+    image: "/catalog/wrap-top/wrap-shirt-ivory-long-normal-front.jpg",
+    backImage: "/catalog/wrap-top/wrap-shirt-ivory-long-normal-back.jpg",
     colorImages: {
-      Ivory: { front: "/catalog/wrap-top/wrap-top-ivory-front-v4-nf.jpg", back: "/catalog/wrap-top/wrap-top-ivory-back-v3-nf.jpg" },
-      White: { front: "/catalog/wrap-top/wrap-top-white-front-v4-nf.jpg", back: "/catalog/wrap-top/wrap-top-white-back-v3-nf.jpg" },
-      Navy: { front: "/catalog/wrap-top/wrap-top-navy-front-v4-nf.jpg", back: "/catalog/wrap-top/wrap-top-navy-back-v3-nf.jpg" },
-      Burgundy: { front: "/catalog/wrap-top/wrap-top-burgundy-front-v4-nf.jpg", back: "/catalog/wrap-top/wrap-top-burgundy-back-v3-nf.jpg" },
-      // ⚠️ These base backs show SHORT sleeves (short:normal falls back here).
-      // Until 2026-11-11 they were the long-sleeved back-v4: short front, long
-      // back. back-v4 stays under "long:normal" below, where it is correct.
+      Ivory: { front: "/catalog/wrap-top/wrap-shirt-ivory-long-normal-front.jpg", back: "/catalog/wrap-top/wrap-shirt-ivory-long-normal-back.jpg" },
+      White: { front: "/catalog/wrap-top/wrap-shirt-white-long-normal-front.jpg", back: "/catalog/wrap-top/wrap-shirt-white-long-normal-back.jpg" },
+      Navy: { front: "/catalog/wrap-top/wrap-shirt-navy-long-normal-front.jpg", back: "/catalog/wrap-top/wrap-shirt-navy-long-normal-back.jpg" },
+      Burgundy: { front: "/catalog/wrap-top/wrap-shirt-burgundy-long-normal-front.jpg", back: "/catalog/wrap-top/wrap-shirt-burgundy-long-normal-back.jpg" },
     },
-    // "short:normal" isn't generated -- it's identical to colorImages above
-    // (the existing photo's short sleeve is the "short" option for this item).
     comboImages: {
       Ivory: {
-        "long:normal": { front: "/catalog/wrap-top/wrap-top-ivory-combo-long-normal-front-v2.jpg", back: "/catalog/wrap-top/wrap-top-ivory-back-v4.jpg" },
-        "long:longer": { front: "/catalog/wrap-top/wrap-top-ivory-combo-long-longer-front-v2-nf.jpg", back: "/catalog/wrap-top/wrap-top-ivory-combo-long-longer-back-v3-nf.jpg" },
-        "short:longer": { front: "/catalog/wrap-top/wrap-top-ivory-combo-short-longer-front-v2-nf.jpg", back: "/catalog/wrap-top/wrap-top-ivory-combo-short-longer-back-v3-nf.jpg" },
+        "short:normal": { front: "/catalog/wrap-top/wrap-shirt-ivory-short-normal-front.jpg", back: "/catalog/wrap-top/wrap-shirt-ivory-short-normal-back.jpg" },
+        "short:longer": { front: "/catalog/wrap-top/wrap-shirt-ivory-short-longer-front.jpg", back: "/catalog/wrap-top/wrap-shirt-ivory-short-longer-back.jpg" },
+        "long:longer": { front: "/catalog/wrap-top/wrap-shirt-ivory-long-longer-front.jpg", back: "/catalog/wrap-top/wrap-shirt-ivory-long-longer-back.jpg" },
       },
       White: {
-        "long:normal": { front: "/catalog/wrap-top/wrap-top-white-combo-long-normal-front-v2-nf.jpg", back: "/catalog/wrap-top/wrap-top-white-back-v4-nf.jpg" },
-        "long:longer": { front: "/catalog/wrap-top/wrap-top-white-combo-long-longer-front-v2-nf.jpg", back: "/catalog/wrap-top/wrap-top-white-combo-long-longer-back-v3-nf.jpg" },
-        "short:longer": { front: "/catalog/wrap-top/wrap-top-white-combo-short-longer-front-v2-nf.jpg", back: "/catalog/wrap-top/wrap-top-white-combo-short-longer-back-v3-nf.jpg" },
+        "short:normal": { front: "/catalog/wrap-top/wrap-shirt-white-short-normal-front.jpg", back: "/catalog/wrap-top/wrap-shirt-white-short-normal-back.jpg" },
+        "short:longer": { front: "/catalog/wrap-top/wrap-shirt-white-short-longer-front.jpg", back: "/catalog/wrap-top/wrap-shirt-white-short-longer-back.jpg" },
+        "long:longer": { front: "/catalog/wrap-top/wrap-shirt-white-long-longer-front.jpg", back: "/catalog/wrap-top/wrap-shirt-white-long-longer-back.jpg" },
       },
       Navy: {
-        "long:normal": { front: "/catalog/wrap-top/wrap-top-navy-combo-long-normal-front-v2-nf.jpg", back: "/catalog/wrap-top/wrap-top-navy-back-v4-nf.jpg" },
-        "long:longer": { front: "/catalog/wrap-top/wrap-top-navy-combo-long-longer-front-v2-nf.jpg", back: "/catalog/wrap-top/wrap-top-navy-combo-long-longer-back-v4-nf.jpg" },
-        "short:longer": { front: "/catalog/wrap-top/wrap-top-navy-combo-short-longer-front-v2-nf.jpg", back: "/catalog/wrap-top/wrap-top-navy-combo-short-longer-back-v4-nf.jpg" },
+        "short:normal": { front: "/catalog/wrap-top/wrap-shirt-navy-short-normal-front.jpg", back: "/catalog/wrap-top/wrap-shirt-navy-short-normal-back.jpg" },
+        "short:longer": { front: "/catalog/wrap-top/wrap-shirt-navy-short-longer-front.jpg", back: "/catalog/wrap-top/wrap-shirt-navy-short-longer-back.jpg" },
+        "long:longer": { front: "/catalog/wrap-top/wrap-shirt-navy-long-longer-front.jpg", back: "/catalog/wrap-top/wrap-shirt-navy-long-longer-back.jpg" },
       },
       Burgundy: {
-        "long:normal": { front: "/catalog/wrap-top/wrap-top-burgundy-combo-long-normal-front-v2-nf.jpg", back: "/catalog/wrap-top/wrap-top-burgundy-back-v4-nf.jpg" },
-        "long:longer": { front: "/catalog/wrap-top/wrap-top-burgundy-combo-long-longer-front-v3-nf.jpg", back: "/catalog/wrap-top/wrap-top-burgundy-combo-long-longer-back-v3-nf.jpg" },
-        "short:longer": { front: "/catalog/wrap-top/wrap-top-burgundy-combo-short-longer-front-v2-nf.jpg", back: "/catalog/wrap-top/wrap-top-burgundy-combo-short-longer-back-v3-nf.jpg" },
+        "short:normal": { front: "/catalog/wrap-top/wrap-shirt-burgundy-short-normal-front.jpg", back: "/catalog/wrap-top/wrap-shirt-burgundy-short-normal-back.jpg" },
+        "short:longer": { front: "/catalog/wrap-top/wrap-shirt-burgundy-short-longer-front.jpg", back: "/catalog/wrap-top/wrap-shirt-burgundy-short-longer-back.jpg" },
+        "long:longer": { front: "/catalog/wrap-top/wrap-shirt-burgundy-long-longer-front.jpg", back: "/catalog/wrap-top/wrap-shirt-burgundy-long-longer-back.jpg" },
       },
     },
-    // The base photo is a short sleeve, not SHIRT_PARAMS' "long" default.
   },
   {
     slug: "pleated-trousers",

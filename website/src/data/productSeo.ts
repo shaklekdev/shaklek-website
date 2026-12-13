@@ -35,9 +35,9 @@ export const PRODUCT_SEO: Record<string, { title: string; description: string }>
       "Give warm-day dressing a polished finish with linen trousers and a tailored cuffed hem. Choose leg width and length, made to your measurements in the UAE.",
   },
   "wrap-top": {
-    title: "Linen Wrap Top for Women in Dubai",
+    title: "Asymmetric Linen Wrap Shirt for Women in Dubai",
     description:
-      "A linen wrap top with soft drape and a tie waist for easy warm-weather dressing. Choose sleeve and length options; made to your measurements in the UAE.",
+      "A 100% linen wrap shirt for women in Dubai, with asymmetric fronts, soft gathered folds at the left waist and an asymmetric hem. Made to measure in the UAE.",
   },
   "pleated-trousers": {
     title: "Pleated Linen Trousers for Women in Dubai",
