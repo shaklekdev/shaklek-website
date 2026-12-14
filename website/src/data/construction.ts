@@ -162,7 +162,7 @@ export const ITEM_CONSTRUCTION: Record<string, ConstructionNotes> = {
       { text: "Body cropped to the natural waist", view: "front" },
       { text: "Wide self-fabric tie band sewn into the SIDE SEAMS at the waist: it wraps flat across the back and ties in a simple knot at the front, ends hanging to about mid-thigh. Not a bow. Keep the ends no longer than that (fabric)", view: "front" },
       { text: "FULLY CLOSED back: plain, no cut-out, no opening; the under-bust seam continues across the back; the band passes flat over it with no knot", view: "back" },
-      { text: "Long sleeve: full, gathered into a buttoned cuff (several small buttons, as on the sample). Short sleeve: lightly gathered at the shoulder head, falling loose, fine narrow hem, NO band, NO cuff, NO elastic" },
+      { text: "Long sleeve: full, gathered into a buttoned cuff (the photos show ONE button per cuff; the founder's sample has several: founder to confirm before the first order). Short sleeve: lightly gathered at the shoulder head, falling loose, fine narrow hem, NO band, NO cuff, NO elastic" },
       { text: "No pockets, no buttons on the front" },
     ],
   },
