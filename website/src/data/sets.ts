@@ -39,7 +39,8 @@ export const SET_PERCENT_OFF = 25;
 
 // Which pieces count. By slug, not by category: a future top or trousers joins
 // the set price only when someone decides it should.
-export const SET_TOPS = ["oversized-shirt", "structured-blouse", "wrap-top", "utility-shirt"] as const;
+// HIGH-NECK TOP joined 2026-12-14 (founder: "ok pour 1"), same 549 so the set stays 876.
+export const SET_TOPS = ["oversized-shirt", "structured-blouse", "wrap-top", "utility-shirt", "high-neck-top"] as const;
 export const SET_BOTTOMS = ["wide-leg-trousers", "banded-trousers", "pleated-trousers", "cargo-trousers"] as const;
 
 // Fixed pairs, [dress, abaya]. Disjoint: each piece is in one pair only.
