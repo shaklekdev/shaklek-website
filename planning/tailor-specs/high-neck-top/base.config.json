@@ -1,0 +1,14 @@
+{ "name": "High-Neck Top",
+  "slug": "high-neck-top",
+  "defaultCombo": "long",
+  "order": { "fields": { "Size": "", "Colour": "", "Sleeve": "", "Fabric": "Linen" }, "notes": "Cut to her measurements · table on next pages · cropped at the waist · back CLOSED" },
+  "views": { "front": "v-front.png", "back": "v-back.png" },
+  "photos": { "front": "../../../website/public/catalog/high-neck-top/high-neck-top-white-front.jpg", "back": "../../../website/public/catalog/high-neck-top/high-neck-top-white-back.jpg" },
+  "details": [
+    { "file": "d-collar.png", "title": "Collar + keyhole", "sub": "high stand collar · keyhole slit · CLOSURE TO CONFIRM" },
+    { "file": "d-underbust.png", "title": "Under-bust seam", "sub": "bodice gathered into the seam · lower part to the waist" },
+    { "file": "d-knot.png", "title": "Tie band", "sub": "sewn into side seams · simple knot · ends to mid-thigh · NOT a bow" },
+    { "file": "d-cuff.png", "title": "Long sleeve cuff", "sub": "full sleeve gathered into cuff · 1 button" },
+    { "file": "d-short-sleeve.png", "title": "Short sleeve", "sub": "light gather at head · plain hem · NO band, NO cuff" },
+    { "file": "d-back.png", "title": "Back", "sub": "FULLY CLOSED · no cut-out · band flat across, no knot" } ],
+  "pattern": "pattern.jpg" }

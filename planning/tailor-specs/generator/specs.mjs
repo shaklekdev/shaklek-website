@@ -93,6 +93,17 @@ export const DESIGN = {
     ["Sleeve SHORT", "Sleeve end", "halfway down her upper arm, plain hem", ""],
     ["Sleeve LONG", "Sleeve end", "at her wrist bone, gathered into a 3 cm band = her wrist + 6 cm", ""],
   ],
+  // HIGH-NECK TOP, 2026-12-14: proposed, check on the first piece.
+  "high-neck-top": [
+    ["all", "Upper bodice", "her bust + 10 cm, gathered into the under-bust seam", ""],
+    ["all", "Under-bust seam", "ON her under-bust line, front and back", ""],
+    ["all", "Hem", "at her natural waist (cropped)", "at the side"],
+    ["all", "Keyhole", "from the collar down 12 cm, 2 cm wide at the middle", "fixed"],
+    ["all", "Stand collar", "4 cm high, = her neck + 2 cm; CLOSURE TO CONFIRM (founder)", ""],
+    ["all", "Tie band", "9 cm wide finished, sewn into BOTH side seams at the waist; each = her waist + 45 cm", "simple knot at front, ends to mid-thigh, NOT a bow"],
+    ["Sleeve LONG", "Sleeve", "full; gathered into a 5 cm cuff at her wrist bone, 1 button, cuff = her wrist + 4 cm", ""],
+    ["Sleeve SHORT", "Sleeve", "ends just above her elbow; light gather at the head; opening = her upper arm + 14 cm; NO band, NO cuff", ""],
+  ],
   "utility-shirt": [
     ["all", "Chest", "her bust + 12 cm", ""],
     ["all", "Chest pockets", "13 x 15 cm, top of pocket at her armpit level, flap 6 cm", "fixed size"],

@@ -83,11 +83,11 @@ const seg = CAT.slice(CAT.indexOf(`slug: "${slug}"`));
 const category = (seg.match(/category: "([A-Za-z]+)"/) || [])[1];
 {
   const ci = seg.slice(seg.indexOf("colorImages"), seg.indexOf("comboImages"));
-  const colour = /Navy:/.test(ci) ? "Navy" : "Ivory";
+  const colour = /Navy:/.test(ci) ? "Navy" : /Ivory:/.test(ci) ? "Ivory" : "White"; // White: High-Neck Top (white only)
   const baseFront = (ci.slice(ci.indexOf(colour + ":")).match(/front: "([^"]+)"/) || [])[1];
   const cc = seg.slice(seg.indexOf("comboImages"));
   const block = cc.slice(cc.indexOf(colour + ":"), cc.indexOf("},\n      },", cc.indexOf(colour + ":")) + 1);
-  const combos = [...block.matchAll(/"([a-z0-9]+:[a-z0-9]+)": \{ front: "([^"]+)"/g)].map((m) => [m[1], m[2]]);
+  const combos = [...block.matchAll(/"?([a-z0-9]+(?::[a-z0-9]+)?)"?: \{ front: "([^"]+)"/g)].map((m) => [m[1], m[2]]);
   const DEF = { Shirt: "long:normal", Pants: "straight:full", Dress: "round:maxi", Abaya: slug === "buttoned-abaya" ? "maxi:4" : "maxi:narrow" };
   const all = [[cfg.defaultCombo || DEF[category], baseFront], ...combos.filter(([k]) => k !== (cfg.defaultCombo || DEF[category]))];
   const NAMES = { long: "LONG SLEEVE", short: "SHORT SLEEVE", normal: "NORMAL LENGTH", longer: "LONGER", straight: "STRAIGHT LEG", wide: "WIDE", full: "FULL LENGTH", cropped: "CROPPED", round: "ROUND NECK", v: "V NECK", maxi: "MAXI", midi: "MIDI", narrow: "NARROW SLEEVE", "4": "4 CLOSURES", "5": "5 CLOSURES" };
