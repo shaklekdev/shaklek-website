@@ -5,7 +5,7 @@
 //
 // Run: npx tsx scripts/test-construction.mjs
 import { catalog, HIDDEN_SLUGS } from "../src/data/catalog.ts";
-import { SHIRT_PARAMS, PANTS_PARAMS, OVERSHIRT_PARAMS, SKIRT_PARAMS } from "../src/data/parameterSliders.ts";
+import { SHIRT_PARAMS, PANTS_PARAMS, OVERSHIRT_PARAMS, SKIRT_PARAMS, TOP_PARAMS } from "../src/data/parameterSliders.ts";
 import { ITEM_CONSTRUCTION, OPTION_CONSTRUCTION } from "../src/data/construction.ts";
 
 let fail = 0;
@@ -25,6 +25,8 @@ for (const [category, params] of [
   ["Shirt", OVERSHIRT_PARAMS],
   ["Pants", PANTS_PARAMS],
   ["Skirt", SKIRT_PARAMS],
+  // High-Neck Top: category Shirt, param set "Top" (sleeve only).
+  ["Shirt", TOP_PARAMS],
 ]) {
   for (const p of params) {
     for (const o of p.options) {

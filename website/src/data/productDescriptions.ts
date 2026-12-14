@@ -29,6 +29,8 @@ export const PRODUCT_INTRO: Record<string, string> = {
     "These linen trousers have a straight or wide leg and a cropped or full length. They fasten at the front with a zip and button, and are shaped at the back. A flat, turned-up cuff finishes each leg. The linen feels light and breathable.",
   "wrap-top":
     "This 100% linen shirt has a pointed collar and fronts that cross to the wearer’s left waist. Soft gathered folds sit there, and the shirt has a shaped waist and an asymmetric hem on both lengths. The linen softens with washing.",
+  "high-neck-top":
+    "This 100% linen top has a high stand collar, a front keyhole slit and a gathered seam under the bust. It is cropped to the waist, with a wide band that wraps around and ties at the front. Choose long sleeves with buttoned cuffs or loose short sleeves.",
   "pleated-trousers":
     "These linen trousers have a straight leg or a wide balloon shape, both narrowing towards the ankle, in a cropped or full length. Two deep pleats on each side shape the front, with roomy hips. They fasten with a zip and button. The linen feels breathable and soft.",
   "cargo-trousers":

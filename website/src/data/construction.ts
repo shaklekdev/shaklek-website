@@ -150,6 +150,22 @@ export const ITEM_CONSTRUCTION: Record<string, ConstructionNotes> = {
       { text: "No pockets. Unlined. Pre-wash the linen AND the zip tape (wash test at 30C before the first sale)", view: "front" },
     ],
   },
+  // Founder 2026-12-14, her own sample + the approved photos
+  // (catalog-archive/2026-12-13-new-top/). Closed back on purpose: her sample
+  // has an open back, the site version does not (founder).
+  "high-neck-top": {
+    silhouette: "Cropped linen top, high stand collar, front keyhole, gathered under the bust, wide tie band wrapped round the waist",
+    details: [
+      { text: "High stand collar closing at the throat (closure at the back of the collar: tailor to confirm, as on the sample)", view: "front" },
+      { text: "Narrow vertical keyhole slit at centre front, from the collar down to mid-chest, faced", view: "front" },
+      { text: "Horizontal seam just under the bust; the bodice above it is gathered into the seam", view: "front" },
+      { text: "Body cropped to the natural waist", view: "front" },
+      { text: "Wide self-fabric tie band sewn into the SIDE SEAMS at the waist: it wraps flat across the back and ties in a simple knot at the front, ends hanging to about mid-thigh. Not a bow. Keep the ends no longer than that (fabric)", view: "front" },
+      { text: "FULLY CLOSED back: plain, no cut-out, no opening; the under-bust seam continues across the back; the band passes flat over it with no knot", view: "back" },
+      { text: "Long sleeve: full, gathered into a buttoned cuff (several small buttons, as on the sample). Short sleeve: lightly gathered at the shoulder head, falling loose, fine narrow hem, NO band, NO cuff, NO elastic" },
+      { text: "No pockets, no buttons on the front" },
+    ],
+  },
   // Founder 2026-12-06 (planning/styling/design-knowledge.md §14).
   "zip-overshirt": {
     silhouette: "Relaxed linen overshirt, dropped shoulder, bloused body gathered at the hem, worn open",

@@ -454,6 +454,35 @@ const ALL_ITEMS: CatalogItem[] = [
     },
     defaultChanges: { sleeve_length: "short", garment_length: "longer" },
   },
+  // HIGH-NECK TOP, founder 2026-12-14 (her own design; images:
+  // catalog-archive/2026-12-13-new-top/, generated from her real sample).
+  // AED 549 = the shirt price (founder). Name checked against UAE autocomplete
+  // ("high neck top"); copy by GPT. Category "Shirt" for fit notes, fabric and
+  // the tech pack; its own sliders via paramSet "Top" (sleeve only, no length:
+  // it is cropped to the waist by design). WHITE ONLY for now (founder), shown
+  // with NAVY trousers (white on white merges). Closed back on the site
+  // (founder: her sample's open back does not fit the brand).
+  {
+    slug: "high-neck-top",
+    name: "High-Neck Top",
+    category: "Shirt",
+    paramSet: "Top",
+    price: 549,
+    descriptor: "High neck, tie waist",
+    badge: "NEW",
+    gradient: ["#f2ede4", "#e6e0d6"],
+    image: "/catalog/high-neck-top/high-neck-top-white-front.jpg",
+    backImage: "/catalog/high-neck-top/high-neck-top-white-back.jpg",
+    colorImages: {
+      White: { front: "/catalog/high-neck-top/high-neck-top-white-front.jpg", back: "/catalog/high-neck-top/high-neck-top-white-back.jpg" },
+    },
+    // "long" is the base photo (colorImages), never generated twice.
+    comboImages: {
+      White: {
+        short: { front: "/catalog/high-neck-top/high-neck-top-white-combo-short-front.jpg", back: "/catalog/high-neck-top/high-neck-top-white-combo-short-back.jpg" },
+      },
+    },
+  },
   // ZIP OVERSHIRT, founder 2026-12-06 (spec: planning/styling/design-knowledge.md
   // §14; images: catalog-archive/2026-12-06-zip-overshirt/). Category "Shirt"
   // for fit notes, fabric and the tech pack; its own sliders via paramSet

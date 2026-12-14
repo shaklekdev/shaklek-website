@@ -39,6 +39,11 @@ export const PRODUCT_SEO: Record<string, { title: string; description: string }>
     description:
       "A 100% linen wrap shirt for women in Dubai, with asymmetric fronts, soft gathered folds at the left waist and an asymmetric hem. Made to measure in the UAE.",
   },
+  "high-neck-top": {
+    title: "High Neck Linen Top for Women in Dubai",
+    description:
+      "A white 100% linen high neck top with a tie waist and your choice of long or short sleeves. Made to your measurements in the UAE, with free UAE delivery.",
+  },
   "pleated-trousers": {
     title: "Pleated Linen Trousers for Women in Dubai",
     description:

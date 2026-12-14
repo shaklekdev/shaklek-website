@@ -356,6 +356,25 @@ export const OVERSHIRT_PARAMS: SliderParam[] = [
   },
 ];
 
+// HIGH-NECK TOP (founder 2026-12-14). SLEEVE ONLY: the body is cropped to the
+// waist by design (the tie band sits on it), so there is no length option. The
+// values reuse the shirt's short/long, so the tech pack's option notes
+// ("Shirt:sleeve_length:*") apply unchanged. Photo key is just "long"/"short";
+// the default photo (colorImages) is long.
+export const TOP_PARAMS: SliderParam[] = [
+  {
+    name: "Sleeves",
+    type: "sleeve_length",
+    tier: "render",
+    options: [
+      { value: "short", text: "Short" },
+      { value: "long", text: "Long" },
+    ],
+    defaultIndex: 1,
+    labelFor: (text) => `${text} sleeves`,
+  },
+];
+
 // ZIP SKIRT (founder 2026-12-09). LENGTH is declared FIRST, so the photo key
 // reads `length:fit` ("midi:slim"). Midi = hem just below the knee, maxi = hem
 // just above the ankle; slim narrows toward the hem, straight falls as a column
@@ -412,6 +431,7 @@ export function paramsForCategory(key: string): SliderParam[] | null {
   if (key === "AbayaJacket") return ABAYA_JACKET_PARAMS;
   if (key === "Overshirt") return OVERSHIRT_PARAMS;
   if (key === "Skirt") return SKIRT_PARAMS;
+  if (key === "Top") return TOP_PARAMS;
   return null;
 }
 
