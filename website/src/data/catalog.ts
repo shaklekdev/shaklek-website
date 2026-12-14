@@ -918,6 +918,10 @@ export const COMPLETE_THE_LOOK: Record<string, string[]> = {
   // nothing competes with the zip (her 2026-10-11 rule, two sets of fastenings
   // fight). One-way: the tops' lists are full, in the order she set 2026-11-11.
   "zip-skirt": ["oversized-shirt", "structured-blouse", "open-abaya"],
+  // HIGH-NECK TOP, founder 2026-12-14 (fashion agent): tonal white. Relaxed
+  // first (high waist meets the cropped hem), Cuffed second (detail at the
+  // ankle, far from the knot). One-way: trouser lists stay as she set them.
+  "high-neck-top": ["wide-leg-trousers", "banded-trousers"],
 };
 
 export function completeTheLook(slug: string): CatalogItem[] {
