@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 2160
+PlayResY: 3840
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Plus Jakarta Sans ExtraBold,160,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,120,120,900,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.20,Cap,,0,0,0,,Please stop buying pants
+Dialogue: 0,0:00:01.20,0:00:02.65,Cap,,0,0,0,,and paying the tailor to fix them.
+Dialogue: 0,0:00:02.65,0:00:03.75,Cap,,0,0,0,,I used to do that too.
+Dialogue: 0,0:00:03.75,0:00:05.27,Cap,,0,0,0,,This is me trying 90%
+Dialogue: 0,0:00:05.27,0:00:06.42,Cap,,0,0,0,,of the ready-made pants.
+Dialogue: 0,0:00:06.42,0:00:07.80,Cap,,0,0,0,,They either fit my hips
+Dialogue: 0,0:00:07.80,0:00:08.45,Cap,,0,0,0,,or my waist,
+Dialogue: 0,0:00:08.45,0:00:10.50,Cap,,0,0,0,,but never both at the same time.
+Dialogue: 0,0:00:10.50,0:00:11.23,Cap,,0,0,0,,This is the reason
+Dialogue: 0,0:00:11.23,0:00:12.47,Cap,,0,0,0,,why I created Shaklek,
+Dialogue: 0,0:00:12.47,0:00:13.27,Cap,,0,0,0,,so you don't have
+Dialogue: 0,0:00:13.27,0:00:14.66,Cap,,0,0,0,,to pay twice anymore.
+Dialogue: 0,0:00:14.66,0:00:15.81,Cap,,0,0,0,,Shaklek pants are made
+Dialogue: 0,0:00:15.81,0:00:17.15,Cap,,0,0,0,,to your true measurements.
+Dialogue: 0,0:00:17.15,0:00:19.05,Cap,,0,0,0,,You choose the fit, length
+Dialogue: 0,0:00:19.05,0:00:20.20,Cap,,0,0,0,,and every single detail
+Dialogue: 0,0:00:20.20,0:00:21.50,Cap,,0,0,0,,that makes you feel like yourself
+Dialogue: 0,0:00:21.50,0:00:22.27,Cap,,0,0,0,,without having
+Dialogue: 0,0:00:22.27,0:00:23.46,Cap,,0,0,0,,to pay twice anymore.
+Dialogue: 0,0:00:23.46,0:00:25.28,Cap,,0,0,0,,And you don't even have to move.
+Dialogue: 0,0:00:25.28,0:00:26.20,Cap,,0,0,0,,We take your measurements
+Dialogue: 0,0:00:26.20,0:00:28.10,Cap,,0,0,0,,online or at home in Dubai,
+Dialogue: 0,0:00:28.10,0:00:29.18,Cap,,0,0,0,,because we believe
+Dialogue: 0,0:00:29.18,0:00:30.85,Cap,,0,0,0,,that women shouldn't fit fashion.
+Dialogue: 0,0:00:30.85,0:00:32.09,Cap,,0,0,0,,Fashion should fit us.
+Dialogue: 0,0:00:32.09,0:00:32.65,Cap,,0,0,0,,Comment FIT
+Dialogue: 0,0:00:32.65,0:00:33.70,Cap,,0,0,0,,to get our free guide
+Dialogue: 0,0:00:33.70,0:00:35.20,Cap,,0,0,0,,to pants that fit your body type.

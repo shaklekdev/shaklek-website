@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 2160
+PlayResY: 3840
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Plus Jakarta Sans ExtraBold,160,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,120,120,900,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.20,Cap,,0,0,0,,Please stop buying pants
+Dialogue: 0,0:00:01.20,0:00:02.64,Cap,,0,0,0,,and paying the tailor to fix them.
+Dialogue: 0,0:00:02.64,0:00:04.02,Cap,,0,0,0,,They either fit my hips
+Dialogue: 0,0:00:04.02,0:00:04.67,Cap,,0,0,0,,or my waist,
+Dialogue: 0,0:00:04.67,0:00:06.55,Cap,,0,0,0,,but never both at the same time.
+Dialogue: 0,0:00:06.55,0:00:07.28,Cap,,0,0,0,,This is the reason
+Dialogue: 0,0:00:07.28,0:00:08.52,Cap,,0,0,0,,why I created Shaklek,
+Dialogue: 0,0:00:08.52,0:00:09.32,Cap,,0,0,0,,so you don't have
+Dialogue: 0,0:00:09.32,0:00:10.67,Cap,,0,0,0,,to pay twice anymore.
+Dialogue: 0,0:00:10.67,0:00:12.57,Cap,,0,0,0,,You choose the fit, length
+Dialogue: 0,0:00:12.57,0:00:13.72,Cap,,0,0,0,,and every single detail
+Dialogue: 0,0:00:13.72,0:00:15.13,Cap,,0,0,0,,that makes you feel like yourself
+Dialogue: 0,0:00:15.13,0:00:15.69,Cap,,0,0,0,,Comment FIT
+Dialogue: 0,0:00:15.69,0:00:16.74,Cap,,0,0,0,,to get our free guide
+Dialogue: 0,0:00:16.74,0:00:18.24,Cap,,0,0,0,,to pants that fit your body type.

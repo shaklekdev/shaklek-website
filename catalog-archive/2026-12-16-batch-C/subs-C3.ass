@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 2160
+PlayResY: 3840
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Plus Jakarta Sans ExtraBold,160,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,120,120,900,1
+Style: CapHi,Plus Jakarta Sans ExtraBold,160,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,120,120,1350,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.30,Cap,,0,0,0,,My clothes felt like plastic
+Dialogue: 0,0:00:01.30,0:00:02.80,Cap,,0,0,0,,because they actually were.
+Dialogue: 0,0:00:02.80,0:00:03.10,Cap,,0,0,0,,The smell stayed
+Dialogue: 0,0:00:03.10,0:00:04.85,Cap,,0,0,0,,sometimes even after washing.
+Dialogue: 0,0:00:04.85,0:00:05.50,Cap,,0,0,0,,I had acne
+Dialogue: 0,0:00:05.50,0:00:06.40,Cap,,0,0,0,,on my back,
+Dialogue: 0,0:00:06.40,0:00:07.00,Cap,,0,0,0,,on my chest,
+Dialogue: 0,0:00:07.00,0:00:08.42,Cap,,0,0,0,,and all of this made me
+Dialogue: 0,0:00:08.42,0:00:09.60,Cap,,0,0,0,,look closely to everything
+Dialogue: 0,0:00:09.60,0:00:10.64,Cap,,0,0,0,,that touched my skin
+Dialogue: 0,0:00:10.64,0:00:11.58,Cap,,0,0,0,,day and night.
+Dialogue: 0,0:00:11.58,0:00:12.42,Cap,,0,0,0,,So I discovered that
+Dialogue: 0,0:00:12.42,0:00:13.30,Cap,,0,0,0,,most of my clothes
+Dialogue: 0,0:00:13.30,0:00:14.76,CapHi,,0,0,0,,are made out of polyester,
+Dialogue: 0,0:00:14.76,0:00:16.26,CapHi,,0,0,0,,same as this plastic bag,
+Dialogue: 0,0:00:16.26,0:00:18.00,CapHi,,0,0,0,,even the most expensive ones.
+Dialogue: 0,0:00:18.00,0:00:18.86,Cap,,0,0,0,,Polyester is plastic.
+Dialogue: 0,0:00:18.86,0:00:19.84,Cap,,0,0,0,,It traps the heat,
+Dialogue: 0,0:00:19.84,0:00:20.40,Cap,,0,0,0,,the sweat,
+Dialogue: 0,0:00:20.40,0:00:21.90,Cap,,0,0,0,,and is made out of petroleum.
+Dialogue: 0,0:00:21.90,0:00:22.82,Cap,,0,0,0,,This is not supposed
+Dialogue: 0,0:00:22.82,0:00:24.34,Cap,,0,0,0,,to be touching your skin.
+Dialogue: 0,0:00:24.34,0:00:25.20,Cap,,0,0,0,,Linen, on the other hand,
+Dialogue: 0,0:00:25.20,0:00:26.88,Cap,,0,0,0,,has been used as the main fabric
+Dialogue: 0,0:00:26.88,0:00:28.50,Cap,,0,0,0,,for underwear for centuries.
+Dialogue: 0,0:00:28.50,0:00:29.66,Cap,,0,0,0,,The problem was
+Dialogue: 0,0:00:29.66,0:00:30.50,Cap,,0,0,0,,I couldn't find linen
+Dialogue: 0,0:00:30.50,0:00:31.80,Cap,,0,0,0,,that was quite my style
+Dialogue: 0,0:00:31.80,0:00:33.02,Cap,,0,0,0,,or felt like myself.
+Dialogue: 0,0:00:33.02,0:00:34.46,Cap,,0,0,0,,So I created Shaklek,
+Dialogue: 0,0:00:34.46,0:00:35.88,Cap,,0,0,0,,100% natural linen
+Dialogue: 0,0:00:35.88,0:00:37.30,Cap,,0,0,0,,made to your true measurements
+Dialogue: 0,0:00:37.30,0:00:39.62,Cap,,0,0,0,,and customizable to your own taste.
+Dialogue: 0,0:00:39.62,0:00:40.46,Cap,,0,0,0,,Choose the fit,
+Dialogue: 0,0:00:40.46,0:00:40.95,Cap,,0,0,0,,the length,
+Dialogue: 0,0:00:40.95,0:00:41.92,Cap,,0,0,0,,and every single detail
+Dialogue: 0,0:00:41.92,0:00:43.42,Cap,,0,0,0,,that makes you feel like yourself.
+Dialogue: 0,0:00:43.42,0:00:44.50,Cap,,0,0,0,,Because we truly believe
+Dialogue: 0,0:00:44.50,0:00:46.14,Cap,,0,0,0,,that women shouldn't fit fashion.
+Dialogue: 0,0:00:46.14,0:00:46.94,Cap,,0,0,0,,Fashion should fit us.
+Dialogue: 0,0:00:46.94,0:00:48.40,Cap,,0,0,0,,And after a long hot day
+Dialogue: 0,0:00:48.40,0:00:49.76,Cap,,0,0,0,,in Dubai, your shirt
+Dialogue: 0,0:00:49.76,0:00:50.92,Cap,,0,0,0,,still feels fresh.
+Dialogue: 0,0:00:50.92,0:00:51.78,Cap,,0,0,0,,No itchiness,
+Dialogue: 0,0:00:51.78,0:00:52.40,Cap,,0,0,0,,no smell
+Dialogue: 0,0:00:52.40,0:00:53.95,Cap,,0,0,0,,and no plastic feeling.
+Dialogue: 0,0:00:53.95,0:00:54.52,Cap,,0,0,0,,Comment LINEN
+Dialogue: 0,0:00:54.52,0:00:55.56,Cap,,0,0,0,,and get our free guide
+Dialogue: 0,0:00:55.56,0:00:57.40,Cap,,0,0,0,,to shirts that fit your body type.

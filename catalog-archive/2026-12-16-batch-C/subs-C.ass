@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 2160
+PlayResY: 3840
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Plus Jakarta Sans ExtraBold,160,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,120,120,900,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.75,Cap,,0,0,0,,My clothes felt like plastic
+Dialogue: 0,0:00:01.75,0:00:02.90,Cap,,0,0,0,,because they actually were.
+Dialogue: 0,0:00:02.90,0:00:03.60,Cap,,0,0,0,,The smell stayed
+Dialogue: 0,0:00:03.60,0:00:05.25,Cap,,0,0,0,,sometimes even after washing.
+Dialogue: 0,0:00:05.25,0:00:06.02,Cap,,0,0,0,,I had acne
+Dialogue: 0,0:00:06.02,0:00:06.55,Cap,,0,0,0,,on my back,
+Dialogue: 0,0:00:06.55,0:00:07.48,Cap,,0,0,0,,on my chest,
+Dialogue: 0,0:00:07.48,0:00:08.90,Cap,,0,0,0,,and all of this made me
+Dialogue: 0,0:00:08.90,0:00:10.12,Cap,,0,0,0,,look closely to everything
+Dialogue: 0,0:00:10.12,0:00:11.15,Cap,,0,0,0,,that touched my skin
+Dialogue: 0,0:00:11.15,0:00:11.96,Cap,,0,0,0,,day and night.
+Dialogue: 0,0:00:11.96,0:00:12.93,Cap,,0,0,0,,So I discovered that
+Dialogue: 0,0:00:12.93,0:00:13.80,Cap,,0,0,0,,most of my clothes
+Dialogue: 0,0:00:13.80,0:00:15.26,Cap,,0,0,0,,are made out of polyester,
+Dialogue: 0,0:00:15.26,0:00:16.77,Cap,,0,0,0,,same as this plastic bag,
+Dialogue: 0,0:00:16.77,0:00:18.22,Cap,,0,0,0,,even the most expensive ones.
+Dialogue: 0,0:00:18.22,0:00:19.30,Cap,,0,0,0,,Polyester is plastic.
+Dialogue: 0,0:00:19.30,0:00:20.32,Cap,,0,0,0,,It traps the heat,
+Dialogue: 0,0:00:20.32,0:00:20.95,Cap,,0,0,0,,the sweat,
+Dialogue: 0,0:00:20.95,0:00:22.55,Cap,,0,0,0,,and is made out of petroleum.
+Dialogue: 0,0:00:22.55,0:00:23.63,Cap,,0,0,0,,This is not supposed
+Dialogue: 0,0:00:23.63,0:00:24.75,Cap,,0,0,0,,to be touching your skin.
+Dialogue: 0,0:00:24.75,0:00:25.95,Cap,,0,0,0,,Linen, on the other hand,
+Dialogue: 0,0:00:25.95,0:00:27.69,Cap,,0,0,0,,has been used as the main fabric
+Dialogue: 0,0:00:27.69,0:00:29.30,Cap,,0,0,0,,for underwear for centuries.
+Dialogue: 0,0:00:29.30,0:00:30.13,Cap,,0,0,0,,The problem was
+Dialogue: 0,0:00:30.13,0:00:31.73,Cap,,0,0,0,,I couldn't find linen that was
+Dialogue: 0,0:00:31.73,0:00:32.38,Cap,,0,0,0,,my style,
+Dialogue: 0,0:00:32.38,0:00:33.05,Cap,,0,0,0,,my taste,
+Dialogue: 0,0:00:33.05,0:00:34.18,Cap,,0,0,0,,or felt like myself.
+Dialogue: 0,0:00:34.18,0:00:35.65,Cap,,0,0,0,,So I created Shaklek,
+Dialogue: 0,0:00:35.65,0:00:37.06,Cap,,0,0,0,,100% natural linen
+Dialogue: 0,0:00:37.06,0:00:38.63,Cap,,0,0,0,,made to your true measurements.
+Dialogue: 0,0:00:38.63,0:00:39.40,Cap,,0,0,0,,You choose
+Dialogue: 0,0:00:39.40,0:00:39.83,Cap,,0,0,0,,the fit,
+Dialogue: 0,0:00:39.83,0:00:40.45,Cap,,0,0,0,,the length
+Dialogue: 0,0:00:40.45,0:00:41.45,Cap,,0,0,0,,and every single detail
+Dialogue: 0,0:00:41.45,0:00:42.91,Cap,,0,0,0,,that makes you feel like yourself.
+Dialogue: 0,0:00:42.91,0:00:44.03,Cap,,0,0,0,,Because we truly believe
+Dialogue: 0,0:00:44.03,0:00:45.65,Cap,,0,0,0,,that women shouldn't fit fashion.
+Dialogue: 0,0:00:45.65,0:00:46.50,Cap,,0,0,0,,Fashion should fit us.
+Dialogue: 0,0:00:46.50,0:00:47.93,Cap,,0,0,0,,And after a long hot day
+Dialogue: 0,0:00:47.93,0:00:49.29,Cap,,0,0,0,,in Dubai, your shirt
+Dialogue: 0,0:00:49.29,0:00:50.65,Cap,,0,0,0,,still feels fresh.
+Dialogue: 0,0:00:50.65,0:00:51.45,Cap,,0,0,0,,No itchiness,
+Dialogue: 0,0:00:51.45,0:00:52.27,Cap,,0,0,0,,no smell
+Dialogue: 0,0:00:52.27,0:00:53.25,Cap,,0,0,0,,and no plastic feeling.
+Dialogue: 0,0:00:53.25,0:00:54.09,Cap,,0,0,0,,Comment LINEN
+Dialogue: 0,0:00:54.09,0:00:55.37,Cap,,0,0,0,,and get our free guide
+Dialogue: 0,0:00:55.37,0:00:57.02,Cap,,0,0,0,,to shirts that fit your body type.
