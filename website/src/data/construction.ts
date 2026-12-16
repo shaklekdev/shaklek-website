@@ -156,7 +156,7 @@ export const ITEM_CONSTRUCTION: Record<string, ConstructionNotes> = {
   "high-neck-top": {
     silhouette: "Cropped linen top, high stand collar, front keyhole, gathered under the bust, wide tie band wrapped round the waist",
     details: [
-      { text: "High stand collar closing at the throat (closure at the back of the collar: tailor to confirm, as on the sample)", view: "front" },
+      { text: "High stand collar closing at the back of the neck with one button and a fabric loop", view: "front" },
       { text: "Narrow vertical keyhole slit at centre front, from the collar down to mid-chest, faced", view: "front" },
       { text: "Horizontal seam just under the bust; the bodice above it is gathered into the seam", view: "front" },
       { text: "Body cropped to the natural waist", view: "front" },

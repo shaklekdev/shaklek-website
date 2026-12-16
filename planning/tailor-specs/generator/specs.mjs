@@ -99,7 +99,7 @@ export const DESIGN = {
     ["all", "Under-bust seam", "ON her under-bust line, front and back", ""],
     ["all", "Hem", "at her natural waist (cropped)", "at the side"],
     ["all", "Keyhole", "from the collar down 12 cm, 2 cm wide at the middle", "fixed"],
-    ["all", "Stand collar", "4 cm high, = her neck + 2 cm; CLOSURE TO CONFIRM (founder)", ""],
+    ["all", "Stand collar", "4 cm high, = her neck + 2 cm; closes at the BACK with ONE button + fabric loop (founder 2026-12-16)", ""],
     ["all", "Tie band", "9 cm wide finished, sewn into BOTH side seams at the waist; each = her waist + 45 cm", "simple knot at front, ends to mid-thigh, NOT a bow"],
     ["Sleeve LONG", "Sleeve", "full; gathered into a 5 cm cuff at her wrist bone, 1 button, cuff = her wrist + 4 cm", ""],
     ["Sleeve SHORT", "Sleeve", "ends just above her elbow; light gather at the head; opening = her upper arm + 14 cm; NO band, NO cuff", ""],

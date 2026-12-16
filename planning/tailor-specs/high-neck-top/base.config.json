@@ -5,7 +5,7 @@
   "views": { "front": "v-front.png", "back": "v-back.png" },
   "photos": { "front": "../../../website/public/catalog/high-neck-top/high-neck-top-white-front.jpg", "back": "../../../website/public/catalog/high-neck-top/high-neck-top-white-back.jpg" },
   "details": [
-    { "file": "d-collar.png", "title": "Collar + keyhole", "sub": "high stand collar · keyhole slit · CLOSURE TO CONFIRM" },
+    { "file": "d-collar.png", "title": "Collar + keyhole", "sub": "high stand collar · keyhole slit · button + loop at the back" },
     { "file": "d-underbust.png", "title": "Under-bust seam", "sub": "bodice gathered into the seam · lower part to the waist" },
     { "file": "d-knot.png", "title": "Tie band", "sub": "sewn into side seams · simple knot · ends to mid-thigh · NOT a bow" },
     { "file": "d-cuff.png", "title": "Long sleeve cuff", "sub": "full sleeve gathered into cuff · 1 button" },

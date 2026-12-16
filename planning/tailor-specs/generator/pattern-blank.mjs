@@ -93,14 +93,14 @@ const TOPS = {
     ["TIE ×2", "self fabric", "M 0,0 L 60,0 L 60,2.5 L 0,2.5 Z"],
   ]},
   // HIGH-NECK TOP, 2026-12-14. Cropped: under-bust seam, lower bodice to the
-  // waist, tie band sewn into the side seams. Collar closure TO CONFIRM.
+  // waist, tie band sewn into the side seams. Collar: button + loop at the back (founder 2026-12-16).
   "high-neck-top": { title: "HIGH-NECK TOP", pieces: [
     ["UPPER FRONT ×1", "on fold · keyhole · gathered at bottom", "M 0,3.5 Q 4.5,3.5 6.5,0 L 20,2.5 Q 19,10 20,13 Q 22,16 25,16 L 25,30 L 0,30 Z", "fold"],
     ["UPPER BACK ×1", "on fold · plain, CLOSED · gathered", "M 0,1.5 Q 4.5,1.5 6.5,0 L 20,2.5 Q 19,10 20,13 Q 22,16 25,16 L 25,30 L 0,30 Z", "fold"],
     ["LOWER FRONT + LOWER BACK", "on fold · under-bust to waist", "M 0,0 L 20,0 L 19.5,9 L 0,9 Z", "fold"],
     ["SLEEVE ×2", "LONG: gathered head + wrist", "M -20,14 Q -12,-1 0,-1 Q 12,-1 20,14 L 16,56 L -16,56 Z"],
     ["SLEEVE ×2", "SHORT: light gather at head · plain hem", "M -20,14 Q -12,-1 0,-1 Q 12,-1 20,14 L 21,26 L -21,26 Z"],
-    ["STAND COLLAR ×2", "on fold · closure TO CONFIRM", "M 0,0 Q 10,0 18,-0.8 L 17.6,3.2 Q 10,4.2 0,4 Z", "fold"],
+    ["STAND COLLAR ×2", "button + loop at the back", "M 0,0 Q 10,0 18,-0.8 L 17.6,3.2 Q 10,4.2 0,4 Z", "fold"],
     ["CUFF ×2 (long sleeve)", "1 button", "M 0,0 L 22,0 L 22,5 L 0,5 Z"],
     ["TIE BAND ×2", "doubled · into side seams", "M 0,0 L 60,0 L 60,9 L 0,9 Z"],
     ["KEYHOLE FACING ×1", "", "M 0,0 L 7,0 L 7,16 L 0,16 Z"],
