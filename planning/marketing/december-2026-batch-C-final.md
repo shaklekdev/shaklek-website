@@ -787,4 +787,5 @@ In the edit, use plastic-shredding footage (Pexels 3196563) over line 6 ('Polyes
 
 ## Update 2026-12-16 (founder): retargeting static = White High-Neck Top, HER REAL PHOTO
 Same layout and lines as 2026-12-02; photo = founder's IMG_7154 (front, band knotted at the front), swatch = public/fabric/linen-white.jpg, "OUR WHITE LINEN", "HIGH-NECK TOP · AED 549". Final: catalog-archive/2026-12-16-batch-C-static/retarget/batch-C-retarget-high-neck-FINAL-4x5.jpg. Catalog-photo version in retarget/rejected/. 9:16 not made yet.
+UPDATE same day (founder): photo = uncropped IMG_7154 (lips visible, eyes out); both list prices "HIGH-NECK TOP · AED 549 / RELAXED TROUSERS · AED 619" + box "THE SET PRIVILEGE / AED 876 if bought together" (her wording; no "Bought separately", no "instead of": DET permit). Ads agent: OK on prices; retargeting waits for phase 2 (founder 12-02 "no early retargeting") unless she decides otherwise; link /design/high-neck-top?color=White.
 Batch A "Made only for you" stays the navy CUFFED TROUSERS version (founder preferred it to Relaxed, both catalog and her real photos; those tries in retarget/rejected/).
