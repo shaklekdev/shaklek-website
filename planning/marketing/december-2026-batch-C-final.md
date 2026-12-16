@@ -778,3 +778,9 @@ C is filmed in the BURGUNDY linen set (wide-leg trousers + new "Draped Top", nam
 In the edit, use plastic-shredding footage (Pexels 3196563) over line 6 ('Polyester is plastic...') and flax/weaving clips around 'We make clothes only from 100% linen'. See december-2026-ad-plastic-reel.md.
 
 ## Update 2026-12-06 (founder): acne/smell swap tried then REVERTED: smell pairs with the plastic bag, acne leads into "what touched my skin" and is the peak just before the turn. Order stays plastic -> smell -> acne -> skin.
+
+## Update 2026-12-16 (founder): comparison static now uses HER REAL PHOTOS, replaces the AI version
+- Left = founder in her black top, label **100% polyester** (founder confirmed). Right = founder in the WHITE linen **High-Neck Top**. Front views only (her sample's open back is not what we sell). Cropped at the hips, mouth visible, eyes out ("a real person, not AI"). Light background blur + same small brightness lift on both, nothing else.
+- Text unchanged from 2026-12-02, **including "ONE DESIGN FOR ALL | CUSTOMISED TO YOUR TASTE"** (founder kept it; GPT size-based alternatives rejected: this ad is about the material).
+- Layout A chosen (less trousers). Final: `catalog-archive/2026-12-16-batch-C-static/batch-C-most-brands-vs-shaklek-FINAL-4x5.jpg` (+ HTML and panes; working copy in brand-assets/ads-2026-12/batch-C-statics/synthetic-vs-shaklek-founder-a.*). Alternatives in `rejected/`.
+- Ads agent: REPLACE, not a 4th creative (Decision log 2026-12-16). Link proposed: /design/high-neck-top, founder OK still pending. 9:16 export still to do.
