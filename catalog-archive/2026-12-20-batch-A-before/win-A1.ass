@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 2160
+PlayResY: 3840
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Plus Jakarta Sans ExtraBold,160,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,120,120,900,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.75,0:00:05.27,Cap,,0,0,0,,This is me trying 90%
+Dialogue: 0,0:00:05.27,0:00:06.42,Cap,,0,0,0,,of the ready-made pants.
+Dialogue: 0,0:00:06.42,0:00:07.80,Cap,,0,0,0,,They either fit my hips
+Dialogue: 0,0:00:07.80,0:00:08.42,Cap,,0,0,0,,or my waist,
