@@ -41,11 +41,35 @@ export function track(event: string, params?: Record<string, unknown>, eventId?:
     // honoured immediately rather than until the next navigation.
     // marketingAllowed() reads guarded storage and cannot throw, so rule 1
     // still holds.
-    if (!marketingAllowed()) return;
+    send(event, params ?? {}, eventId, 0);
+  } catch {
+    // Deliberately swallowed. See rule 1.
+  }
+}
+
+// ⚠️ FIRST-PAINT EVENTS WERE BEING DROPPED (found 2026-12-20, Events Manager:
+// PageView arriving hourly, ViewContent/AddToCart last seen 17 days earlier,
+// Purchase never). <MetaPixel> only mounts its <Script> after a consent effect
+// and `afterInteractive`, so on a FRESH page load -- exactly what an ad click
+// is -- window.fbq does not exist yet when the product page's ViewContent
+// effect (and the order-confirmed Purchase effect) runs, and the old early
+// `return` threw the event away. Only client-side navigations, where fbq was
+// already loaded, ever reached Meta. So: wait for fbq, briefly, then give up.
+// Consent is re-checked on every attempt so a refusal in between still wins.
+const RETRY_MS = 250;
+const MAX_TRIES = 40; // ~10 s, longer than the script ever takes to appear
+
+function send(event: string, params: Record<string, unknown>, eventId: string | undefined, tries: number) {
+  try {
+    if (!pixelEnabled || !marketingAllowed()) return;
     const f = fbq();
-    if (!f) return;
-    // eventID lets Meta drop the server (Conversions API) copy of the same event.
-    f("track", event, params ?? {}, eventId ? { eventID: eventId } : undefined);
+    if (f) {
+      // eventID lets Meta drop the server (Conversions API) copy of the same event.
+      f("track", event, params, eventId ? { eventID: eventId } : undefined);
+      return;
+    }
+    if (tries >= MAX_TRIES) return;
+    window.setTimeout(() => send(event, params, eventId, tries + 1), RETRY_MS);
   } catch {
     // Deliberately swallowed. See rule 1.
   }
