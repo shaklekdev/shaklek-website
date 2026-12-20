@@ -100,6 +100,18 @@ export default function CustomizeParameters({
   }
 
   const [view, setView] = useState<"front" | "back">("front");
+  // Full-screen zoom (founder 2026-12-20: "customers can't even zoom").
+  // Tap the photo to open; tap inside to switch 1x / 2.5x; pinch also works.
+  const [zoomOpen, setZoomOpen] = useState(false);
+  const [zoomed, setZoomed] = useState(false);
+  useEffect(() => {
+    if (!zoomOpen) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setZoomOpen(false); };
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", onKey);
+    return () => { document.body.style.overflow = prev; window.removeEventListener("keydown", onKey); };
+  }, [zoomOpen]);
   const activeImage = view === "back" && previewBackImage ? previewBackImage : previewImage;
   const canSlide = Boolean(previewBackImage);
   const touchStartX = useRef(0);
@@ -262,7 +274,7 @@ export default function CustomizeParameters({
           own sticky column, exactly as before. */}
       <div
         ref={photoRef}
-        className="design-stage-photo relative -mx-4 touch-pan-y select-none overflow-hidden bg-surface-2 sm:mx-0 lg:mx-auto lg:aspect-[2/3] lg:w-full lg:bg-white"
+        className="design-stage-photo relative -mx-4 touch-pan-y touch-pinch-zoom select-none overflow-hidden bg-surface-2 sm:mx-0 lg:mx-auto lg:aspect-[2/3] lg:w-full lg:bg-white"
         style={
           activeImage
             ? undefined
@@ -294,13 +306,41 @@ export default function CustomizeParameters({
             onLoad={warmOnIdle}
           />
         )}
+        {activeImage && (
+          <button
+            type="button"
+            aria-label="Zoom the photo"
+            onClick={() => { setZoomed(false); setZoomOpen(true); }}
+            className="absolute inset-0 z-[1] cursor-zoom-in"
+          />
+        )}
+        {zoomOpen && activeImage && (
+          <div role="dialog" aria-modal="true" aria-label="Zoomed photo" className="fixed inset-0 z-[80] overflow-auto bg-white" style={{ touchAction: "pan-x pan-y pinch-zoom" }}>
+            <button
+              type="button"
+              onClick={() => setZoomed((z) => !z)}
+              aria-label={zoomed ? "Zoom out" : "Zoom in"}
+              className={`relative block ${zoomed ? "h-[250vh] w-[250vw] cursor-zoom-out" : "h-full w-full cursor-zoom-in"}`}
+            >
+              <Image src={activeImage} alt="" fill sizes={zoomed ? "250vw" : "100vw"} className="object-contain" draggable={false} />
+            </button>
+            <button
+              type="button"
+              aria-label="Close"
+              onClick={() => setZoomOpen(false)}
+              className="fixed top-4 right-4 z-[81] flex h-11 w-11 items-center justify-center rounded-full bg-white/90 text-2xl leading-none text-text shadow-[var(--shadow)]"
+            >
+              ×
+            </button>
+          </div>
+        )}
         {canSlide && (
           <>
             <button
               aria-label="Show front"
               onClick={() => setView("front")}
               /* before:-inset-1: 36px arrow, 44px tap target -- founder review 2026-11-11. */
-              className={`absolute top-1/2 left-3 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-white/85 text-text shadow-[var(--shadow)] backdrop-blur-sm transition-opacity before:absolute before:-inset-1 before:content-[''] hover:bg-white ${
+              className={`absolute top-1/2 left-3 z-[2] flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-white/85 text-text shadow-[var(--shadow)] backdrop-blur-sm transition-opacity before:absolute before:-inset-1 before:content-[''] hover:bg-white ${
                 view === "front" ? "pointer-events-none opacity-0" : "opacity-100"
               }`}
             >
@@ -309,7 +349,7 @@ export default function CustomizeParameters({
             <button
               aria-label="Show back"
               onClick={() => setView("back")}
-              className={`absolute top-1/2 right-3 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-white/85 text-text shadow-[var(--shadow)] backdrop-blur-sm transition-opacity before:absolute before:-inset-1 before:content-[''] hover:bg-white ${
+              className={`absolute top-1/2 right-3 z-[2] flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-white/85 text-text shadow-[var(--shadow)] backdrop-blur-sm transition-opacity before:absolute before:-inset-1 before:content-[''] hover:bg-white ${
                 view === "back" ? "pointer-events-none opacity-0" : "opacity-100"
               }`}
             >
@@ -489,7 +529,7 @@ export default function CustomizeParameters({
                       return (
                         <label
                           key={option.value}
-                          className={`flex min-h-11 cursor-pointer items-center justify-center border px-1 py-2 text-center lg:px-2 text-xs transition-colors focus-within:ring-2 focus-within:ring-accent focus-within:ring-offset-1 lg:min-h-0 lg:py-1.5 lg:text-[11px] ${
+                          className={`flex min-h-9 cursor-pointer items-center justify-center border px-1 py-1.5 text-center lg:px-2 text-xs transition-colors focus-within:ring-2 focus-within:ring-accent focus-within:ring-offset-1 lg:min-h-0 lg:py-1.5 lg:text-[11px] ${
                             selected
                               ? "border-text bg-text text-white"
                               : "border-border bg-white text-text-2 hover:border-border-strong hover:text-text"

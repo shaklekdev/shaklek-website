@@ -549,7 +549,6 @@ export default function DesignCustomizer({ item }: { item: CatalogItem }) {
                   </svg>
                 </button>
               </p>
-              {setLine ? <div className="mt-3 lg:hidden">{setLine}</div> : null}
               </>
             }
             spec={spec}
@@ -593,6 +592,11 @@ export default function DesignCustomizer({ item }: { item: CatalogItem }) {
           Sizing &amp; more details
           <span aria-hidden="true" className="text-lg leading-none text-text-3">&rsaquo;</span>
         </button>
+        {/* PHONES: the set offer sits BELOW the buy row (founder 2026-12-20, on
+            her phone from the ad: "the options and offers are bigger than the
+            product itself"). It used to sit between the name and the options,
+            and every pixel it took came out of the photo. */}
+        {setLine ? <div className="mt-4 lg:hidden">{setLine}</div> : null}
 
         {/* Below lg this whole block is the bottom sheet; from lg it is the
             same block in the page it always was (the wrapper carries the old

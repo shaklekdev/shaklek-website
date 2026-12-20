@@ -46,7 +46,7 @@ export default function FabricColorPicker({
        on the first screen with the photo (founder ok 2026-11-18). The name
        may wrap onto two lines ("Burgundy, sold out"); the swatches never wrap
        and never shrink. Desktop keeps the name above the swatches. */
-    <div className="mt-2 flex min-h-11 items-center gap-3 lg:mt-5 lg:block lg:min-h-0">
+    <div className="mt-2 flex min-h-9 items-center gap-3 lg:mt-5 lg:block lg:min-h-0">
       {/* THE COLOUR NAME, VISIBLE. Founder, 2026-11-13: on mobile the name
           lived only in title/aria-label, so a customer could not tell us which
           colour she wanted (an offline order hit this). aria-live so a screen
@@ -72,7 +72,7 @@ export default function FabricColorPicker({
                because a weave has to be visible to be worth showing. */
             /* ::before -inset-1 makes the 36px chip a 44px tap target (gap-3 keeps
                neighbours from overlapping) -- founder review 2026-11-11. */
-            className={`relative h-9 w-9 rounded-full border-2 bg-cover bg-center transition-all before:absolute before:-inset-1 before:content-[''] ${
+            className={`relative h-7 w-7 lg:h-9 lg:w-9 rounded-full border-2 bg-cover bg-center transition-all before:absolute before:-inset-2 before:content-[''] ${
               c.name === color ? "border-accent scale-110" : "border-transparent"
             } ${
               soldOut.includes(c.name)
