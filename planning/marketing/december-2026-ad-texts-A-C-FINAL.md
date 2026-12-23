@@ -1,6 +1,6 @@
 # Ad texts A + C — synced from the founder's Claude Doc (rev 40), 2026-12-23
 Source of truth: https://claude.ai/artifact/XCW4u5cHCnpiWPN9rhcNF9 (GPT-written, founder-edited). Button: Shop now.
-OPEN: C1 and C2 primary text 2 still say "Comment LINEN" — the keyword is FIT for every batch (founder 2026-12-20). Needs her OK before use.
+On-screen keyword checked 2026-12-23 from the final videos: A1, A2 say "Comment FIT"; C1, C2 say "Comment LINEN". Texts match their videos. The Meta automation answers BOTH keywords (same message).
 
 ## A1 (long video)
 PT1: "Please stop buying pants and paying the tailor to fix them." We make Relaxed Trousers to your true measurements, with the fit and details you choose.
@@ -19,12 +19,12 @@ H1: Choose your fit and details | H2: Pants shaped around your choices | Desc: F
 
 ## C1 (long video)
 PT1: "My clothes felt like plastic because they actually were." Polyester is plastic, even in some expensive clothes. We make the High-Neck Top from 100% natural linen.
-PT2: Some expensive clothes are made from polyester, which is plastic. We make the High-Neck Top from 100% natural linen. Comment LINEN for our free guide.   <-- LINEN vs FIT, open
+PT2: Some expensive clothes are made from polyester, which is plastic. We make the High-Neck Top from 100% natural linen. Comment LINEN for our free guide.
 H1: 100% natural linen | H2: High-Neck Top in linen | Desc: White linen, made to measure
 
 ## C2 (short video)
 PT1: "Polyester is plastic." It can be in expensive clothes too. We make the High-Neck Top from 100% natural linen.
-PT2: Plastic can be part of what we wear each day. Our High-Neck Top is made from 100% natural linen. Comment LINEN for our free guide.   <-- LINEN vs FIT, open
+PT2: Plastic can be part of what we wear each day. Our High-Neck Top is made from 100% natural linen. Comment LINEN for our free guide.
 H1: High-Neck Top in natural linen | H2: Wear 100% natural linen | Desc: —
 
 ## C3 (comparison static)
