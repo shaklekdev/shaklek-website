@@ -1,7 +1,7 @@
 import fs from "fs"; import path from "path";
 const R="/Users/nadatlohi/dev/Shaklek", OUT=R+"/planning/marketing/fit-guide-pants-2026-12/out";
 fs.mkdirSync(OUT,{recursive:true});
-const md=fs.readFileSync(R+"/planning/marketing/fit-guide-pants-2026-12/guide-copy-v3.md","utf8");
+const md=fs.readFileSync(R+"/planning/marketing/fit-guide-pants-2026-12/guide-copy-v4.md","utf8");
 const IMG={"Pear|Relaxed Trousers":"wide-leg-trousers/wide-leg-trousers-white-combo-wide-full-front-v2.jpg","Pear|Cuffed Trousers":"banded-trousers/banded-trousers-white-front-v2-nf.jpg","Pear|Pleated Trousers":"pleated-trousers/pleated-trousers-white-front-v3.jpg",
 "Hourglass|Relaxed Trousers":"wide-leg-trousers/wide-leg-trousers-white-front-v2.jpg","Hourglass|Cuffed Trousers":"banded-trousers/banded-trousers-white-combo-wide-full-front-nf.jpg","Hourglass|Pleated Trousers":"pleated-trousers/pleated-trousers-white-combo-straight-cropped-front-v2.jpg",
 "Rectangle|Pleated Trousers":"pleated-trousers/pleated-trousers-white-combo-wide-full-front.jpg","Rectangle|Cargo Trousers":"cargo-trousers/cargo-trousers-white-front.jpg","Rectangle|Relaxed Trousers":"wide-leg-trousers/wide-leg-trousers-white-combo-wide-cropped-front-v2.jpg",
@@ -32,7 +32,7 @@ h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400}
 .top{text-align:center;margin:14px 0 0}.top h1{font-size:56px;line-height:1;white-space:nowrap}.top p{font-size:26px;color:#6b6b6b;margin-top:12px;line-height:1.4}
 .shape{margin-top:22px;border-top:1px solid #e9e4da;padding-top:18px}
 .head{display:flex;align-items:center;gap:24px;margin-bottom:14px}.head svg{width:60px;height:80px;flex:none}.head h2{font-size:56px;line-height:1}.head p{font-size:24px;color:#6b6b6b;margin-top:6px;line-height:1.35}
-.row{display:flex;gap:24px}
+.row{display:flex;gap:24px;justify-content:center}
 .card{flex:0 0 312px;min-width:0;display:block;color:inherit;text-decoration:none}
 .card img{width:100%;height:360px;object-fit:cover;object-position:50% 78%;border-radius:6px;background:#f3efe8;display:block}
 .card h3{font-size:32px;font-weight:500;margin:10px 0 2px}
