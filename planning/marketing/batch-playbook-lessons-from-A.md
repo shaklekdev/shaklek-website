@@ -9,6 +9,10 @@ Final Batch A: `december-2026-batch-A-6-creatives.md`, founder script:
 
 ## 0. Decisions already taken (do not re-ask)
 
+- **Batch rules since 2026-12-24 (founder): see meta-ads-playbook-2026-11.md
+  Hard rules 17-19.** One batch = one reason x one persona x video OR static;
+  at least 6 creatives; a video variation changes hook + outfit + background.
+  Where a line below says "3 creatives" or mixes video and static, rules 17-19 win.
 - Test = batches A (fit) + C (polyester), 3 creatives each in the cold ad set,
   ~AED 770 for the test week, ABO, equal budget, both launched the SAME day.
   B (heat) and D (customisation) = second wave. (Founder, 2026-12-02.)
