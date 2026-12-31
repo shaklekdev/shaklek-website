@@ -89,10 +89,16 @@ const buildCsp = (isDev: boolean) => [
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' https://fonts.gstatic.com",
   "worker-src 'self' blob:",
-  `frame-src 'self' ${CLERK_PROTECT} https://challenges.cloudflare.com https://www.googletagmanager.com`,
+  // ⚠️ META_ENDPOINT here AND in form-action (2026-12-30): outside in-app
+  // browsers, fbevents.js sends each event as a FORM POST to
+  // www.facebook.com/tr/ through a hidden iframe, not as an image. Both
+  // directives blocked it, so every Safari/Chrome visit was invisible to Meta
+  // while Instagram's in-app browser (image GET) looked healthy.
+  `frame-src 'self' ${CLERK_PROTECT} https://challenges.cloudflare.com https://www.googletagmanager.com ${META_ENDPOINT}/tr/`,
   "frame-ancestors 'none'",
   "base-uri 'self'",
-  "form-action 'self'",
+  // Exact path, not the host (same in frame-src): only the pixel endpoint.
+  `form-action 'self' ${META_ENDPOINT}/tr/`,
   "object-src 'none'",
   "upgrade-insecure-requests",
 ].join("; ");
